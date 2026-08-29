@@ -4,7 +4,7 @@
   "description": "Multilingual AI chatbot for Kaydeva portfolio",
   "main": "server.js",
   "scripts": {
-    "start": "node ${START_FILE:-server.js}",
+    "start": "node server.js",
     "start:dashboard": "node dashboard-server.js",
     "dev": "nodemon server.js",
     "dashboard": "node dashboard-server.js",
