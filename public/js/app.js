@@ -120,7 +120,8 @@ const sendMessage = async () => {
 
   try {
     showTypingIndicator(true);
-    const resp = await fetch('/api/chat', {
+    const API_BASE = window.__BACKEND_URL__ || '';
+    const resp = await fetch(`${API_BASE}/api/chat`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ sessionId, channel: 'web', text, lang: activeLang })
@@ -256,7 +257,8 @@ const hideRatingModal = () => {
 const handleRatingSubmit = async () => {
   const comment = ratingComment ? ratingComment.value.trim() : '';
   try {
-    const res = await fetch('/api/rating', {
+    const API_BASE = window.__BACKEND_URL__ || '';
+    const res = await fetch(`${API_BASE}/api/rating`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ sessionId, stars: selectedStars, comment, lang: currentLang })

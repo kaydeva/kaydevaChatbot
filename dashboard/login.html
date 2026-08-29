@@ -117,6 +117,7 @@
     </form>
   </div>
   <script>
+    const API_BASE = window.__DASHBOARD_URL__ || '';
     document.getElementById('loginForm').addEventListener('submit', async (e) => {
       e.preventDefault();
       const btn = document.getElementById('loginBtn');
@@ -126,7 +127,7 @@
       btn.textContent = 'Logging in...';
       error.classList.remove('visible');
       try {
-        const resp = await fetch('/api/login', {
+        const resp = await fetch(`${API_BASE}/api/login`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ password })

@@ -1,0 +1,5 @@
+{
+  "buildCommand": "node ../build.js chatbot",
+  "outputDirectory": ".",
+  "framework": null
+}
