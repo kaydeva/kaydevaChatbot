@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Local database
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Dev/test utilities
+scratch/
+check_braces.js
+check_langs.js
+fix_languages.js
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/

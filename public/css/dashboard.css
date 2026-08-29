@@ -1,0 +1,249 @@
+/* Dashboard Cinematic UI - Kaydeva */
+/* ================================ */
+
+:root {
+  --bg: #0a0a14;
+  --bg-subtle: #111120;
+  --card: rgba(17, 17, 34, 0.85);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --primary: #6366f1;
+  --primary-soft: rgba(99, 102, 241, 0.15);
+  --secondary: #a855f7;
+  --danger: #f87171;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --text: #f8f9fa;
+  --text-muted: #94a3b8;
+  --border: rgba(255, 255, 255, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ---- Dashboard shell ---- */
+.dashboard {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ---- Stat cards grid ---- */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  backdrop-filter: blur(10px);
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 6px;
+  color: #ffffff;
+  letter-spacing: -0.5px;
+}
+
+/* Highly distinct, readable colors per metric */
+#statChatsNum {
+  color: #60a5fa; /* Bright Blue */
+  text-shadow: 0 0 16px rgba(96, 165, 250, 0.3);
+}
+
+#statMessagesNum {
+  color: #38bdf8; /* Bright Sky/Cyan */
+  text-shadow: 0 0 16px rgba(56, 189, 248, 0.3);
+}
+
+#statOrdersNum {
+  color: #34d399; /* Vibrant Emerald */
+  text-shadow: 0 0 16px rgba(52, 211, 153, 0.3);
+}
+
+#statEscNum {
+  color: #f87171; /* Coral Red */
+  text-shadow: 0 0 16px rgba(248, 113, 113, 0.3);
+}
+
+#statAvgRatingNum {
+  color: #fbbf24; /* Warm Gold */
+  text-shadow: 0 0 16px rgba(251, 191, 36, 0.3);
+}
+
+#statConvNum {
+  color: #c084fc; /* Electric Purple */
+  text-shadow: 0 0 16px rgba(192, 132, 252, 0.3);
+}
+
+.stat-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ---- Sections ---- */
+.section {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.section h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary);
+}
+
+/* ---- Orders table ---- */
+.orders-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.orders-table th,
+.orders-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.orders-table th {
+  color: var(--text-muted);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.orders-table tr:hover td {
+  background: var(--bg-subtle);
+}
+
+.status-new { color: #f6e05e; }
+.status-confirmed { color: var(--success); }
+.status-completed { color: var(--text-muted); }
+
+/* ---- Escalated list ---- */
+.escalations-list .esc-item {
+  padding: 12px;
+  background: rgba(254, 243, 199, 0.08);
+  border: 1px solid rgba(251, 191, 36, 0.2);
+  border-radius: 10px;
+  margin: 8px 0;
+  font-size: 13px;
+}
+
+.escalations-list .esc-question {
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.escalations-list .esc-answer {
+  font-size: 12px;
+  color: var(--text-muted);
+  white-space: pre-wrap;
+}
+
+/* ---- Ratings grid ---- */
+.ratings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.rating-badge {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.rating-badge.gold  { background: linear-gradient(135deg, #f59e0b, #d97706); color: #fff; }
+.rating-badge.silver { background: #6b7280; color: #fff; }
+.rating-badge.bronze { background: #b45309; color: #fff; }
+.rating-badge.rising { background: #eab308; color: #111; }
+
+.rating-item {
+  padding: 8px 10px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.rating-item .stars {
+  color: #f59e0b;
+  margin-right: 2px;
+}
+
+/* ---- CSV Export buttons ---- */
+.btn-export {
+  margin: 6px 0;
+  padding: 6px 12px;
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-export:hover {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  .dashboard { padding: 10px; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .ratings-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Focus outlines */
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}

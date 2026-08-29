@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaydeva Analytics & Management Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body>
+  <div class="dashboard">
+    <!-- Header -->
+    <header style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; padding-bottom:16px; border-bottom:1px solid var(--border);">
+      <div>
+        <h1 style="font-size:24px; font-weight:700; color:var(--text);">Kaydeva <span style="color:var(--primary);">Dashboard</span></h1>
+        <p style="font-size:13px; color:var(--text-muted);">Real-time chatbot analytics, order management, & escalation queue</p>
+      </div>
+      <div>
+        <button onclick="logout()" style="padding:8px 16px; background:rgba(248,113,113,0.15); color:#f87171; border:1px solid rgba(248,113,113,0.3); border-radius:8px; font-size:13px; font-weight:600; cursor:pointer; font-family:inherit;">Logout</button>
+      </div>
+    </header>
+
+    <!-- Top stat cards -->
+    <section class="stats-grid">
+      <div class="stat-card" id="statChats">
+        <div class="stat-value" id="statChatsNum">0</div>
+        <div class="stat-label">Total Chats</div>
+      </div>
+      <div class="stat-card" id="statMessages">
+        <div class="stat-value" id="statMessagesNum">0</div>
+        <div class="stat-label">Total Messages</div>
+      </div>
+      <div class="stat-card" id="statOrders">
+        <div class="stat-value" id="statOrdersNum">0</div>
+        <div class="stat-label">Orders</div>
+      </div>
+      <div class="stat-card" id="statEscalations">
+        <div class="stat-value" id="statEscNum">0</div>
+        <div class="stat-label">Escalated</div>
+      </div>
+      <div class="stat-card" id="statAvgRating">
+        <div class="stat-value" id="statAvgRatingNum">0</div>
+        <div class="stat-label">Avg. Rating</div>
+      </div>
+      <div class="stat-card" id="statConversion">
+        <div class="stat-value" id="statConvNum">0%</div>
+        <div class="stat-label">Conversion</div>
+      </div>
+    </section>
+
+    <!-- Section: Orders -->
+    <section class="section" id="sectionOrders">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <h2>📦 Client Service Orders</h2>
+        <button class="btn-export" data-type="orders">Export CSV 📥</button>
+      </div>
+      <div class="orders-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Description</th>
+              <th>Budget</th>
+              <th>Deadline</th>
+              <th>Contact</th>
+              <th>Status</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody id="ordersTable">
+            <!-- populated by JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section: Escalated Questions -->
+    <section class="section" id="sectionEscalations">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <h2>⚠️ Escalated Questions (Needs Follow-up)</h2>
+        <button class="btn-export" data-type="escalations">Export CSV 📥</button>
+      </div>
+      <div class="escalations-list" id="escalationsList">
+        <!-- populated by JS -->
+      </div>
+    </section>
+
+    <!-- Section: Top Questions -->
+    <section class="section" id="sectionQuestions">
+      <h2>🔥 Most Frequent Client Questions</h2>
+      <div class="questions-list" id="questionsList">
+        <!-- populated by JS -->
+      </div>
+    </section>
+
+    <!-- Section: Ratings & Customer Feedback -->
+    <section class="section" id="sectionRatings">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <h2>⭐ Feedback & Star Ratings</h2>
+        <button class="btn-export" data-type="ratings">Export CSV 📥</button>
+      </div>
+      <div class="ratings-grid" id="ratingsGrid">
+        <!-- populated by JS -->
+      </div>
+    </section>
+  </div>
+
+  <script>
+    async function logout() {
+      await fetch('/api/logout', { method: 'POST' });
+      window.location.href = '/login.html';
+    }
+  </script>
+  <script type="module" src="/js/dashboard.js"></script>
+</body>
+</html>

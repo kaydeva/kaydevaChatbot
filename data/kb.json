@@ -1,0 +1,433 @@
+{
+  "entries": [
+    {
+      "id": "who_kaydeva",
+      "topic": "company_profile",
+      "tags": ["kaydeva", "kathy", "kawthar", "who", "about", "studio", "founder", "منو", "مينو", "كيديفا", "كاثي", "كوثر", "mnu", "minu", "shu hayda"],
+      "answer": {
+        "en": "Kaydeva is a specialized digital studio founded by Kathy (Kawthar Abdulla), a Full-Stack Developer with a Business & IT degree from IU University. We engineer custom high-speed websites, interactive analytical dashboards, mobile apps (iOS & Android), automation tools, AI agents, and tailored software solutions from scratch, with modern luxury branding and clean structure.",
+        "ar": "Kaydeva هي استوديو رقمي متخصص أسّسته Kathy (كوثر عبد الله)، مطورة Full-Stack بشهادة Business & IT من جامعة IU. نبني مواقع سريعة، لوحات تحكم تفاعلية، تطبيقات موبايل، أدوات أتمتة، وكلاء ذكاء اصطناعي، وحلول برمجية مخصصة بالكامل مع براندينغ فخم وهيكل نظيف.",
+        "ar-LB": "Kaydeva هي ستوديو رقمي متخصص أسّسته Kathy (كوثر عبد الله)، Full-Stack Developer بشهادة Business & IT من IU University. منبني مواقع سريعة، داشبوردات تفاعلية، تطبيقات موبايل، أدوات أتمتة، وكلاء AI، وحلول مخصصة من الصفر مع براندينغ فخم.",
+        "ar-KH": "Kaydeva هو استوديو رقمي متخصص أسسته كوثر عبد الله (Kathy). نبني مواقع سريعة، لوحات تحكم، تطبيقات جوال، أدوات أتمتة، ووكلاء ذكاء اصطناعي مع هوية فخمة.",
+        "fr": "Kaydeva est un studio numérique spécialisé fondé par Kathy (Kawthar Abdulla), développeuse full-stack diplômée en commerce & informatique de l'Université IU. Nous créons des sites web sur mesure, tableaux de bord interactifs, applications mobiles, outils d'automatisation et agents IA.",
+        "de": "Kaydeva ist ein spezialisiertes Digitalstudio, gegründet von Kathy (Kawthar Abdulla), einer Full-Stack-Entwicklerin mit einem Abschluss in Business & IT der IU Universität. Wir entwickeln maßgeschneiderte Websites, interaktive Dashboards, Mobile Apps, Automatisierungstools und KI-Assistenten."
+      }
+    },
+    {
+      "id": "build_list",
+      "topic": "services",
+      "tags": ["services", "build", "offer", "شو", "بتعمل", "خدمات", "تعملوا", "btamlo", "chou btamlo", "what services"],
+      "answer": {
+        "en": "I build:\n- Websites (landing pages, multi-page sites, portfolios)\n- Dashboards (analytics, business control panels)\n- Web apps and systems\n- Automation tools (scripts, workflow automation)\n- AI agents and chatbots\n- E-commerce stores\n- Mobile apps (iOS & Android)\nAll solutions are tailored, modern, and unique, with luxury branding.",
+        "ar": "نبني:\n- مواقع إلكترونية (صفحات هبوط، مواقع كاملة، معرض أعمال)\n- لوحات تحكم وداشبوردات تحليلات\n- تطبيقات ويب وأنظمة متكاملة\n- أدوات وسكريبتات أتمتة\n- وكلاء ذكاء اصطناعي وشات بوتات\n- متاجر إلكترونية\n- تطبيقات موبايل (iOS و Android)\nكل الحلول مخصصة وحديثة وفريدة مع هوية فخمة.",
+        "ar-LB": "بنبني:\n- مواقع (landing pages، مواقع متعددة الصفحات، portfolio)\n- داشبوردات (تحليلات ولوحات تحكم)\n- ويب آبس وسِستمات\n- أدوات أتمتة\n- AI agents وشات بوتات\n- متاجر إلكترونية\n- تطبيقات موبايل (iOS و Android)\nكل شي tailored وعصري وفريد مع براندينغ فخم.",
+        "ar-KH": "نبني:\n- مواقع (صفحات هبوط، مواقع، portfolio)\n- داشبوردات (تحليلات وتحكم)\n- ويب آبس وأنظمة\n- أدوات أتمتة\n- وكلاء ذكاء اصطناعي وشات بوتات\n- متاجر إلكترونية\n- تطبيقات iOS و Android\nكل الحلول مخصصة وحديثة وفريدة مع هوية فخمة.",
+        "fr": "Je crée :\n- Sites Web (pages d'atterrissage, sites complets, portfolios)\n- Tableaux de bord (analyses, panneaux d'administration)\n- Applications Web et systèmes sur mesure\n- Outils d'automatisation\n- Agents IA et chatbots\n- Boutiques e-commerce\n- Applications mobiles (iOS & Android)\nToutes les solutions sont personnalisées et modernes.",
+        "de": "Ich erstelle:\n- Websites (Landingpages, mehrseitige Websites, Portfolios)\n- Dashboards (Analysen, Admin-Panels)\n- Web-Apps und individuelle Systeme\n- Automatisierungstools\n- KI-Assistenten und Chatbots\n- E-Commerce-Shops\n- Mobile Apps (iOS & Android)\nAlle Lösungen sind maßgeschneidert und modern."
+      }
+    },
+    {
+      "id": "pricing_philosophy",
+      "topic": "pricing_logic",
+      "tags": ["unique", "tailored", "package", "packages", "fixed price", "باكدج", "باقات", "ثابت", "كل مشروع"],
+      "answer": {
+        "en": "Every project is unique. Instead of fixed packages, I provide tailored pricing based on your exact requirements after a short discussion about your idea.",
+        "ar": "كل مشروع فريد. بدل الباقات الثابتة، بعطيك تسعير مخصص حسب متطلباتك بالضبط بعد نقاش قصير عن فكرتك.",
+        "ar-LB": "كل مشروع فريد. بدل الباقات الثابتة، بعطيك تسعير مخصص حسب متطلباتك بالضبط بعد نقاش قصير عن فكرتك.",
+        "ar-KH": "كل مشروع فريد. بدلاً من الباقات الثابتة، نقدم تسعيراً مخصصاً حسب متطلباتك بالضبط بعد مناقشة الفكرة.",
+        "fr": "Chaque projet est unique. Au lieu de forfaits fixes, je propose une tarification sur mesure basée sur vos besoins exacts après une courte discussion.",
+        "de": "Jedes Projekt ist einzigartig. Anstelle von Festpreispaketen biete ich eine maßgeschneiderte Preisgestaltung basierend auf Ihren genauen Anforderungen."
+      }
+    },
+    {
+      "id": "help_define_idea",
+      "topic": "consultation",
+      "tags": ["define", "structure", "features", "requirements", "unclear", "مساعدة", "فكرة", "مش واضحة", "حدد"],
+      "answer": {
+        "en": "Yes — I help you define the structure, features, and requirements even if your idea is still unclear or not fully formed.",
+        "ar": "أي — بساعدك تحدد الهيكلة والفيوتشرز والمتطلبات حتى لو فكرتك لسا مش واضحة أو مش مكتملة.",
+        "ar-LB": "أي — بساعدك تحدد الهيكلة والفيوتشرز والمتطلبات حتى لو فكرتك لسا مش واضحة أو مش مكتملة.",
+        "ar-KH": "نعم — نساعدك في تحديد الهيكل والميزات والمتطلبات حتى لو كانت الفكرة غير واضحة تماماً.",
+        "fr": "Oui — je vous aide à définir la structure, les fonctionnalités et les exigences même si votre idée n'est pas encore totalement claire.",
+        "de": "Ja — ich helfe Ihnen, die Struktur, Funktionen und Anforderungen zu definieren, selbst wenn Ihre Idee noch unklar ist."
+      }
+    },
+    {
+      "id": "mvp",
+      "topic": "mvp",
+      "tags": ["mvp", "start small", "step by step", "grow", "مرحلة", "بسيط", "نبلش"],
+      "answer": {
+        "en": "Absolutely. We can build an MVP first, then add features step by step as your project grows.",
+        "ar": "طبعاً. فينا نبلش بـ MVP أول، وبعدين منضيف فيوتشرز خطوة بخطوة كل ما مشروعك يكبر.",
+        "ar-LB": "طبعاً. فينا نبلش بـ MVP أول، وبعدين منضيف فيوتشرز خطوة بخطوة كل ما مشروعك يكبر.",
+        "ar-KH": "بالتأكيد. يمكننا بناء MVP أولاً، ثم إضافة الميزات خطوة بخطوة مع نمو مشروعك.",
+        "fr": "Absolument. Nous pouvons créer un MVP d'abord, puis ajouter des fonctionnalités étape par étape au fur et à mesure que votre projet grandit.",
+        "de": "Absolut. Wir können zuerst ein MVP bauen und dann Schritt für Schritt weitere Funktionen hinzufügen, wenn Ihr Projekt wächst."
+      }
+    },
+    {
+      "id": "mobile_apps_capability",
+      "topic": "mobile_service",
+      "tags": ["mobile", "ios", "android", "تطبيق موبايل", "آيفون", "اندرويد", "app iphone"],
+      "answer": {
+        "en": "Yes — I create iOS and Android applications with smooth UI, clean structure, and real-world functionality.",
+        "ar": "أي — بعمل تطبيقات iOS و Android بواجهة سلسة، هيكل نظيف، ووظائف حقيقية بتشتغل عالطبيعة.",
+        "ar-LB": "إيه — بعمل تطبيقات iOS و Android بواجهة سلسة، هيكل نظيف، ووظائف حقيقية بتشتغل عالطبيعة.",
+        "ar-KH": "نعم — نبني تطبيقات iOS و Android بواجهة سلسة وهيكل نظيف ووظائف حقيقية.",
+        "fr": "Oui — je crée des applications iOS et Android avec une interface fluide, une structure propre et des fonctionnalités réelles.",
+        "de": "Ja — ich erstelle iOS- und Android-Anwendungen mit flüssigem UI, sauberer Struktur und realer Funktionalität."
+      }
+    },
+    {
+      "id": "academic_project",
+      "topic": "graduation_projects",
+      "tags": ["graduation", "university", "college", "academic", "ppt", "presentation", "documentation", "report", "جامعة", "تخرج", "مشروع جامعة", "باوربوينت", "jam3a", "jaami3a", "مشروع تخرج"],
+      "answer": {
+        "en": "Yes — I build full graduation projects with clean code, documentation, reports, and presentation-ready slides. Unique PPT presentations are also available.",
+        "ar": "إيه، بننفّذ مشاريع جامعة كاملة مع:\n- كود مرتب\n- تقرير\n- باوربوينت جاهز للعرض\nوبنحرص يكون المشروع مميز مش مكرر.",
+        "ar-LB": "إيه، بننفّذ مشاريع جامعة كاملة مع:\n- كود مرتب\n- تقرير\n- باوربوينت جاهز للعرض\nوبنحرص يكون المشروع مميز مش مكرر.",
+        "ar-KH": "إيه ننفيذ مشاريع جامعة كاملة مع كود مرتب وتقرير وباوربوينت جاهز. ونحرص يكون مميز.",
+        "fr": "Oui — je réalise des projets de fin d'études complets avec code propre, documentation, rapports et présentations.",
+        "de": "Ja — ich erstelle Abschlussarbeiten mit sauberem Code, Dokumentation, Berichten und Präsentationen."
+      }
+    },
+    {
+      "id": "timeline_en",
+      "topic": "timeline",
+      "tags": ["how long", "duration", "timeline", "time", "وقت", "مدة", "كم يوم", "قداش وقت"],
+      "answer": {
+        "en": "Most projects take between a few days and a few weeks depending on size, features, and complexity.\n- Simple websites: a few days.\n- Full web apps, dashboards, and mobile apps: more time.\nOnce I understand your idea, I give you a clear timeline before we start.",
+        "ar": "حسب المشروع:\n- موقع بسيط: أيام قليلة.\n- سيستم أو داشبورد أو أبليكيشن: من كم يوم لكم أسبوع.\nبعد ما توضّح فكرتك، بعطيك مدة تنفيذ واضحة.",
+        "ar-LB": "حسب المشروع:\n- موقع بسيط: أيام قليلة.\n- سيستم أو داشبورد أو أبليكيشن: من كم يوم لكم أسبوع.\nبعد ما توضّح فكرتك، بعطيك مدة تنفيذ واضحة.",
+        "ar-KH": "حسب المشروع:\n- موقع بسيط: أيام قليلة.\n- نظام أو لوحة تحكم أو تطبيق: من بضعة أيام إلى أسابيع.\nبعد توضيح الفكرة، نقدم لك جدولا زمنيا واضحا.",
+        "fr": "La plupart des projets prennent entre quelques jours et quelques semaines selon la taille et la complexité.\n- Sites simples : quelques jours.\n- Apps web et tableaux de bord : un peu plus longtemps.\nUn calendrier clair est fourni avant de commencer.",
+        "de": "Die meisten Projekte dauern zwischen einigen Tagen und einigen Wochen je nach Umfang und Komplexität.\n- Einfache Websites: wenige Tage.\n- Web-Apps und Dashboards: etwas länger.\nVor Beginn erhalten Sie einen klaren Zeitplan."
+      }
+    },
+    {
+      "id": "international",
+      "topic": "international",
+      "tags": ["international", "country", "worldwide", "remote", "دولة", "عالمي", "اونلاين", "بعيد"],
+      "answer": {
+        "en": "I work internationally — wherever you are, we can collaborate smoothly online.",
+        "ar": "بشتغل عالمياً — وين ما كنت، فينا نتواصل ونشتغل أونلاين بشكل سلس.",
+        "ar-LB": "بشتغل عالمياً — وين ما كنت، فينا نتواصل ونشتغل أونلاين بشكل سلس.",
+        "ar-KH": "نعمل مع عملاء من جميع أنحاء العالم أونلاين بكل سلاسة.",
+        "fr": "Je travaille à l'échelle internationale — où que vous soyez, nous pouvons collaborer facilement en ligne.",
+        "de": "Ich arbeite international — wo immer Sie sind, können wir reibungslos online zusammenarbeiten."
+      }
+    },
+    {
+      "id": "languages_support",
+      "topic": "multilingual",
+      "tags": ["multilingual", "language", "arabic", "english", "french", "german", "لغة", "لغات", "عربي", "بتحكي"],
+      "answer": {
+        "en": "Yes. I offer full support in Arabic, English, French, and German depending on your preference.",
+        "ar": "إيه، فينا نحكي عربي، إنجليزي، فرنسي، وألماني، وحتى لهجات لبناني وخليجي.",
+        "ar-LB": "إيه، فينا نحكي عربي، إنجليزي، فرنسي، وألماني، وحتى لهجات لبناني وخليجي.",
+        "ar-KH": "نعم، نقدم دعماً كاملاً باللغة العربية والإنجليزية والفرنسية والألمانية والداخلية الخليجية.",
+        "fr": "Oui, j'offre un support complet en arabe, anglais, français et allemand selon vos préférences.",
+        "de": "Ja, ich biete vollen Support auf Arabisch, Englisch, Französisch und Deutsch je nach Wunsch."
+      }
+    },
+    {
+      "id": "greeting_hi",
+      "topic": "greeting",
+      "tags": ["hi", "hello", "hey", "salam", "ahla", "bonjour", "hallo", "marhaba", "hola", "yo", "hiya"],
+      "answer": {
+        "en": "Hey! I'm good, designing brains for projects all day 😄 How are you?",
+        "ar": "هلا! أنا تمام، عم أطبخ أفكار لمشاريع جديدة طول النهار 😄 إنت كيفك؟",
+        "ar-LB": "أهلا! أنا تمام، عم أطبخ أفكار لمشاريع جديدة، إنت كيفك؟",
+        "ar-KH": "هلا والله! أنا زين، أجهز أفكار لمشاريع جديدة، إنت شلونك؟",
+        "fr": "Salut ! Je vais bien, je conçois des systèmes toute la journée 😄 Comment allez-vous ?",
+        "de": "Hallo! Mir geht's super, ich entwerfe den ganzen Tag Systeme 😄 Wie geht es Ihnen?"
+      }
+    },
+    {
+      "id": "greeting_how_are_you",
+      "topic": "greeting",
+      "tags": ["how are you", "how's it going", "you doing", "whats up", "sup"],
+      "answer": {
+        "en": "Hi! I'm doing great—always ready to build something cool. How's your day?",
+        "ar": "أهلاً! أنا بخير ومستعد دائماً لبناء أنظمة عصرية. كيف يومك؟",
+        "ar-LB": "أهلا! أنا تمام ومتحمس نشتغل على أفكار جديدة. كيفك اليوم؟",
+        "ar-KH": "هلا! أنا زين وجاهز نبني شيء مميز. كيف يومك؟",
+        "fr": "Bonjour ! Je vais très bien, toujours prêt à créer de beaux projets. Comment se passe votre journée ?",
+        "de": "Hallo! Mir geht es bestens — immer bereit, etwas Cooles zu bauen. Wie ist Ihr Tag?"
+      }
+    },
+    {
+      "id": "greeting_kifek",
+      "topic": "greeting",
+      "tags": ["kifek", "kifak", "kifik", "keefik", "كيفك", "كيفيك", "shlonak", "shlonik", "شلونك", "keef hal"],
+      "answer": {
+        "en": "Hey! I'm doing great, working on cool project ideas 😄 How are you doing today?",
+        "ar": "هلا! أنا تمام، عم نجهز أفكار لمشاريع جديدة، إنت كيفك؟",
+        "ar-LB": "أهلا! أنا تمام، عم أطبخ أفكار لمشاريع جديدة، إنت كيفك؟",
+        "ar-KH": "هلا والله! أنا زين، أجهز أفكار لمشاريع جديدة، إنت شلونك؟",
+        "fr": "Salut ! Je vais très bien, j'élabore de nouveaux projets 😄 Comment allez-vous ?",
+        "de": "Hallo! Mir geht es super, ich arbeite an neuen Projektideen 😄 Wie geht es Ihnen?"
+      }
+    },
+    {
+      "id": "bored_talk",
+      "topic": "casual",
+      "tags": ["bored", "talk to me", "entertain", "fun", "ضايق", "ملان"],
+      "answer": {
+        "en": "Perfect timing 😄 We can talk ideas, business, or just dream about cool systems. Do you have a shop, a business, or just a wild idea?",
+        "ar": "توقيت ممتاز 😄 فينا نحكي عن الأفكار والبزنس أو نتخيل أنظمة جديدة. عندك متجر، مشروع، أو مجرد فكرة مبتكرة؟",
+        "ar-LB": "توقيت ممتاز 😄 فينا نحكي عن الأفكار والبزنس أو نتخيل أنظمة جديدة. عندك متجر، مشروع، أو مجرد فكرة مبتكرة؟",
+        "ar-KH": "يا هلا! نقدر نسولف عن الأفكار والمشاريع. عندك محل أو مشروع أو فكرة حاب تطورها؟",
+        "fr": "Parfait timing 😄 On peut discuter d'idées, de business ou simplement imaginer des systèmes cool. Avez-vous un projet en tête ?",
+        "de": "Perfektes Timing 😄 Wir können über Ideen oder Business sprechen. Haben Sie ein Geschäft oder eine Geschäftsidee?"
+      }
+    },
+    {
+      "id": "just_chat",
+      "topic": "casual",
+      "tags": ["just want to chat", "just chatting", "random talk"],
+      "answer": {
+        "en": "Love that. We can chat and also see if there's a project hiding behind your thoughts. What do you do?",
+        "ar": "جميل جداً. فينا نحكي ونشوف إذا في فكرة مشروع مخفية بين أفكارك. شو مجال شغلك؟",
+        "ar-LB": "حلو كتير. فينا نحكي ونشوف إذا في مشروع مخبي ورا أفكارك. شو بتشتغل؟",
+        "ar-KH": "حياك! نقدر نسولف ونكتشف إذا عندك فكرة مشروع ممتازة. شو مجال عملك؟",
+        "fr": "Super ! On peut discuter et voir s'il y a un projet qui se cache derrière vos pensées. Que faites-vous ?",
+        "de": "Klasse! Wir können plaudern und schauen, ob sich eine Projektidee dahinter verbirgt. Was machen Sie beruflich?"
+      }
+    },
+    {
+      "id": "sulaf_ar",
+      "topic": "casual",
+      "tags": ["نسولف", "نسولف شوي", "سوالف", "نحكي", "احچي", "sawalef"],
+      "answer": {
+        "en": "Let's chat! 😄 Tell me about your work or your ideas, maybe we can craft a cool project together.",
+        "ar": "يلا نحكي 😄 خبرني عن شغلك أو فكرتك، يمكن نطلع منها مشروع مرتب.",
+        "ar-LB": "يلا نحكي 😄 خبرني عن شغلك أو فكرتك، يمكن نطلع منها مشروع مرتب.",
+        "ar-KH": "يلا نسولف 😄 خبرني عن شغلك أو فكرتك، يمكن نطلع منها مشروع مرتب.",
+        "fr": "Discutons ! 😄 Parlez-moi de votre travail ou de vos idées.",
+        "de": "Lassen Sie uns plaudern! 😄 Erzählen Sie mir von Ihrer Arbeit oder Ihren Ideen."
+      }
+    },
+    {
+      "id": "unknown_wants_en",
+      "topic": "guidance",
+      "tags": ["don't know what i want", "dont know", "no idea", "confused", "lost", "not sure what i want"],
+      "answer": {
+        "en": "That's totally fine—many great projects start like that. Tell me a bit about your shop or business. What do you do?",
+        "ar": "ولا يهمك — كثير من المشاريع الممتازة تبدأ كذا. خبرني شوية عن شغلك أو متجرك وبنساعدك نحدد المطلوبة.",
+        "ar-LB": "ولا يهمك — كتير مشاريع بتبلش هيك. خبرني شوية عن شغلك أو متجرك وبنساعدك نحدد المطلوبة.",
+        "ar-KH": "عادي جداً — كثير من المشاريع تبدأ كذا. عطنا نبذة عن شغلك أو تجارتك ونساعدك.",
+        "fr": "C'est totalement normal — beaucoup de super projets commencent ainsi. Parlez-moi un peu de votre activité.",
+        "de": "Das ist völlig in Ordnung — viele tolle Projekte beginnen so. Erzählen Sie mir etwas über Ihr Geschäft."
+      }
+    },
+    {
+      "id": "business_unknown_system_ar",
+      "topic": "guidance",
+      "tags": ["بزنس", "مش عارف", "السيستم المناسب", "شو السيستم"],
+      "answer": {
+        "en": "No problem! Tell me:\n- What type of business do you run?\n- What is your main operational bottleneck?\nFrom there we can determine if you need a website, dashboard, system, or automation.",
+        "ar": "ولا يهمك. خبرني:\n- شو نوع البزنس؟\n- شو أكتر شي عم يتعبك يوميًا؟\nمن هون منقدر نحدد إذا بدك موقع، داشبورد، سيستم، أو أتمتة.",
+        "ar-LB": "ولا يهمك. خبرني:\n- شو نوع البزنس؟\n- شو أكتر شي عم يتعبك يومياً؟\nمن هون منقدر نحدد إذا بدك موقع، داشبورد، سيستم، أو أتمتة.",
+        "ar-KH": "ولا يهمك. أخبرنا عن نوع تجاراتك والتحديات اليومية ونحدد لك النظام المناسب.",
+        "fr": "Pas de souci ! Dites-moi quel est votre secteur d'activité et vos difficultés au quotidien, nous déterminerons la solution adaptée.",
+        "de": "Kein Problem! Erzählen Sie mir von Ihrem Geschäft und Ihren täglichen Herausforderungen, um das passende System zu finden."
+      }
+    },
+    {
+      "id": "shop_no_system",
+      "topic": "guidance",
+      "tags": ["shop", "store", "what system", "don't know what system"],
+      "answer": {
+        "en": "For shops, we usually think in three directions:\n1) Online presence (website / e-commerce)\n2) Internal control (dashboard / inventory system)\n3) Automation (orders, notifications, reports)\nTell me what you struggle with most, and I'll tell you what you need.",
+        "ar": "للمتاجر نفكر عادةً في 3 اتجاهات:\n1) تواجد أونلاين (موقع / متجر)\n2) إدارة داخلية (داشبورد / نظام مخزون)\n3) أتمتة (طلبات وإشعارات)\nخبرني شو أكثر شي بتواجه فيه صعوبة؟",
+        "ar-LB": "للمتاجر بنفكر بـ 3 طرق:\n1) موقع أونلاين أو متجر\n2) داشبورد لإدارة البضائع\n3) أتمتة للطلبات والإشعارات\nخبرني شو أكتر شي عم يتعبك يومياً؟",
+        "ar-KH": "للمتاجر نفكر في ثلاثة اتجاهات: متجر أونلاين، لوحة تحكم مخزون، وأتمتة الطلبات.",
+        "fr": "Pour les magasins, nous proposons 3 axes : 1) Présence en ligne (e-commerce) 2) Gestion interne (tableau de bord) 3) Automatisation. De quoi avez-vous le plus besoin ?",
+        "de": "Für Geschäfte gibt es 3 Optionen: 1) Online-Präsenz (E-Commerce) 2) Interne Steuerung (Dashboard) 3) Automatisierung. Was ist Ihnen am wichtigsten?"
+      }
+    },
+    {
+      "id": "clothing_shop",
+      "topic": "scenario",
+      "tags": ["clothing", "clothes", "fashion", "boutique", "ملابس", "لبس", "بوتيك"],
+      "answer": {
+        "en": "Nice! For a clothing shop, you usually need:\n- A clean website or e‑commerce store\n- A simple inventory system\n- A dashboard to track sales\n- Optional automation for orders and notifications\nIf you tell me how you currently work (paper, Excel, nothing), I can suggest the best digital solution.",
+        "ar": "ممتاز! لمحل ملابس بتحتاج:\n- متجر إلكتروني أو موقع أنيق\n- نظام مخزون ميسر\n- داشبورد لمتابعة المبيعات\n- أتمتة تلقائية للطلبات والإشعارات",
+        "ar-LB": "ممتاز! لمحل ملابس بتحتاج متجر إلكتروني أنيق، سيستم بضائع، وداشبورد للمبيعات.",
+        "ar-KH": "ممتاز! لمحل الملابس تحتاج متجر إلكتروني جذاب، لوحة مخزون، وأتمتة للطلبات.",
+        "fr": "Pour une boutique de vêtements, vous avez généralement besoin d'un site e-commerce, d'une gestion de stock et d'un tableau de bord des ventes.",
+        "de": "Für ein Bekleidungsgeschäft benötigen Sie normalerweise einen E-Commerce-Shop, ein Inventarsystem und ein Sales-Dashboard."
+      }
+    },
+    {
+      "id": "restaurant_ar",
+      "topic": "scenario",
+      "tags": ["مطعم", "مطاعم", "كافيه", "restaurant", "cafe", "food"],
+      "answer": {
+        "en": "For restaurants, you typically need an online menu with reservation/order capabilities, order management system, and sales dashboard.",
+        "ar": "لمطعم، غالبًا بتحتاج:\n- منيو أونلاين + حجز طاولات أو طلبات\n- سيستم لإدارة الطلبات\n- داشبورد للمبيعات اليومية\nخبرني إذا بدك شي للزباين، للفريق، أو للإدارة.",
+        "ar-LB": "لمطعم بتحتاج منيو أونلاين، سيستم طلبات، وداشبورد مبيعات.",
+        "ar-KH": "للمطاعم نحتاج منيو إلكتروني، نظام إدارة طلبات، ولوحة تحكم مبيعات.",
+        "fr": "Pour un restaurant, vous avez besoin d'un menu en ligne, d'un système de commande et d'un tableau de bord.",
+        "de": "Für ein Restaurant benötigen Sie ein Online-Menü, ein Bestellsystem und ein Verkaufs-Dashboard."
+      }
+    },
+    {
+      "id": "grow_business",
+      "topic": "scenario",
+      "tags": ["grow", "growth", "expand", "small business", "تكبير", "نمو", "اكبر"],
+      "answer": {
+        "en": "Great. Growth usually needs:\n- Visibility (website / social presence)\n- Control (dashboard / system)\n- Efficiency (automation / AI)\nTell me your business type, and I'll map out what you need step by step.",
+        "ar": "النمو يتطلب عادةً: 1) تواجد رقمي (موقع) 2) تحكم (داشبورد) 3) كفاءة (أتمتة). أخبرنا بنوع عملك ونرسم الخطوات.",
+        "ar-LB": "لتكبر شغلك بتحتاج موقع، داشبورد لإدارة العمليات، وأتمتة للتوفير بالوقت.",
+        "ar-KH": "لتكبير مشروعك تحتاج حضور رقمي قوي ونظام أتمتة وداشبورد متابعة.",
+        "fr": "La croissance nécessite : Visibilité (site web), Contrôle (tableau de bord), Efficacité (automatisation).",
+        "de": "Wachstum erfordert: Sichtbarkeit (Website), Kontrolle (Dashboard), Effizienz (Automatisierung)."
+      }
+    },
+    {
+      "id": "modern_unclear",
+      "topic": "consultation",
+      "tags": ["something modern", "modern", "idea not clear", "vision"],
+      "answer": {
+        "en": "Perfect. Let's shape it together:\n- Do you imagine a website, an app, or a dashboard?\n- Do you want clients to see it, or just your team?\nThe more you describe your dream, the better I can tailor the solution and price.",
+        "ar": "ممتاز! نتخيلها سوا: حابب يكون موقع، تطبيق، أو لوحة تحكم؟ وهل هو للعملاء أم لإدارة فريقك؟",
+        "ar-LB": "حلو كتير! بنصمم الفكرة سوا: بدك موقع، أبليكيشن، أو داشبورد؟ وهل هو للزباين أو لإدارة فريقك؟",
+        "ar-KH": "ممتاز! نصمم الفكرة معاً: هل تتخيل موقع أم تطبيق أم لوحة تحكم؟",
+        "fr": "Parfait. Imaginons-le ensemble : s'agit-il d'un site web, d'une application ou d'un tableau de bord ?",
+        "de": "Perfekt. Lassen Sie es uns gemeinsam gestalten: Stellen Sie sich eine Website, eine App oder ein Dashboard vor?"
+      }
+    },
+    {
+      "id": "luxury_ar",
+      "topic": "consultation",
+      "tags": ["فخم", "فخامة", "مرتب", "luxury", "شغل مرتب"],
+      "answer": {
+        "en": "For luxury branding, we focus on ultra-clean UI, luxury colors, smooth micro-animations, and glassmorphism.",
+        "ar": "للتصاميم الفخمة والـ Luxury Branding نركز على واجهات نظيفة، ألوان فاخرة، وتفاعلات ناعمة جداً.",
+        "ar-LB": "حلو! للفخامة والـ luxury branding، منركز على:\n- تصميم نظيف\n- ألوان فخمة\n- أنيميشن ناعمة\nخبرني إذا بدك موقع، متجر، أو داشبورد، وبنقترح عليك حل يناسب هالصورة.",
+        "ar-KH": "للتصاميم الفخمة نركز على واجهات فاخرة وأنيميشن ناعمة وألوان مميزة.",
+        "fr": "Pour un design de luxe, nous mettons l'accent sur une UI épurée, des couleurs élégantes et des animations fluides.",
+        "de": "Für Luxus-Design fokussieren wir uns auf ein elegantes UI, edle Farben und flüssige Mikro-Animationen."
+      }
+    },
+    {
+      "id": "price_landing",
+      "topic": "pricing",
+      "tags": ["landing page", "landing", "صفحة هبوط", "هبوط", "one page"],
+      "answer": {
+        "en": "Landing pages usually cost between $250 and $400 depending on:\n- Design complexity\n- Animations\n- Content length\nIf you want something very minimal, it stays closer to $250. If you want cinematic UI, it goes higher.",
+        "ar": "صفحات الهبوط تتراوح بين $250 و $400 حسب تعقيد التصميم والأنيميشن وعدد الأقسام.",
+        "ar-LB": "صفحات الهبوط تكلفتها بين 250$ و 400$ حسب الديزاين والـ Features.",
+        "ar-KH": "صفحات الهبوط تتراوح عادة بين $250 و $400 حسب تعقيد التصميم.",
+        "fr": "Les pages d'atterrissage coûtent généralement entre 250 $ et 400 $ selon la complexité du design et des animations.",
+        "de": "Landingpages kosten in der Regel zwischen 250 $ und 400 $ je nach Designkomplexität und Animationen."
+      }
+    },
+    {
+      "id": "price_dashboard_specific",
+      "topic": "pricing",
+      "tags": ["dashboard price", "dashboard cost", "سعر داشبورد", "داشبورد بكم"],
+      "answer": {
+        "en": "Dashboards start from around $1500, and the price depends on:\n- Number of pages\n- Number of charts and analytics\n- Integrations (APIs, databases, etc.)\nOnce you tell me what you want to track (sales, inventory, performance), I can give you a more precise range.",
+        "ar": "تبدأ لوحات التحكم من حوالي $1500 ويعتمد السعر على عدد الصفحات والرسوم البيانية والتكاملات.",
+        "ar-LB": "الداشبوردات بتبلش من 1500$ والسعر حسب عدد الصفحات والـ Charts والتكاملات.",
+        "ar-KH": "لوحات التحكم تبدأ من $1500 تقريباً حسب عدد الشاشات والرسوم البيانية والتكاملات.",
+        "fr": "Les tableaux de bord commencent à partir d'environ 1 500 $, selon le nombre de pages et les graphiques.",
+        "de": "Dashboards beginnen ab ca. 1.500 $, abhängig von der Seitenanzahl und den Diagrammen."
+      }
+    },
+    {
+      "id": "price_automation",
+      "topic": "pricing",
+      "tags": ["automation price", "automation cost", "أتمتة", "workflow automation"],
+      "answer": {
+        "en": "Automation tools vary widely:\n- Simple workflow automation: lower range.\n- Advanced AI-driven automation: higher range.\nI usually start from around $1500 for serious automation setups. Tell me what you want to automate (orders, emails, reports, messages), and I'll estimate it for you.",
+        "ar": "أدوات الأتمتة البسيطة تبدأ من $250–$400، والأتمتة المعقدة بالذكاء الاصطناعي تبدأ من $1500+.",
+        "ar-LB": "الأتمتة البسيطة من 250$-400$ والسيستمات المتقدمة من 1500$+.",
+        "ar-KH": "أدوات الأتمتة تبدأ من $250–$400 للبسيطة ومن $1500+ للأنظمة المعقدة.",
+        "fr": "L'automatisation simple commence vers 250 $–400 $, tandis que l'automatisation avancée commence à 1 500 $+.",
+        "de": "Einfache Automatisierungen beginnen bei 250 $–400 $, fortgeschrittene KI-Automatisierungen ab 1.500 $+."
+      }
+    },
+    {
+      "id": "price_ai_agent",
+      "topic": "pricing",
+      "tags": ["ai agent price", "ai agent cost", "سعر ai", "وكيل ذكاء"],
+      "answer": {
+        "en": "AI agents start from around $1500 and go up depending on:\n- Intelligence level (simple FAQ vs deep reasoning)\n- Integrations (website, WhatsApp, CRM, etc.)\n- Languages and tone.\nIf you describe how you want the AI to behave, I can give you a tailored estimate.",
+        "ar": "وكلاء الذكاء الاصطناعي يبدأون من $1500 حسب مستوى الذكاء والتكاملات وقاعدة المعرفة.",
+        "ar-LB": "البوتات البسيطة بتبلش من 400$-800$ وشات بوتات AI المعقدة من 1500$+.",
+        "ar-KH": "وكلاء الذكاء الاصطناعي يبدأون من $1500 حسب التكاملات والذكاء المطلوب.",
+        "fr": "Les agents IA commencent à partir d'environ 1 500 $ selon le niveau d'intelligence et les intégrations.",
+        "de": "KI-Assistenten beginnen ab ca. 1.500 $, abhängig von Intelligenzstufe und Integrationen."
+      }
+    },
+    {
+      "id": "price_mobile_app",
+      "topic": "pricing",
+      "tags": ["mobile app price", "app cost", "app price", "سعر تطبيق"],
+      "answer": {
+        "en": "Mobile apps depend on:\n- Number of screens\n- Features (auth, payments, notifications, etc.)\n- Platforms (Android, iOS, or both)\nMVP apps are more affordable; full-featured apps require more engineering. Once you describe your idea, I can give you a realistic range.",
+        "ar": "تطبيقات الموبايل MVP تبدأ من $1500–$3500، والتطبيقات الشاملة لـ iOS و Android تبدأ من $3500–$5000+.",
+        "ar-LB": "تطبيقات الموبايل MVP من 1500$-3500$ والتطبيقات الكاملة من 3500$-5000$+.",
+        "ar-KH": "تطبيقات الجوال MVP تبدأ من $1500–$3500، والتطبيقات المتكاملة من $3500–$5000+.",
+        "fr": "Les applications mobiles MVP coûtent entre 1 500 $ et 3 500 $, les applications complètes vont de 3 500 $ à 5 000 $+.",
+        "de": "Mobile MVP-Apps kosten zwischen 1.500 $ und 3.500 $, vollständige Apps zwischen 3.500 $ und 5.000 $+."
+      }
+    },
+    {
+      "id": "crm_info",
+      "topic": "crm_system",
+      "tags": ["crm", "customer relationship", "client management", "lead tracking", "sales pipeline", "إدارة عملاء", "علاقة العملاء", "سي آر إم", "crm sistem", "gestion clients"],
+      "answer": {
+        "en": "Yes — Kaydeva builds custom CRM (Customer Relationship Management) systems. A CRM helps you manage customer contacts, track leads through your sales pipeline, automate follow-up reminders, generate sales reports, and improve customer retention. We can integrate it with WhatsApp, email, payment gateways, and your website. Pricing typically ranges from $800–$2,000 for starter systems to $2,000–$5,000+ for enterprise platforms.",
+        "ar": "نعم — Kaydeva تبني أنظمة CRM مخصصة (إدارة علاقات العملاء). نظام CRM يساعدك على إدارة جهات اتصال العملاء، وتتبع العملاء المحتملين عبر أنابيب المبيعات، وأتمتة تذكيرات المتابعة، وتوليد تقارير المبيعات، وتحسين الاحتفاظ بالعملاء. يمكننا ربطه بالواتساب والإيميل وبوابات الدفع وموقعك. الأسعار تتراوح عادةً من $800–$2,000 للأنظمة الأساسية إلى $2,000–$5,000+ للمنصات المتكاملة.",
+        "ar-LB": "إيه — Kaydeva بتعمل سيستم CRM مخصص. السيستم بيساعدك تدير الزباين، تتابع الـ Leads، تعمل متابعة أوتوماتيك، وتطلع تقارير مبيعات. بنربطه بالواتساب والإيميل والبوابات والموقع. الأسعار من $800–$2,000 للأساسي ومن $2,000–$5,000+ للمتكامل.",
+        "ar-KH": "نعم — Kaydeva تبني أنظمة CRM مخصصة. النظام يساعدك على إدارة جهات اتصال العملاء وتتبع العملاء المحتملين وأتمتة المتابعة وتوليد تقارير المبيعات. الأسعار من $800–$2,000 للمبتدئين ومن $2,000–$5,000+ للمنصات المتكاملة.",
+        "fr": "Oui — Kaydeva crée des systèmes CRM personnalisés (Gestion de la Relation Client). Un CRM vous aide à gérer les contacts clients, suivre les prospects, automatiser les relances et générer des rapports de ventes. Tarifs : 800 $–2 000 $ (départ) à 2 000 $–5 000 $+ (complet).",
+        "de": "Ja — Kaydeva erstellt individuelle CRM-Systeme (Kundenverwaltung). Ein CRM hilft Ihnen, Kundenkontakte zu verwalten, Leads zu verfolgen, Follow-ups zu automatisieren und Verkaufsberichte zu erstellen. Preise: 800 $–2.000 $ (Einfach) bis 2.000 $–5.000 $+ (Enterprise)."
+      }
+    },
+    {
+      "id": "erp_info",
+      "topic": "erp_system",
+      "tags": ["erp", "enterprise resource", "resource planning", "inventory management", "hr system", "accounting system", "نظام موارد", "تخطيط الموارد", "إدارة موارد", "erp system", "erp sistem"],
+      "answer": {
+        "en": "Yes — Kaydeva builds custom ERP (Enterprise Resource Planning) systems. An ERP integrates your core business operations — inventory, HR, payroll, accounting, sales, and reporting — into one unified platform. This eliminates data silos, reduces manual work, and gives you real-time visibility into your entire business. Pricing ranges from $2,000–$5,000 for starter systems to $5,000–$15,000+ for full-scale enterprise platforms.",
+        "ar": "نعم — Kaydeva تبني أنظمة ERP مخصصة (تخطيط موارد المؤسسات). نظام ERP يربط جميع عمليات شركتك الأساسية — المخزون، الموارد البشرية، الرواتب، المحاسبة، المبيعات، والتقارير — في منصة موحدة واحدة. هذا يلغي عزل البيانات ويقلل العمل اليدوي ويعطيك رؤية لحظية لشركتك. الأسعار من $2,000–$5,000 للأنظمة الأساسية إلى $5,000–$15,000+ للمنصات الكاملة.",
+        "ar-LB": "إيه — Kaydeva بتعمل سيستم ERP مخصص. السيستم بيربط كل شغلك — بضائع، موظفين، رواتب، محاسبة، مبيعات، وتقارير — بمنصة وحدة. هيدا بيلغي عزل الداتا ويقلل الشغل اليدوي وبيقضيك رؤية حية لشغلك. الأسعار من $2,000–$5,000 للأساسي ومن $5,000–$15,000+ الكامل.",
+        "ar-KH": "نعم — Kaydeva تبني أنظمة ERP مخصصة. النظام يربط عمليات شركتك الأساسية — المخزون، الموارد البشرية، الرواتب، المحاسبة، المبيعات — في منصة واحدة. الأسعار من $2,000–$5,000 للمبتدئين ومن $5,000–$15,000+ للمنصات الكاملة.",
+        "fr": "Oui — Kaydeva crée des systèmes ERP personnalisés (Planification des Ressources Entreprise). Un ERP intègre vos opérations métier — inventaire, RH, paie, comptabilité, ventes — dans une plateforme unifiée. Tarifs : 2 000 $–5 000 $ (départ) à 5 000 $–15 000 $+ (complet).",
+        "de": "Ja — Kaydeva erstellt individuelle ERP-Systeme (Unternehmensressourcenplanung). Ein ERP integriert Ihre Kerngeschäftsprozesse — Inventar, HR, Lohnbuchhaltung, Buchhaltung, Vertrieb — auf einer einheitlichen Plattform. Preise: 2.000 $–5.000 $ (Einfach) bis 5.000 $–15.000 $+ (Enterprise)."
+      }
+    },
+    {
+      "id": "consultation_general",
+      "topic": "consultation",
+      "tags": ["struggling", "problem", "challenge", "don't know", "not sure", "confused", "need help", "need advice", "guidance", "مشكلة", "ما بعرف", "عندي مشكلة", "محتاج مساعدة", "need consultation", "business help", "بزنس مشكلة"],
+      "answer": {
+        "en": "I'd love to help you figure this out! Many businesses start exactly where you are — with a problem that needs solving or an idea that needs shaping. Tell me:\n\n1. What type of business do you run?\n2. What's the biggest challenge you're facing?\n3. Do you have any systems in place (website, app, dashboard)?\n\nI'll analyze your situation and recommend the best digital solution for you.",
+        "ar": "يسعدني أساعدك تفهم هالموضوع! كثير من الشركات تبدأ من نفس موضعك — مع مشكلة تحتاج حل أو فكرة تحتاج تشكيل. أخبرني:\n\n1. شو نوع شركتك؟\n2. شو أكبر تحدّي تواجهه؟\n3. عندك أي أنظمة حالياً (موقع، تطبيق، داشبورد)؟\n\nرح أحلل وضعك وأقترحلك أفضل حل رقمي.",
+        "ar-LB": "بحب أساعدك تفهم هالموضوع! كتير شركات بتبلش من نفس المكان اللي إنت فيه — مع مشكلة بدها حل أو فكرة بدها ترتيب. خبرني:\n\n1. شو نوع شغلك؟\n2. شو أكبر تحدي عم تواجهه؟\n3. عندك أي أنظمة حالياً (موقع، تطبيق، داشبورد)؟\n\nرح أحلل وضعك وأقترحلك أفضل حل رقمي.",
+        "ar-KH": "يسعدني أساعدك تفهم هالموضوع! كثير من الشركات تبدأ من موضعك — مع مشكلة تحتاج حل أو فكرة تحتاج تشكيل. أخبرني:\n\n1. شو نوع شركتك؟\n2. شو أكبر تحدّي تواجهه؟\n3. عندك أي أنظمة حالياً؟\n\nرح أحلل وضعك وأقترحلك أفضل حل رقمي.",
+        "fr": "J'adorerais vous aider à y voir plus clair ! De nombreuses entreprises commencent exactement là où vous êtes — avec un problème à résoudre ou une idée à structurer. Dites-moi :\n\n1. Quel type d'entreprise avez-vous ?\n2. Quel est le plus grand défi que vous rencontrez ?\n3. Avez-vous des systèmes en place (site, app, tableau de bord) ?\n\nJ'analyserai votre situation et vous recommanderai la meilleure solution numérique.",
+        "de": "Ich helfe Ihnen gerne, das zu verstehen! Viele Unternehmen starten genau dort, wo Sie sind — mit einem Problem oder einer Idee. Erzählen Sie mir:\n\n1. Was für ein Unternehmen führen Sie?\n2. Was ist die größte Herausforderung?\n3. Haben Sie bereits Systeme (Website, App, Dashboard)?\n\nIch analysiere Ihre Situation und empfehle Ihnen die beste digitale Lösung."
+      }
+    },
+    {
+      "id": "ai_agent_info",
+      "topic": "ai_agent_pricing",
+      "tags": ["ai agent", "chatbot", "virtual assistant", "bot", "شات بوت", "روبوت", "ذكاء اصطناعي", "agent", "ki-assistent", "agent ia", "pricing ai", "cost ai", "how much ai", "سعر شات بوت", "تكلفة بوت", "cost of chatbot", "preis ki", "prix agent"],
+      "answer": {
+        "en": "AI Agent / Chatbot projects at Kaydeva typically range from $1,500 – $5,000 depending on:\n- Complexity (simple FAQ bot vs. multi-intent agent)\n- Integrations (CRM, databases, APIs, payment systems)\n- Platforms (website, WhatsApp, Telegram, Slack)\n- Knowledge base size and training data\n- Custom UI/UX design\nSimple chatbots start at ~$1,500. Advanced AI agents with RAG, integrations, and multi-platform support go up to $5,000+.",
+        "ar": "مشاريع الشات بوت ووكلاء الذكاء الاصطناعي في Kaydeva تتراوح عادةً بين $1,500 – $5,000 حسب:\n- التعقيد (بوت أسئلة شائعة بسيط مقابل وكيل متعدد الاستخدامات)\n- التكاملات (CRM، قواعد بيانات، APIs، أنظمة دفع)\n- المنصات (موقع، واتساب، تيليجرام، سلاك)\n- حجم قاعدة المعرفة وبيانات التدريب\n- تصميم UI/UX مخصص\nالبوتات البسيطة تبدأ من ~$1,500. وكلاء الذكاء الاصطناعي المتقدمة مع RAG والتكاملات والدعم المتعدد للمنصات تصل إلى $5,000+.",
+        "ar-LB": "مشاريع الشات بوت والـ AI agents في Kaydeva عموماً من $1,500 – $5,000 حسب:\n- التعقيد (بوت بسيط مقابل وكيل متعدد الاستخدامات)\n- التكاملات (CRM، داتابيز، APIs)\n- المنصات (موقع، واتساب، تيليجرام)\n- حجم المعلومات والتدريب\n- تصميم مخصص\nالبوتات البسيطة من ~$1,500. المتقدمة مع تكاملات ومنصات كتير لـ $5,000+.",
+        "ar-KH": "مشاريع الشات بوت والـ AI agents في Kaydeva عادة من $1,500 – $5,000 حسب:\n- التعقيد\n- التكاملات (CRM، داتابيز، APIs)\n- المنصات (موقع، واتساب، تيليجرام)\n- حجم المعلومات والتدريب\n- تصميم UI/UX مخصص\nالبوتات البسيطة من ~$1,500. المتقدمة لـ $5,000+.",
+        "fr": "Les projets d'Agent IA / Chatbot chez Kaydeva coûtent généralement entre 1 500 € et 5 000 € selon :\n- La complexité (bot FAQ simple vs. agent multi-intentions)\n- Les intégrations (CRM, bases de données, API)\n- Les plateformes (site web, WhatsApp, Telegram, Slack)\n- La taille de la base de connaissances\n- Le design UI/UX personnalisé\nLes bots simples commencent à ~1 500 €. Les agents IA avancés avec RAG et intégrations vont jusqu'à 5 000 €+.",
+        "de": "KI-Assistenten / Chatbot-Projekte bei Kaydeva kosten typischerweise 1.500 € – 5.000 € je nach:\n- Komplexität (einfacher FAQ-Bot vs. Multi-Intent-Assistent)\n- Integrationen (CRM, Datenbanken, APIs)\n- Plattformen (Website, WhatsApp, Telegram, Slack)\n- Wissensbasis-Größe und Trainingsdaten\n- Individuelles UI/UX-Design\nEinfache Chatbots beginnen bei ~1.500 €. Erweiterte KI-Assistenten mit RAG und Integrationen kosten bis zu 5.000 €+."
+      }
+    }
+  ]
+}
