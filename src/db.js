@@ -47,14 +47,23 @@ module.exports = {
 
   // ─── MESSAGES ─────────────────────────────────────────────────────
 
-  addMessage: async (sessionId, { role, content, lang, emotion, intent, kb_score, escalated }) => {
+  addMessage: async (sessionId, { role, content, lang, emotion, intent, kb_score, escalated, channel, dialect, arabizi }) => {
     const ts = nowISO();
 
     await supabase.saveMessage({
       conversation_id: sessionId,
       sender: role === 'user' ? 'user' : 'agent',
       content,
-      timestamp: ts
+      timestamp: ts,
+      lang: lang || 'en',
+      emotion: emotion || 'neutral',
+      emotion_intensity: 0,
+      intent: intent || 'question',
+      kb_score: kb_score || 0,
+      escalated: escalated || false,
+      channel: channel || 'web',
+      dialect: dialect || null,
+      arabizi: arabizi || false,
     });
 
     const sessionRow = await supabase.getConversation(sessionId);

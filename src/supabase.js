@@ -147,14 +147,23 @@ const incrementConversationMessages = async (id) => {
 
 // ─── MESSAGES ─────────────────────────────────────────────────────
 
-const saveMessage = async ({ conversation_id, sender, content, timestamp }) => {
+const saveMessage = async ({ conversation_id, sender, content, timestamp, lang, emotion, emotion_intensity, intent, kb_score, escalated, channel, dialect, arabizi }) => {
   const payload = {
     conversation_id: conversation_id || 'anonymous_session',
     sender: sender === 'bot' ? 'agent' : (sender === 'user' ? 'user' : 'agent'),
     message: content || '',
     email: sender === 'user' ? 'client@kaydeva.com' : 'bot@kaydeva.com',
     name: sender === 'user' ? 'Client' : 'Kaydeva Bot',
-    timestamp: timestamp || nowISO()
+    timestamp: timestamp || nowISO(),
+    lang: lang || 'en',
+    emotion: emotion || 'neutral',
+    emotion_intensity: emotion_intensity || 0,
+    intent: intent || 'question',
+    kb_score: kb_score || 0,
+    escalated: escalated || false,
+    channel: channel || 'web',
+    dialect: dialect || null,
+    arabizi: arabizi || false,
   };
   return await postToSupabase('messages', payload);
 };

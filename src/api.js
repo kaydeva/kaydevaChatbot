@@ -176,10 +176,173 @@ const route = (req, res) => {
   // ---- Analytics endpoint ----
   if (pathname === '/api/analytics' && req.method === 'GET') {
     (async () => {
-      const stats = await db.sessionStats();
-      const topQuestions = await db.topQuestions(10);
-      res.writeHead(200, { 'Content-Type': 'application/json' });
-      res.end(JSON.stringify({ stats, topQuestions }));
+      try {
+        const stats = await db.sessionStats();
+        const topQuestions = await db.topQuestions(10);
+        res.writeHead(200, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ stats, topQuestions }));
+      } catch (err) {
+        res.writeHead(500, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ error: err.message }));
+      }
+    })();
+    return;
+  }
+
+  // ---- Advanced Analytics endpoint (for dashboard charts) ----
+  if (pathname === '/api/analytics/advanced' && req.method === 'GET') {
+    (async () => {
+      try {
+        const headers = {
+          'apikey': process.env.SUPABASE_KEY,
+          'Authorization': `Bearer ${process.env.SUPABASE_KEY}`,
+          'Content-Type': 'application/json'
+        };
+        const base = process.env.SUPABASE_URL;
+
+        // Fetch all data in parallel
+        const [convResp, msgResp, orderResp, escResp, rateResp] = await Promise.all([
+          fetch(`${base}/rest/v1/conversations?select=language,main_intent,success,converted_to_order,total_messages,started_at,ended_at,created_at&limit=10000`, { headers }),
+          fetch(`${base}/rest/v1/messages?select=sender,lang,emotion,emotion_intensity,intent,kb_score,escalated,channel,created_at&limit=10000`, { headers }),
+          fetch(`${base}/rest/v1/orders?select=service,status,lang,channel,budget,created_at&limit=10000`, { headers }),
+          fetch(`${base}/rest/v1/escalations?select=resolved,lang,channel,created_at&limit=10000`, { headers }),
+          fetch(`${base}/rest/v1/ratings?select=stars,badge,points,lang,created_at&limit=10000`, { headers }),
+        ]);
+
+        const conversations = await convResp.json();
+        const messages = await msgResp.json();
+        const orders = await orderResp.json();
+        const escalations = await escResp.json();
+        const ratings = await rateResp.json();
+
+        // --- Language Distribution ---
+        const langDist = {};
+        conversations.forEach(c => { const l = c.language || 'en'; langDist[l] = (langDist[l] || 0) + 1; });
+
+        // --- Intent Distribution ---
+        const intentDist = {};
+        conversations.forEach(c => { const i = c.main_intent || 'other'; intentDist[i] = (intentDist[i] || 0) + 1; });
+
+        // --- Emotion Distribution (from messages) ---
+        const emotionDist = {};
+        messages.filter(m => m.sender === 'user').forEach(m => { const e = m.emotion || 'neutral'; emotionDist[e] = (emotionDist[e] || 0) + 1; });
+
+        // --- Service Popularity ---
+        const serviceDist = {};
+        orders.forEach(o => { const s = o.service || 'Unknown'; serviceDist[s] = (serviceDist[s] || 0) + 1; });
+
+        // --- Order Status Breakdown ---
+        const orderStatusDist = {};
+        orders.forEach(o => { const s = o.status || 'new'; orderStatusDist[s] = (orderStatusDist[s] || 0) + 1; });
+
+        // --- Channel Distribution ---
+        const channelDist = {};
+        orders.forEach(o => { const c = o.channel || 'web'; channelDist[c] = (channelDist[c] || 0) + 1; });
+
+        // --- Escalation Resolution Rate ---
+        const totalEsc = escalations.length;
+        const resolvedEsc = escalations.filter(e => e.resolved).length;
+        const escResolutionRate = totalEsc > 0 ? ((resolvedEsc / totalEsc) * 100).toFixed(1) : '0';
+
+        // --- Bot Success Rate ---
+        const totalConv = conversations.length;
+        const successConv = conversations.filter(c => c.success).length;
+        const botSuccessRate = totalConv > 0 ? ((successConv / totalConv) * 100).toFixed(1) : '0';
+
+        // --- Conversion Rate ---
+        const convertedConv = conversations.filter(c => c.converted_to_order).length;
+        const conversionRate = totalConv > 0 ? ((convertedConv / totalConv) * 100).toFixed(1) : '0';
+
+        // --- Average Messages Per Conversation ---
+        const totalMsgs = conversations.reduce((sum, c) => sum + (c.total_messages || 0), 0);
+        const avgMsgsPerConv = totalConv > 0 ? (totalMsgs / totalConv).toFixed(1) : '0';
+
+        // --- Rating Distribution ---
+        const ratingDist = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
+        ratings.filter(r => r.stars > 0).forEach(r => { ratingDist[r.stars] = (ratingDist[r.stars] || 0) + 1; });
+
+        // --- Badge Distribution ---
+        const badgeDist = {};
+        ratings.filter(r => r.badge).forEach(r => { badgeDist[r.badge] = (badgeDist[r.badge] || 0) + 1; });
+
+        // --- Time Series: Chats per day (last 30 days) ---
+        const chatsByDay = {};
+        const now = new Date();
+        for (let i = 29; i >= 0; i--) {
+          const d = new Date(now);
+          d.setDate(d.getDate() - i);
+          const key = d.toISOString().split('T')[0];
+          chatsByDay[key] = 0;
+        }
+        conversations.forEach(c => {
+          if (c.created_at) {
+            const day = c.created_at.split('T')[0];
+            if (chatsByDay[day] !== undefined) chatsByDay[day]++;
+          }
+        });
+
+        // --- Time Series: Orders per day (last 30 days) ---
+        const ordersByDay = { ...chatsByDay };
+        Object.keys(ordersByDay).forEach(k => ordersByDay[k] = 0);
+        orders.forEach(o => {
+          if (o.created_at) {
+            const day = o.created_at.split('T')[0];
+            if (ordersByDay[day] !== undefined) ordersByDay[day]++;
+          }
+        });
+
+        // --- Time Series: Messages per day (last 30 days) ---
+        const msgsByDay = { ...chatsByDay };
+        Object.keys(msgsByDay).forEach(k => msgsByDay[k] = 0);
+        messages.forEach(m => {
+          if (m.created_at) {
+            const day = m.created_at.split('T')[0];
+            if (msgsByDay[day] !== undefined) msgsByDay[day]++;
+          }
+        });
+
+        // --- Escalation Language Breakdown ---
+        const escLangDist = {};
+        escalations.forEach(e => { const l = e.lang || 'en'; escLangDist[l] = (escLangDist[l] || 0) + 1; });
+
+        // --- Message Intent Breakdown ---
+        const msgIntentDist = {};
+        messages.filter(m => m.sender === 'user').forEach(m => { const i = m.intent || 'question'; msgIntentDist[i] = (msgIntentDist[i] || 0) + 1; });
+
+        // --- KB Score Average ---
+        const kbScores = messages.filter(m => m.kb_score > 0).map(m => m.kb_score);
+        const avgKbScore = kbScores.length > 0 ? (kbScores.reduce((a, b) => a + b, 0) / kbScores.length).toFixed(2) : '0';
+
+        res.writeHead(200, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({
+          langDist,
+          intentDist,
+          emotionDist,
+          serviceDist,
+          orderStatusDist,
+          channelDist,
+          escResolutionRate,
+          botSuccessRate,
+          conversionRate,
+          avgMsgsPerConv,
+          ratingDist,
+          badgeDist,
+          chatsByDay,
+          ordersByDay,
+          msgsByDay,
+          escLangDist,
+          msgIntentDist,
+          avgKbScore,
+          totalConv,
+          totalMsgs: messages.length,
+          totalOrders: orders.length,
+          totalEsc,
+          totalRatings: ratings.length,
+        }));
+      } catch (err) {
+        res.writeHead(500, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ error: err.message }));
+      }
     })();
     return;
   }
