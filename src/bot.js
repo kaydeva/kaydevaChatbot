@@ -881,6 +881,16 @@ const handleMessage = async ({ sessionId, channel = 'web', text = '', lang: lang
 
   // 1. Mid-Order Flow continuation
   if (orderState.step !== ORDER_FLOW.idle) {
+    // If user is switching to a new intent (consultation, help me think, etc.), reset order state and fall through
+    const lowerForReset = text.toLowerCase();
+    const isSwitchingIntent = HELP_ME_THINK_PATTERNS.some(p => p.test(text)) ||
+      /\b(?:talk|speak|chat|connect|reach|contact|book|schedule)\s+(?:to\s+|with\s+)?(?:kathy|kawthar)\b/i.test(lowerForReset) ||
+      /\b(?:help\s+me\s+(?:gather|collect|organize|figure|think|clarify|find))\b/i.test(lowerForReset) ||
+      THANK_YOU_PATTERNS.some(p => p.test(text));
+    if (isSwitchingIntent) {
+      resetOrderState(sessionId);
+    } else {
+
     if (!orderState.lang && detectedLang) orderState.lang = detectedLang;
     const orderLang = orderState.lang || lang;
     L = (translations) => translations[orderLang] || translations.en;
@@ -1050,6 +1060,7 @@ const handleMessage = async ({ sessionId, channel = 'web', text = '', lang: lang
     }
     const forceArabizi = orderLang === 'ar-LB' || orderLang === 'ar-KH';
     return finalizeReplies({ replies, lang: orderLang, flowReset: true, finished: result.finished }, forceArabizi);
+    } // end else (order flow)
   }
 
   // 2. Check rating submission
