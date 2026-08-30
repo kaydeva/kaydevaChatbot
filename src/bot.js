@@ -5,7 +5,7 @@ const { emotionScores } = require('./emotion');
 const { searchKB, getRelevantKBContext, smartFallbackAnswer, KB_THRESHOLDS } = require('./rag');
 const { generateSmartAnswer, llmPreliminaryAnswer, configured: llmConfigured } = require('./llm');
 const { executeThinkingEngine, analyzeAndAnswerQuery, isPricingQuery, consultationEngine } = require('./analyzer');
-const { sendEmail, buildOrderEmailBody, buildEscalationEmailBody } = require('./mail');
+const { sendEmail, buildOrderEmailBody, buildEscalationEmailBody, buildConsultationEmailBody } = require('./mail');
 const db = require('./db');
 
 // ---- Constants ----
@@ -1115,6 +1115,27 @@ const handleMessage = async ({ sessionId, channel = 'web', text = '', lang: lang
     // Now transition to collecting_contact
     consultationStates.set(sessionId, { analysis, step: 'collecting_contact', originalMessage: combinedText });
 
+    // Send early notification to Kathy — analysis is ready, contact not yet collected
+    const earlyEmailBody = buildConsultationEmailBody({
+      originalMessage: combinedText,
+      businessTypes: analysis.businessTypes,
+      problems: analysis.problems,
+      services: analysis.services,
+      serviceNames: analysis.serviceNames,
+      contact: null,
+      lang,
+      channel,
+      created_at: new Date().toISOString(),
+      analysisText: analysis.analysis,
+      phase: 'analysis',
+    });
+    sendEmail({
+      type: 'consultation',
+      subject: `📋 New Consultation: ${(analysis.serviceNames || analysis.services || ['General'])[0] || 'General'} — ${(analysis.businessTypes || ['Unknown'])[0] || 'User Idea'}`,
+      body: earlyEmailBody,
+      recipient: OWNER_EMAIL,
+    }).catch(err => console.error('[Consultation Early Email Error]', err));
+
     const consultIntroReplies = {
       en: `I love where this is going! 🔥 Here's what I found after analyzing your idea:`,
       ar: `فكرة رائعة! 🔥 هذا يلي لقيته بعد ما حللت فكرتك:`,
@@ -1194,26 +1215,24 @@ const handleMessage = async ({ sessionId, channel = 'web', text = '', lang: lang
       console.error('[Consultation DB Error]', e);
     }
 
-    // Send email to Kathy
-    const emailBody = `📋 NEW CONSULTATION REQUEST
-━━━━━━━━━━━━━━━━━━━━━━━━━━
-🗣 Customer Message: ${pendingConsultation.originalMessage}
-🏢 Business Type: ${analysis.businessTypes.join(', ') || 'Not detected'}
-⚠️ Problems: ${analysis.problems.join(', ') || 'Not specified'}
-💡 Recommended Services: ${serviceLabels}
-📧 Contact: ${contactInfo || 'Not provided'}
-🌐 Channel: ${channel}
-💬 Language: ${lang}
-⏰ Time: ${new Date().toISOString()}
-━━━━━━━━━━━━━━━━━━━━━━━━━━
-Analysis Summary:
-${analysis.analysis}
-`;
-
+    // Send email to Kathy — contact collected, full consultation ready
+    const contactEmailBody = buildConsultationEmailBody({
+      originalMessage: pendingConsultation.originalMessage,
+      businessTypes: analysis.businessTypes,
+      problems: analysis.problems,
+      services: analysis.services,
+      serviceNames: analysis.serviceNames,
+      contact: contactInfo,
+      lang,
+      channel,
+      created_at: new Date().toISOString(),
+      analysisText: analysis.analysis,
+      phase: 'contact',
+    });
     sendEmail({
       type: 'consultation',
-      subject: `New Consultation: ${businessLabel} — ${serviceLabels.substring(0, 50)}`,
-      body: emailBody,
+      subject: `📋 Consultation Contact: ${businessLabel} — ${serviceLabels.substring(0, 50)}`,
+      body: contactEmailBody,
       recipient: OWNER_EMAIL,
     }).catch(err => console.error('[Consultation Email Error]', err));
 
@@ -1481,6 +1500,27 @@ ${analysis.analysis}
   if (intent === 'consultation') {
     const analysis = consultationEngine(text, lang);
     consultationStates.set(sessionId, { analysis, step: 'collecting_contact', originalMessage: text });
+
+    // Send early notification to Kathy — analysis is ready, contact not yet collected
+    const earlyEmailBody = buildConsultationEmailBody({
+      originalMessage: text,
+      businessTypes: analysis.businessTypes,
+      problems: analysis.problems,
+      services: analysis.services,
+      serviceNames: analysis.serviceNames,
+      contact: null,
+      lang,
+      channel,
+      created_at: new Date().toISOString(),
+      analysisText: analysis.analysis,
+      phase: 'analysis',
+    });
+    sendEmail({
+      type: 'consultation',
+      subject: `📋 New Consultation: ${(analysis.serviceNames || analysis.services || ['General'])[0] || 'General'} — ${(analysis.businessTypes || ['Unknown'])[0] || 'User Idea'}`,
+      body: earlyEmailBody,
+      recipient: OWNER_EMAIL,
+    }).catch(err => console.error('[Consultation Early Email Error]', err));
 
     const consultIntroReplies = {
       en: `I'd love to help you figure this out! 💡`,
