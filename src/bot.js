@@ -108,6 +108,25 @@ const CONTACT_KATHY_PATTERNS = [
   /\b(?:comment\s+(?:réserver|prendre\s+un\s+rendez-vous))\b/i,
   /\b(?:wie\s+(?:kann\s+)?(?:ich\s+)?(?:buchen|vereinbaren))\b/i,
 ];
+const HELP_ME_THINK_PATTERNS = [
+  /\b(?:help\s+me\s+(?:gather|collect|organize|figure\s+out|think|clarify|sort\s+out|find)\s+(?:my\s+)?(?:thoughts?|ideas?|brainstorm))\b/i,
+  /\b(?:i\s+(?:don'?t\s+know|am?\s+not\s+sure|have\s+no\s+idea)\s+(?:what|which|how)\s+(?:i\s+)?(?:need|want|should|must))\b/i,
+  /\b(?:find\s+(?:me\s+)?(?:a\s+)?(?:smart|good|better|best|right|perfect)\s+(?:solution|idea|approach|strategy|way))\b/i,
+  /\b(?:i'?m\s+(?:lost|confused|stuck|overwhelmed|undecided|uncertain)\s+(?:about|on|with|regarding)?)\b/i,
+  /\b(?:can\s+you\s+help\s+me\s+(?:think|figure|decide|choose|pick|find|understand))\b/i,
+  /\b(?:what\s+(?:do|should|can)\s+(?:i|we)\s+(?:do|need|use|go\s+with|choose))\b/i,
+  /\b(?:بدي\s+(?:حكي|فكر|اساعدني\s+افهم|افتكر))\b/i,
+  /\b(?:ما\s+بعرف\s+(?:شو|ليش|كيف)\s+(?:بدي|لازم|apor))\b/i,
+  /\b(?:ساعدني\s+(?:افهم|افكر|اختار|أحصل\s+على))\b/i,
+  /\b(?:حاب\s+(?:فكر|احكي|اساعدك\s+تفهم))\b/i,
+  /\b(?:mch\s+(?:3aref|3arfe)\s+(?:shu|sho))\b/i,
+  /\b(?:baddi\s+haki|baddi\s+faker|3am\s+think)\b/i,
+  /\b(?:aide[\s-]moi\s+(?:à\s+)?(?:réfléchir|penser|comprendre|trouver|organiser))\b/i,
+  /\b(?:je\s+(?:ne\s+)?(?:sais|sais\s+pas)\s+(?:pas\s+)?(?:ce\s+qu|quelle|quel|comment))\b/i,
+  /\b(?:helf\s+mir\s+(?:beim\s+)?(?:denken|nachdenken|überlegen|finden|verstehen))\b/i,
+  /\b(?:ich\s+(?:weiß|weiss)\s+nicht\s+(?:was|wie|welche|welcher|welches))\b/i,
+  /\b(?:ich\s+bin\s+(?:verloren|überfordert|verwirrt|unsicher))\b/i,
+];
 const RATING_PATTERN = /^\s*([1-5])\s*(?:[\/\s]*5)?\s*(★|stars?|نجمة|نجم|نجوم|etoile|sterne)\b(?:\s+(.*))?$/i;
 const MULTILINGUAL_SUGGESTIONS = {
   en: [
@@ -1070,8 +1089,47 @@ const handleMessage = async ({ sessionId, channel = 'web', text = '', lang: lang
     replies.push({ type: 'text', text: typoMsg[lang] || typoMsg.en });
   }
 
-  // 2c. Check if user is in a consultation contact-collection flow
+  // 2c. Check if user is in a consultation multi-turn flow
   const pendingConsultation = consultationStates.get(sessionId);
+
+  // Multi-turn: user answered clarifying questions — combine messages and analyze
+  if (pendingConsultation && pendingConsultation.step === 'collecting_details') {
+    const prevMessages = pendingConsultation.collectedMessages || [];
+    prevMessages.push(text);
+    const combinedText = prevMessages.join(' ');
+
+    // Re-analyze with combined context
+    const analysis = consultationEngine(combinedText, lang);
+
+    // Now transition to collecting_contact
+    consultationStates.set(sessionId, { analysis, step: 'collecting_contact', originalMessage: combinedText });
+
+    const consultIntroReplies = {
+      en: `Great, now I have a clearer picture! 💡`,
+      ar: `ممتاز، الحين صار عندي صورة أوضح! 💡`,
+      'ar-LB': `حلو، هلق صارت عندي صورة أوضح! 💡`,
+      'ar-KH': `ممتاز، الحين صارت عندي صورة أوضح! 💡`,
+      fr: `Super, j'ai maintenant une image plus claire ! 💡`,
+      de: `Super, jetzt habe ich ein klareres Bild! 💡`,
+    };
+    const introText = consultIntroReplies[lang] || consultIntroReplies.en;
+
+    const consultContactReplies = {
+      en: `\n\nWould you like to share your contact info (email / phone / WhatsApp) so Kathy can discuss this with you in detail? Or type "skip" to continue chatting with me.`,
+      ar: `\n\nهل تريد مشاركة بيانات التواصل (البريد / رقم الهاتف / واتساب) لكي تستطيع Kathy مناقشة هذا معك بالتفاصيل؟ أو اكتب "تخطي" لتكمل معي.`,
+      'ar-LB': `\n\nبدك تترك بيانات التواصل (إيميل / رقم / واتساب) لحتى Kathy تحكي معك بالتفاصيل؟ أو اكتب "skip" لتكمل معي.`,
+      'ar-KH': `\n\nبدك تترك بيانات التواصل (ايميل / رقم / واتساب) عشان Kathy تناقشك بالتفاصيل؟ أو اكتب "تخطي" لتكمل معي.`,
+      fr: `\n\nSouhaitez-vous partager vos coordonnées (email / téléphone / WhatsApp) pour que Kathy puisse en discuter avec vous en détail ? Ou tapez "skip".`,
+      de: `\n\nMöchten Sie Ihre Kontaktdaten teilen (E-Mail / Telefon / WhatsApp), damit Kathy dies im Detail mit Ihnen besprechen kann? Oder tippen Sie "skip".`,
+    };
+    const contactText = consultContactReplies[lang] || consultContactReplies.en;
+
+    const fullConsultMsg = `${introText}\n\n${analysis.analysis}${contactText}`;
+    replies.push({ type: 'text', text: fullConsultMsg });
+    await db.addMessage(sessionId, { role: 'bot', content: fullConsultMsg, lang, emotion: 'helpful', intent: 'consultation', kb_score: 1, escalated: 0 });
+    return finalizeReplies({ replies, lang, flowReset: true });
+  }
+
   if (pendingConsultation && pendingConsultation.step === 'collecting_contact') {
     consultationStates.delete(sessionId);
     const contactInfo = text.trim().toLowerCase() === 'skip' ? null : text.trim();
@@ -1436,6 +1494,24 @@ ${analysis.analysis}
     const fullConsultMsg = `${introText}\n\n${analysis.analysis}${contactText}`;
     replies.push({ type: 'text', text: fullConsultMsg });
     await db.addMessage(sessionId, { role: 'bot', content: fullConsultMsg, lang, emotion: 'helpful', intent: 'consultation', kb_score: 1, escalated: 0 });
+    return finalizeReplies({ replies, lang, flowReset: true });
+  }
+
+  if (intent === 'help_me_think') {
+    // Store the user's message and enter multi-turn consultation flow
+    consultationStates.set(sessionId, { analysis: null, step: 'collecting_details', originalMessage: text, collectedMessages: [text], lang });
+
+    const thinkReplies = {
+      en: `I'd love to help you think this through! 💡 To give you the best guidance, I need to understand your situation better.\n\n**Tell me a bit more:**\n1. What's your business or project about? (e.g., restaurant, online store, app idea, graduation project...)\n2. What's the main challenge or goal you're working on?\n3. Do you have any preferences for the solution? (website, app, dashboard, automation...)\n\nYou can reply all at once or one by one — whatever feels natural!`,
+      ar: `يسعدني أساعدك تفهم الموضوع! 💡 عشان أعطيك أفضل توجيه، لازم أفهم وضعك أكتر.\n\n**أخبرني شوي أكتر:**\n1. شو بزنسك أو مشروعك عن شو؟ (مطعم، متجر إلكتروني، فكرة تطبيق، مشروع تخرج...)\n2. شو التحدي الرئيسي أو الهدف يلي تشتغل عليه؟\n3. عندك تفضيلات للحل؟ (موقع، تطبيق، داشبورد، أتمتة...)\n\nتقدر ترد كل شي مرة وحدة أو بالتدريج — كيف ما تحب!`,
+      'ar-LB': `مساعدك كتير تفهم الموضوع! 💡 عشان أعطيك أحلى توجيه، لازم أفهم وضعك أكتر.\n\n**خبرني شوي أكتر:**\n1. شو بزنسك أو مشروعك؟ (مطعم، متجر، فكرة تطبيق، مشروع تخرج...)\n2. شو أكبر تحدي أو هدف تشتغل عليه؟\n3. عندك تفضيلات للحل؟ (موقع، تطبيق، داشبورد، أتمتة...)\n\nتقدر ترد كل شي مرة وحدة أو بالتدريج — يللا كيف ما تحب!`,
+      'ar-KH': `يسعدني أساعدك تفهم الموضوع! 💡 عشان أعطيك أفضل توجيه، لازم أفهم وضعك أكتر.\n\n**خبرني شوي أكتر:**\n1. شو بزنسك أو مشروعك؟ (مطعم، متجر، فكرة تطبيق، مشروع تخرج...)\n2. شو أكبر تحدي أو هدف تشتغل عليه؟\n3. عندك تفضيلات للحل؟ (موقع، تطبيق، لوحة تحكم، أتمتة...)\n\nتقدر ترد كل شي مرة وحدة أو بالتدريج — كيف ما تحب!`,
+      fr: `J'adorerais vous aider à réfléchir ! 💡 Pour vous guider au mieux, j'ai besoin de mieux comprendre votre situation.\n\n**Dites-moi un peu plus :**\n1. Quel est votre business ou projet ? (restaurant, boutique en ligne, idée d'app, projet de fin d'études...)\n2. Quel est le principal défi ou objectif que vous poursuivez ?\n3. Avez-vous des préférences pour la solution ? (site web, app, tableau de bord, automatisation...)\n\nVous pouvez répondre d'un coup ou progressivement — comme vous préférez !`,
+      de: `Ich helfe Ihnen gerne beim Nachdenken! 💡 Um Ihnen die beste Beratung zu geben, muss ich Ihre Situation besser verstehen.\n\n**Erzählen Sie mir ein wenig mehr:**\n1. Worum geht es in Ihrem Geschäft oder Projekt? (Restaurant, Online-Shop, App-Idee, Abschlussprojekt...)\n2. Was ist die größte Herausforderung oder das Ziel, an dem Sie arbeiten?\n3. Haben Sie Präferenzen für die Lösung? (Website, App, Dashboard, Automatisierung...)\n\nSie können alles auf einmal oder nach und nach antworten — wie es Ihnen am besten gefällt!`,
+    };
+    const thinkText = thinkReplies[lang] || thinkReplies.en;
+    replies.push({ type: 'text', text: thinkText });
+    await db.addMessage(sessionId, { role: 'bot', content: thinkText, lang, emotion: 'helpful', intent: 'help_me_think', kb_score: 1, escalated: 0 });
     return finalizeReplies({ replies, lang, flowReset: true });
   }
 
@@ -1822,6 +1898,7 @@ const detectIntent = (text, lang, dialect, arabizi) => {
   const CONSULTATION_GROWTH_WORDS_FR = ['croissance', 'expansion', 's\'améliorer', 'améliorer', 'moderniser', 'numérique', 'digitaliser', 'en ligne'];
   const CONSULTATION_GROWTH_WORDS_DE = ['Wachstum', 'Expansion', 'verbessern', 'modernisieren', 'digital', 'online werden'];
 
+  const hasHelpMeThink = HELP_ME_THINK_PATTERNS.some(p => p.test(text));
   const hasConsultationProblem = CONSULTATION_PROBLEM_EN.test(text) || CONSULTATION_PROBLEM_AR.test(text) || CONSULTATION_PROBLEM_WORDS_FR.some(w => lower.includes(w)) || CONSULTATION_PROBLEM_WORDS_DE.some(w => lower.includes(w));
   const hasConsultationIdea = CONSULTATION_IDEA_WORDS.test(text) || CONSULTATION_IDEA_AR.test(text) || CONSULTATION_IDEA_WORDS_FR.some(w => lower.includes(w)) || CONSULTATION_IDEA_WORDS_DE.some(w => lower.includes(w));
   const hasConsultationGrowth = CONSULTATION_GROWTH_WORDS.test(text) || CONSULTATION_GROWTH_AR.test(text) || CONSULTATION_GROWTH_WORDS_FR.some(w => lower.includes(w)) || CONSULTATION_GROWTH_WORDS_DE.some(w => lower.includes(w));
@@ -1838,6 +1915,9 @@ const detectIntent = (text, lang, dialect, arabizi) => {
     (hasConsultationIdea && hasConsultationProblem && isLongMessage) ||
     (hasConsultationIdea && hasConsultationGrowth && isLongMessage) ||
     (hasConsultationProblem && hasConsultationGrowth);
+
+  // "Help me think" intent — user is confused and wants guidance, always triggers consultation
+  if (hasHelpMeThink) return 'help_me_think';
 
   if (shouldConsult) return 'consultation';
 

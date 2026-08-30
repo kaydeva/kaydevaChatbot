@@ -522,6 +522,25 @@ const BUSINESS_KEYWORDS = {
   consulting: ['consulting', 'advisor', 'consultant', 'strategy', 'business consulting', 'management consulting', 'business advice', 'استشارات', ' مستشار', 'استشارة', 'استشاري', 'استشارات أعمال', 'moshawara', 'mushawir', 'istisharat', 'conseil', 'consultant', 'stratégie', 'beratung', 'berater', 'strategie', 'unternehmensberatung'],
   logistics: ['logistics', 'shipping', 'delivery', 'courier', 'freight', 'supply chain', 'warehouse', 'distribution', 'fulfillment', 'last mile', 'شحن', 'لوجستيات', 'توصيل', 'شحن بضائع', 'توزيع', 'مستودع', 'logistics', 'livraison', 'expédition', 'chaîne d\'approvisionnement', 'entrepôt', 'logistik', 'lieferung', 'versand', 'lager', 'verteilung'],
   ecommerce_general: ['ecommerce', 'e-commerce', 'e commerce', 'online shop', 'online business', 'dropshipping', 'retail', 'wholesale', 'تجارة إلكترونية', 'متجر إلكتروني', 'ecommerce', 'eshop', 'commerce en ligne', 'vente en ligne', 'grosshandel', 'einzelhandel', 'online-handel'],
+  education_platform: ['online course', 'e-learning', 'elearning', 'lms', 'learning platform', 'tutoring platform', 'online academy', 'course platform', 'online learning', 'e course', 'دورات أونلاين', 'منصة تعليمية', 'أكاديمية أونلاين', 'تعلم أونلاين', 'دورة أونلاين', 'plateforme éducative', 'cours en ligne', 'formation en ligne', 'e-learning plattform', 'online-kurs', 'lernplattform', 'bildung online'],
+  event_management: ['event', 'events', 'wedding', 'conference', 'seminar', 'workshop', 'party planning', 'event planning', 'venue', 'banquet', 'gala', 'exhibition', 'fair', 'فعالية', 'فعاليات', 'مؤتمر', 'حفل', 'خطوبة', 'زفاف', 'اتفاق', ' Organisation', 'événement', 'mariage', 'conférence', 'séminaire', 'atelier', 'veranstaltung', 'hochzeit', 'konferenz', 'seminar', 'workshop'],
+  health_tech: ['telemedicine', 'telehealth', 'health app', 'wellness app', 'mental health app', 'fitness tracker', 'health tracking', 'wellness platform', 'طب عن بُعد', 'تطبيق صحي', 'صحة نفسية', 'تتبع صحي', 'تطبيق لياقة', 'télémédicine', 'santé numérique', 'application santé', 'bien-être', 'telemedizin', 'gesundheits-app', 'wellness-app', 'fitness-tracker'],
+  fintech: ['payment gateway', 'fintech', 'digital payment', 'mobile payment', 'wallet app', 'insurtech', 'insurtech platform', 'lending platform', 'bnpl', 'buy now pay later', 'بوابة دفع', 'تقنية مالية', 'محفظة رقمية', 'دفع إلكتروني', 'تأمين رقمي', 'loan app', 'paylater', 'paiement', 'fintech', 'assurance', 'porte-monnaie', 'zahlung', 'finanztechnik', 'versicherung', 'digitalbezahung'],
+  subscription_box: ['subscription box', 'monthly box', 'curated box', 'mystery box', 'recurring delivery', 'box subscription', 'monthly subscription', 'صندوق اشتراك', 'توصيل شهري', 'اشتراك شهري', 'caisse abonnement', 'livraison récurrente', 'box d\'abonnement', 'abonnementsbox', 'monatliche box', 'abo-box'],
+  coworking: ['coworking', 'shared office', 'shared space', 'flex desk', 'hot desk', 'office rental', 'co-working', 'workspace', 'مكتب مشترك', 'مساحة عمل مشتركة', 'مكتب مشترك', 'espace de coworking', 'bureau partagé', 'espace de travail', 'coworking', 'geteiltes büro', 'arbeitsplatz', 'büro mieten'],
+  media_production: ['video production', 'film production', 'animation studio', 'motion graphics', 'podcast production', 'media agency', 'post production', 'editing studio', 'إنتاج فيديو', 'مونتاج', 'أنيميشن', 'استوديو', 'إنتاج', 'production vidéo', 'animation', 'studio', 'montage', 'videoproduktion', 'animationsstudio', 'medienproduktion'],
+  saas: ['saas', 'software as a service', 'cloud software', 'web app', 'microservice', 'api platform', 'saas product', 'saas platform', 'برمجيات سحابية', 'منصة saas', 'تطبيق ويب', 'logiciel saas', 'plateforme saas', 'cloud-software', 'web-app', 'saas-plattform', 'saas-produkt'],
+  real_estate_platform: ['property listing', 'real estate platform', 'property management', 'rental platform', 'booking system for properties', 'property portal', 'lease management', 'منصة عقارات', 'إدارة عقارات', 'حجز عقارات', 'portail immobilier', 'gestion locative', 'plateforme immobilière', 'immobilienplattform', 'objektverwaltung', 'mietverwaltung'],
+  food_delivery: ['food delivery', 'meal delivery', 'cloud kitchen', 'ghost kitchen', 'dark kitchen', 'meal kit', 'food ordering', 'delivery app', 'توصيل أكل', 'مطبخ سحابي', 'توصيل وجبات', 'تطبيق توصيل', 'livraison de repas', 'cuisine fantôme', 'livraison alimentaire', 'lieferdienst', 'ghost kitchen', 'essenslieferung', 'liefer-app'],
+  personal_brand: ['personal brand', 'influencer brand', 'thought leadership', 'public speaking', 'author', 'speaker', 'personal branding', 'براند شخصي', 'مؤثر', 'حضور رقمي', 'بناء براند', ' marque personnelle', 'influenceur', 'personal branding', 'persönliche marke', 'meinungsführer', 'redner'],
+  marketplace: ['marketplace', 'multi-vendor', 'two-sided platform', 'aggregator', 'directory platform', 'listing platform', 'vendor marketplace', 'سوق إلكتروني', 'منصة بيع', 'multi vendor', 'marketplace', 'multi-vendeurs', 'place de marché', 'annuaire', 'marktplattform', 'multi-vendor', 'verzeichnis'],
+  iot_hardware: ['iot', 'smart home', 'smart device', 'sensor', 'wearable', 'hardware product', 'embedded system', 'iot platform', 'أجهزة ذكية', 'إنترنت الأشياء', 'حسّاسات', 'أجهزة wearable', 'objet connecté', 'domotique', 'capteur', 'iot', 'smart home', 'sensor', 'wearable', 'hardware'],
+  online_community: ['online community', 'membership site', 'community platform', 'forum', 'membership platform', 'online group', 'community building', 'مجتمع أونلاين', 'منصة عضوية', 'منتدى', ' communauté en ligne', 'plateforme membership', 'forum', 'online-gemeinschaft', 'mitgliedschaft', 'community-plattform'],
+  print_on_demand: ['print on demand', 'pod', 'custom merchandise', 'merch store', 'branded products', 'custom printing', 'طباعة عند الطلب', 'منتجات مطبوعة', 'merchandise', 'impression à la demande', 'produits personnalisés', 'print-on-demand', 'personalisierte produkte'],
+  nonprofit_platform: ['donation platform', 'fundraising', 'charity platform', 'donor management', 'crowdfunding', 'grant management', 'منصة تبرعات', 'تجمع تبرعات', 'إدارة مانحين', 'plateforme de dons', 'collecte de fonds', 'spendenplattform', 'spendenverwaltung', 'fundraising-plattform'],
+  booking_service: ['booking service', 'appointment scheduling', 'reservation system', 'online booking', 'calendar management', 'scheduling tool', 'حجز مواعيد', 'نظام حجز', 'إدارة مواعيد', 'prise de rendez-vous', 'système de réservation', 'terminplanung', 'buchungssystem', 'kalenderverwaltung'],
+  analytics_platform: ['analytics platform', 'data platform', 'business intelligence', 'data visualization', 'reporting tool', 'kpi dashboard', 'منصة تحليلات', 'ذكاء أعمال', ' تصور بيانات', 'plateforme analytique', 'business intelligence', 'analyseplattform', 'datenplattform', 'geschäftsintelligenz'],
+  social_platform: ['social platform', 'social network', 'community app', 'social app', 'dating app', 'networking platform', 'منصة تواصل اجتماعي', 'شبكة اجتماعية', 'تطبيق تواصل', 'réseau social', 'plateforme sociale', 'soziales netzwerk', 'socialplattform'],
 };
 
 const PROBLEM_KEYWORDS = {
@@ -538,6 +557,18 @@ const PROBLEM_KEYWORDS = {
   inventory: ['inventory', 'stock', 'warehouse', 'running out', 'out of stock', 'overstock', 'stock management', 'inventory tracking', 'مخزون', 'بضاعة', 'مستودع', 'نفدت', 'مخزون وافي', 'makhzoun', 'bdo3a', 'mstod3', 'inventaire', 'stock', 'entrepôt', 'gestion des stocks', 'bestand', 'lager', 'lagerverwaltung', 'vorrat'],
   employee_management: ['employees', 'staff', 'team management', 'human resources', 'hr', 'payroll', 'attendance', 'shifts', 'scheduling', 'موظفين', 'موظف', 'إدارة فريق', 'رواتب', 'حضور', 'workforce', 'team management', 'employés', 'personnel', 'gestion d\'équipe', 'ressources humaines', 'paie', 'présentation', 'horaire', 'mitarbeiter', 'personal', 'teamführung', 'personalwesen', 'gehalt', 'anwesenheit', 'schichtplanung'],
   customer_tracking: ['customers', 'clients', 'crm', 'tracking', 'client management', 'lead management', 'follow up leads', 'sales pipeline', 'متابعة عملاء', 'إدارة عملاء', 'zabayn', 'clients management', 'lead tracking', 'clients', 'suivi clients', 'gestion de la relation client', 'prospection', 'kunden', 'kundenverwaltung', 'lead-verfolgung', 'verkaufspipeline'],
+  data_migration: ['migrate', 'migration', 'transfer data', 'move data', 'switch system', 'change platform', 'migrating from', 'moving from', 'ترحيل بيانات', 'نقل نظام', 'تغيير منصة', 'نقل البيانات', 'transfert de données', 'migration', 'changement de plateforme', 'datenmigration', 'systemwechsel', 'plattformwechsel'],
+  system_integration: ['integrate', 'integration', 'connect systems', 'api integration', 'sync', 'interoperability', 'link systems', 'integrated system', 'ربط أنظمة', 'تكامل', 'مزامنة', 'ربط البيانات', 'intégration', 'synchronisation', 'interopérabilité', 'integration', 'schnittstelle', 'systemverknüpfung'],
+  brand_identity: ['branding', 'brand identity', 'logo', 'visual identity', 'brand guidelines', 'rebrand', 'branding design', 'brand strategy', 'هوية بصرية', 'لوقو', 'براندينج', 'تصميم هوية', 'stratégie de marque', 'identité visuelle', 'logo', 'rebranding', 'markenidentität', 'logo-design', 'markenstrategie'],
+  customer_retention: ['retention', 'churn', 'repeat customers', 'loyalty', 'customer satisfaction', 'win back', 'customer loyalty', 'retention rate', 'الاحتفاظ بالزبائن', 'رضا العملاء', 'ولاء', 'loss of customers', 'rétention', 'fidélisation', 'satisfaction client', 'kundenbindung', 'kundenzufriedenheit', 'kundenverlust'],
+  market_positioning: ['positioning', 'differentiator', 'competitive advantage', 'niche', 'market fit', 'unique selling', 'usp', 'positioning strategy', 'تموضع السوق', 'تميّز', 'ميزة تنافسية', 'sector niche', 'positionnement', 'avantage concurrentiel', 'différenciation', 'marktpositionierung', 'wettbewerbsvorteil', 'nische'],
+  content_strategy: ['content marketing', 'seo', 'search engine optimization', 'social media marketing', 'blog strategy', 'content calendar', 'organic traffic', 'digital marketing', 'تسويق محتوى', 'سيو', 'تسويق رقمي', 'تواصل اجتماعي', 'marketing de contenu', 'référencement', 'seo', 'marketing digital', 'content-marketing', 'seo', 'digitales marketing'],
+  team_management: ['team management', 'project management', 'task management', 'collaboration', 'remote team', 'project tracking', 'task tracking', 'إدارة فريق', 'إدارة مشاريع', 'تعاون', 'تتبع مشاريع', 'gestion d\'équipe', 'gestion de projet', 'collaboration', 'teammanagement', 'projektmanagement', 'aufgabenverwaltung'],
+  legal_compliance: ['compliance', 'regulations', 'legal requirements', 'gdpr', 'data privacy', 'terms and conditions', 'privacy policy', 'regulatory', 'امتثال', 'لوائح', 'خصوصية بيانات', '合规', 'conformité', 'réglementation', 'protection des données', 'compliance', 'datenschutz', 'vorschriften'],
+  monetization: ['monetize', 'revenue stream', 'pricing model', 'subscription model', 'freemium', 'affiliate', 'ads revenue', 'monetization strategy', 'تدبير أرباح', 'نموذج دخل', 'اشتراك', 'stratégie de monétisation', 'modèle de revenus', 'monetarisierung', 'einnahmemodell', 'preismodell'],
+  user_experience: ['ux', 'user experience', 'usability', 'accessibility', 'user friendly', 'intuitive design', 'ui ux', 'responsive design', 'تجربة مستخدم', 'سهولة استخدام', 'تصميم واجهة', 'expérience utilisateur', 'ergonomie', 'convivialité', 'benutzerfreundlichkeit', 'usability', 'barrierefreiheit'],
+  analytics_reporting: ['analytics', 'reporting', 'data visualization', 'business intelligence', 'kpi', 'metrics', 'real-time reporting', 'dashboard reporting', 'تحليلات', 'تقارير', 'ذكاء أعمال', 'kpis', 'analytiques', 'reporting', 'visualisation de données', 'analytik', 'berichterstattung', 'geschäftsintelligenz'],
+  automation_workflows: ['automate', 'workflow', 'automation', 'zapier', 'n8n', 'trigger', 'cron job', 'scheduled task', 'automated process', 'أتمتة', 'سير عمل', 'مؤقت', 'أتمتة عمليات', 'automatisation', 'flux de travail', 'workflow', 'automatisierung', 'workflow', 'zeitplanung'],
 };
 
 const BUSINESS_SERVICE_MAP = {
@@ -562,6 +593,25 @@ const BUSINESS_SERVICE_MAP = {
   consulting: ['website', 'dashboard', 'crm', 'automation'],
   logistics: ['dashboard', 'website', 'mobile_app', 'crm', 'automation'],
   ecommerce_general: ['ecommerce', 'dashboard', 'crm', 'automation'],
+  education_platform: ['website', 'mobile_app', 'dashboard', 'ai_agent', 'automation'],
+  event_management: ['website', 'booking_system', 'crm', 'mobile_app', 'automation'],
+  health_tech: ['mobile_app', 'website', 'dashboard', 'ai_agent', 'automation'],
+  fintech: ['mobile_app', 'dashboard', 'payment_gateway', 'ai_agent', 'automation'],
+  subscription_box: ['website', 'ecommerce', 'dashboard', 'crm', 'automation'],
+  coworking: ['website', 'booking_system', 'dashboard', 'crm', 'automation'],
+  media_production: ['website', 'portfolio', 'crm', 'ai_agent', 'automation'],
+  saas: ['website', 'mobile_app', 'dashboard', 'ai_agent', 'automation'],
+  real_estate_platform: ['website', 'mobile_app', 'booking_system', 'dashboard', 'crm'],
+  food_delivery: ['mobile_app', 'website', 'dashboard', 'booking_system', 'automation'],
+  personal_brand: ['website', 'portfolio', 'ai_agent', 'crm', 'automation'],
+  marketplace: ['ecommerce', 'website', 'dashboard', 'crm', 'mobile_app'],
+  iot_hardware: ['mobile_app', 'dashboard', 'website', 'ai_agent', 'automation'],
+  online_community: ['website', 'mobile_app', 'ai_agent', 'crm', 'automation'],
+  print_on_demand: ['ecommerce', 'website', 'dashboard', 'automation', 'crm'],
+  nonprofit_platform: ['website', 'dashboard', 'crm', 'ai_agent', 'automation'],
+  booking_service: ['website', 'booking_system', 'mobile_app', 'crm', 'automation'],
+  analytics_platform: ['dashboard', 'analytics', 'website', 'ai_agent', 'automation'],
+  social_platform: ['mobile_app', 'website', 'ai_agent', 'crm', 'automation'],
 };
 
 const PROBLEM_SERVICE_MAP = {
@@ -578,6 +628,18 @@ const PROBLEM_SERVICE_MAP = {
   inventory: ['dashboard', 'erp', 'crm', 'automation'],
   employee_management: ['dashboard', 'erp', 'crm'],
   customer_tracking: ['crm', 'dashboard', 'automation'],
+  data_migration: ['automation', 'dashboard', 'erp', 'crm'],
+  system_integration: ['automation', 'ai_agent', 'dashboard', 'erp'],
+  brand_identity: ['website', 'mobile_app', 'portfolio', 'ecommerce'],
+  customer_retention: ['crm', 'automation', 'ai_agent', 'dashboard'],
+  market_positioning: ['website', 'ai_agent', 'dashboard', 'crm'],
+  content_strategy: ['website', 'ai_agent', 'automation', 'mobile_app'],
+  team_management: ['dashboard', 'automation', 'crm', 'erp'],
+  legal_compliance: ['dashboard', 'automation', 'crm', 'erp'],
+  monetization: ['ecommerce', 'payment_gateway', 'dashboard', 'ai_agent'],
+  user_experience: ['website', 'mobile_app', 'ui_ux', 'portfolio'],
+  analytics_reporting: ['dashboard', 'analytics', 'erp', 'automation'],
+  automation_workflows: ['automation', 'ai_agent', 'dashboard', 'crm'],
 };
 
 const SERVICE_DISPLAY_NAMES = {
@@ -593,11 +655,231 @@ const SERVICE_DISPLAY_NAMES = {
   booking_system: { en: 'Booking System', ar: 'نظام حجز', 'ar-LB': 'سيستم حجز', 'ar-KH': 'نظام حجز', fr: 'Système de Réservation', de: 'Buchungssystem' },
   payment_gateway: { en: 'Payment Integration', ar: 'بوابة دفع', 'ar-LB': 'بوابة دفع', 'ar-KH': 'بوابة دفع', fr: 'Passerelle de Paiement', de: 'Zahlungsintegration' },
   portfolio: { en: 'Portfolio Website', ar: 'موقع بورتفوليو', 'ar-LB': 'بورتفوليو', 'ar-KH': 'بورتفوليو', fr: 'Site Portfolio', de: 'Portfolio-Website' },
+  ui_ux: { en: 'UI/UX Design', ar: 'تصميم واجهة', 'ar-LB': 'تصميم UI/UX', 'ar-KH': 'تصميم واجهة', fr: 'Design UI/UX', de: 'UI/UX Design' },
 };
+
+// ---- Extract specific details from user text for personalized analysis ----
+function extractDetails(text) {
+  const details = { name: null, location: null, teamSize: null, goals: [], currentTools: [], painPoints: [], timeline: null };
+
+  const nameMatch = text.match(/(?:my (?:business|company|shop|brand|startup|project|restaurant|clinic|academy|studio) (?:is |called |named ))["']?([A-Z][^"',.\n]{2,40})["']?/i);
+  if (nameMatch) details.name = nameMatch[1].trim();
+
+  const locationMatch = text.match(/(?:in|based in|located in|from)\s+(?:the\s+)?([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)/);
+  if (locationMatch) details.location = locationMatch[1].trim();
+
+  const teamMatch = text.match(/(?:team|staff|employees?|workers?)\s+(?:of\s+)?(\d{1,4})|(?:\d{1,4})\s+(?:team|staff|employees?|workers?)/i);
+  if (teamMatch) details.teamSize = parseInt(teamMatch[1] || teamMatch[0]);
+
+  const goalPatterns = /(?:i want to|i need to|my goal is|i'm trying to|i aim to|looking to|hoping to|plan to|want to)\s+([^.;!\n]{5,80})/gi;
+  let goalMatch;
+  while ((goalMatch = goalPatterns.exec(text)) !== null) {
+    details.goals.push(goalMatch[1].trim());
+  }
+
+  const toolPatterns = /(?:using|use|have|with|via)\s+(excel|google sheets?|whatsapp|wordpress|shopify|wix|salesforce|hubspot|quickbooks?|trello|notion|airtable|slack|stripe|paypal|instagram|facebook|csv|paper|pen)/gi;
+  let toolMatch;
+  while ((toolMatch = toolPatterns.exec(text)) !== null) {
+    details.currentTools.push(toolMatch[1].trim());
+  }
+
+  const painPatterns = /(?:problem|issue|struggle|challenge|frustrat|stuck|confus|losing|wasting|slow|messy|chaotic|disorganized|no system|no structure|don't know|not sure|overwhelmed|need help|lack|missing)\s+[^.;!\n]{5,60}/gi;
+  let painMatch;
+  while ((painMatch = painPatterns.exec(text)) !== null) {
+    details.painPoints.push(painMatch[0].trim());
+  }
+
+  const timelineMatch = text.match(/(?:by|within|in|before|deadline)\s+(next\s+(?:month|week|quarter|year)|\d+\s+(?:days?|weeks?|months?)|asap|end of (?:month|year|quarter))/i);
+  if (timelineMatch) details.timeline = timelineMatch[0].trim();
+
+  return details;
+}
+
+// ---- Generate clarifying questions for short messages ----
+function generateClarifyingQuestions(langKey) {
+  const questions = {
+    en: "I'd love to help you find the right digital solution! 💡\n\nTo give you the best recommendation, could you tell me a bit more?\n\n1. **What type of business or project do you have?** (e.g., restaurant, online store, clinic, startup...)\n2. **What's your biggest challenge right now?** (e.g., losing customers, manual processes, no website...)\n3. **What would you like to achieve?** (e.g., more sales, better organization, go online...)\n\nThe more you share, the better I can tailor my recommendations for you!",
+    ar: "يسعدني أساعدك تلاقي الحل الرقمي المناسب! 💡\n\nعشان أعطيك أفضل توصية، ممكن تحكيلي شوي عن حالك؟\n\n1. **شو نوع البزنس أو المشروع يلي عندك؟** (مطعم، متجر إلكتروني، عيادة، ستارت أب...)\n2. **شو أكبر تحدّيواجهك هلّق؟** (خسارة زباين، شغل يدوي، ما في موقع...)\n3. **شو حاب تحققه؟** (مبيعات أكثر، تنظيم أحسن، تواجد أونلاين...)\n\nكل ما شاركتني أكثر، قدرت أساعدك بشكل أدق!",
+    'ar-LB': "مساعدك تلاقي الحل الرقمي المناسب! 💡\n\nعشان أعطيك أحسن توصية، ممكن تحكيلي شوي عن حالك؟\n\n1. **شو نوع البزنس يلي عندك؟** (مطعم، متجر، عيادة، ستارت أب...)\n2. **شو أكبر تحدّيواجهك هلّق؟** (خسارة زباين، شغل يدوي، ما في موقع...)\n3. **شو حاب تحققه؟** (مبيعات أكثر، تنظيم أحسن، تواجد أونلاين...)\n\nكل ما شاركتني أكثر، قدرت أساعدك!",
+    'ar-KH': "أساعدك تلاقي الحل الرقمي المناسب! 💡\n\nعشان أعطيك أفضل توصية، ممكن تحكيلي شي عن حالك؟\n\n1. **شو نوع البزنس يلي عندك؟** (مطعم، متجر، عيادة، ستارت أب...)\n2. **شو أكبر تحدّيواجهك؟** (خسارة زباين، شغل يدوي، ما في موقع...)\n3. **شو تبي تحققه؟** (مبيعات أكثر، تنظيم أحسن، تواجد أونلاين...)\n\nكل ما شاركتني أكثر، أقدر أساعدك!",
+    fr: "J'adorerais vous aider à trouver la bonne solution numérique ! 💡\n\nPour vous donner la meilleure recommandation, pourriez-vous m'en dire un peu plus ?\n\n1. **Quel type d'entreprise ou de projet avez-vous ?** (restaurant, boutique en ligne, clinique, startup...)\n2. **Quel est votre plus grand défi en ce moment ?** (perte de clients, processus manuels, pas de site...)\n3. **Que souhaitez-vous accomplir ?** (plus de ventes, meilleure organisation, présence en ligne...)\n\nPlus vous partagez, mieux je peux personnaliser mes recommandations !",
+    de: "Ich helfe Ihnen gerne, die richtige digitale Lösung zu finden! 💡\n\nUm Ihnen die beste Empfehlung zu geben, könnten Sie mir etwas mehr erzählen?\n\n1. **Was für ein Unternehmen oder Projekt haben Sie?** (Restaurant, Online-Shop, Klinik, Startup...)\n2. **Was ist Ihre größte Herausforderung gerade?** (Kundenverlust, manuelle Prozesse, keine Website...)\n\n3. **Was möchten Sie erreichen?** (mehr Umsatz, bessere Organisation, online werden...)\n\nJe mehr Sie teilen, desto besser kann ich meine Empfehlungen anpassen!",
+  };
+  return questions[langKey] || questions.en;
+}
+
+// ---- Generate detailed analysis for long messages ----
+function generateDetailedAnalysis(details, bizNames, probNames, svcs, text, langKey) {
+  const hasDetails = details.name || details.location || details.teamSize || details.goals.length > 0 || details.currentTools.length > 0;
+
+  const templates = {
+    en: () => {
+      let msg = "I've analyzed your description carefully. Here's what I understand:\n\n";
+      if (details.name || bizNames.length > 0) {
+        msg += `🏢 **Your Business**: ${details.name ? details.name + ' — ' : ''}${bizNames[0] || 'Digital Business'}`;
+        if (bizNames.length > 1) msg += ` (also: ${bizNames.slice(1).join(', ')})`;
+        if (details.location) msg += ` | 📍 ${details.location}`;
+        if (details.teamSize) msg += ` | 👥 Team of ${details.teamSize}`;
+        msg += '\n';
+      }
+      if (details.goals.length > 0) {
+        msg += `🎯 **Your Goals**:\n`;
+        details.goals.slice(0, 3).forEach(g => { msg += `   • ${g.charAt(0).toUpperCase() + g.slice(1)}\n`; });
+      }
+      if (details.currentTools.length > 0) {
+        msg += `🔧 **Current Tools**: ${details.currentTools.join(', ')}\n`;
+      }
+      if (probNames.length > 0) {
+        msg += `⚠️ **Key Challenges**: ${probNames.join(', ')}\n`;
+      }
+      if (details.timeline) {
+        msg += `⏰ **Timeline**: ${details.timeline}\n`;
+      }
+      msg += `\n---\n\n**Recommended Digital Roadmap:**\n\n`;
+      svcs.forEach((s, i) => {
+        const reasons = {
+          'Website': 'Your online storefront — the first impression for potential customers',
+          'E-Commerce Store': 'Sell your products/services online and reach a wider audience',
+          'Dashboard': 'Real-time visibility into your numbers, performance, and key metrics',
+          'Mobile App': 'Be in your customers\' pocket — direct engagement and loyalty',
+          'Automation System': 'Eliminate repetitive tasks and save hours every week',
+          'AI Agent': '24/7 intelligent assistant to handle customer inquiries instantly',
+          'CRM System': 'Track every customer interaction and never lose a lead again',
+          'ERP System': 'Unified system to manage inventory, finances, and operations',
+          'Analytics Dashboard': 'Data-driven decisions with visual reports and KPIs',
+          'Booking System': 'Let customers book appointments/services online, 24/7',
+          'Payment Integration': 'Accept payments online — fast, secure, and seamless',
+          'Portfolio Website': 'Showcase your work and attract premium clients',
+          'UI/UX Design': 'Beautiful, intuitive interfaces your users will love',
+        };
+        const reason = reasons[s] || 'Tailored to your specific needs';
+        msg += `${i + 1}. **${s}** — ${reason}\n`;
+      });
+      msg += `\nThis combination is specifically designed for your situation. ${details.name ? details.name + ' will ' : 'Your business will '}benefit from streamlined operations, better customer experience, and scalable growth.\n\nWould you like to discuss this with Kathy? She can give you a detailed, tailored quote.`;
+      return msg;
+    },
+    ar: () => {
+      let msg = "حلّلت وصفك بعناية. هذا يلي فهمته:\n\n";
+      if (details.name || bizNames.length > 0) {
+        msg += `🏢 **بزنسك**: ${details.name ? details.name + ' — ' : ''}${bizNames[0] || 'بزنس رقمي'}`;
+        if (bizNames.length > 1) msg += ` (مرتبط أيضاً بـ ${bizNames.slice(1).join(', ')})`;
+        if (details.location) msg += ` | 📍 ${details.location}`;
+        if (details.teamSize) msg += ` | 👥 فريق من ${details.teamSize}`;
+        msg += '\n';
+      }
+      if (details.goals.length > 0) {
+        msg += `🎯 **أهدافك**:\n`;
+        details.goals.slice(0, 3).forEach(g => { msg += `   • ${g}\n`; });
+      }
+      if (details.currentTools.length > 0) {
+        msg += `🔧 **الأدوات الحالية**: ${details.currentTools.join(', ')}\n`;
+      }
+      if (probNames.length > 0) {
+        msg += `⚠️ **التحديات الرئيسية**: ${probNames.join(', ')}\n`;
+      }
+      msg += `\n---\n\n**خطة الحلول الرقمية المقترحة:**\n\n`;
+      svcs.forEach((s, i) => { msg += `${i + 1}. **${s}**\n`; });
+      msg += `\nهذا المزيج مصمم خصيصاً لحالتك. رح يساعدك تحسّن عملياتك وتوفّر وقتك وتنمّي بزنسك.\n\nتحب تناقش هالموضوع مع Kathy؟ تعطيك عرض سعر مفصّل ومناسب لحالتك.`;
+      return msg;
+    },
+    'ar-LB': () => {
+      let msg = "حلّلت وصفك بعناية. هيدا يلي فهمته:\n\n";
+      if (details.name || bizNames.length > 0) {
+        msg += `🏢 **بزنسك**: ${details.name ? details.name + ' — ' : ''}${bizNames[0] || 'بزنس رقمي'}`;
+        if (bizNames.length > 1) msg += ` (مرتبط كمان بـ ${bizNames.slice(1).join(', ')})`;
+        if (details.location) msg += ` | 📍 ${details.location}`;
+        if (details.teamSize) msg += ` | 👥 فريق من ${details.teamSize}`;
+        msg += '\n';
+      }
+      if (details.goals.length > 0) {
+        msg += `🎯 **أهدافك**:\n`;
+        details.goals.slice(0, 3).forEach(g => { msg += `   • ${g}\n`; });
+      }
+      if (details.currentTools.length > 0) {
+        msg += `🔧 **الأدوات يلي بتستعملها**: ${details.currentTools.join(', ')}\n`;
+      }
+      if (probNames.length > 0) {
+        msg += `⚠️ **التحديات الرئيسية**: ${probNames.join(', ')}\n`;
+      }
+      msg += `\n---\n\n**خطّة الحلول الرقمية المقترحة:**\n\n`;
+      svcs.forEach((s, i) => { msg += `${i + 1}. **${s}**\n`; });
+      msg += `\nهالمزيج مصمم خصيصاً لحالتك. رح يساعدك تحسّن شغلك وتوفّر وقتك وتنمّي بزنسك.\n\nبدك تناقش هالموضوع مع Kathy؟ تعطيك عرض سعر مفصّل ومناسب لحالتك.`;
+      return msg;
+    },
+    'ar-KH': () => {
+      let msg = "حلّلت وصفك بعناية. هذا يلي فهمته:\n\n";
+      if (details.name || bizNames.length > 0) {
+        msg += `🏢 **بزنسك**: ${details.name ? details.name + ' — ' : ''}${bizNames[0] || 'بزنس رقمي'}`;
+        if (bizNames.length > 1) msg += ` (مرتبط بعد بـ ${bizNames.slice(1).join(', ')})`;
+        if (details.location) msg += ` | 📍 ${details.location}`;
+        if (details.teamSize) msg += ` | 👥 فريق من ${details.teamSize}`;
+        msg += '\n';
+      }
+      if (details.goals.length > 0) {
+        msg += `🎯 **أهدافك**:\n`;
+        details.goals.slice(0, 3).forEach(g => { msg += `   • ${g}\n`; });
+      }
+      if (details.currentTools.length > 0) {
+        msg += `🔧 **الأدوات الحالية**: ${details.currentTools.join(', ')}\n`;
+      }
+      if (probNames.length > 0) {
+        msg += `⚠️ **التحديات الرئيسية**: ${probNames.join(', ')}\n`;
+      }
+      msg += `\n---\n\n**خطّة الحلول الرقمية المقترحة:**\n\n`;
+      svcs.forEach((s, i) => { msg += `${i + 1}. **${s}**\n`; });
+      msg += `\nهالمزيج مصمم خصيصاً لحالتك. بيساعدك تحسّن شغلك وتوفّر وقتك وتنمّي شغلك.\n\nتبي تناقش هالموضوع مع Kathy؟ تعطيك عرض سعر مفصّل.`;
+      return msg;
+    },
+    fr: () => {
+      let msg = "J'ai analysé votre description en détail. Voici ce que j'ai compris :\n\n";
+      if (details.name || bizNames.length > 0) {
+        msg += `🏢 **Votre Entreprise** : ${details.name ? details.name + ' — ' : ''}${bizNames[0] || 'Entreprise Numérique'}`;
+        if (details.location) msg += ` | 📍 ${details.location}`;
+        if (details.teamSize) msg += ` | 👥 Équipe de ${details.teamSize}`;
+        msg += '\n';
+      }
+      if (details.goals.length > 0) {
+        msg += `🎯 **Vos Objectifs** :\n`;
+        details.goals.slice(0, 3).forEach(g => { msg += `   • ${g}\n`; });
+      }
+      if (probNames.length > 0) {
+        msg += `⚠️ **Défis Principaux** : ${probNames.join(', ')}\n`;
+      }
+      msg += `\n---\n\n**Feuille de Route Numérique Recommandée :**\n\n`;
+      svcs.forEach((s, i) => { msg += `${i + 1}. **${s}**\n`; });
+      msg += `\nCette combinaison est spécialement conçue pour votre situation.\n\nSouhaitez-en discuter avec Kathy ? Elle pourra vous fournir un devis détaillé et personnalisé.`;
+      return msg;
+    },
+    de: () => {
+      let msg = "Ich habe Ihre Beschreibung sorgfältig analysiert. Hier ist mein Verständnis:\n\n";
+      if (details.name || bizNames.length > 0) {
+        msg += `🏢 **Ihr Unternehmen**: ${details.name ? details.name + ' — ' : ''}${bizNames[0] || 'Digitales Unternehmen'}`;
+        if (details.location) msg += ` | 📍 ${details.location}`;
+        if (details.teamSize) msg += ` | 👥 Team von ${details.teamSize}`;
+        msg += '\n';
+      }
+      if (details.goals.length > 0) {
+        msg += `🎯 **Ihre Ziele**:\n`;
+        details.goals.slice(0, 3).forEach(g => { msg += `   • ${g}\n`; });
+      }
+      if (probNames.length > 0) {
+        msg += `⚠️ **Herausforderungen**: ${probNames.join(', ')}\n`;
+      }
+      msg += `\n---\n\n**Empfohlener Digitaler Fahrplan:**\n\n`;
+      svcs.forEach((s, i) => { msg += `${i + 1}. **${s}**\n`; });
+      msg += `\nDiese Kombination ist speziell auf Ihre Situation zugeschnitten.\n\nMöchten Sie dies mit Kathy besprechen? Sie kann Ihnen ein detailliertes, maßgeschneidertes Angebot erstellen.`;
+      return msg;
+    },
+  };
+
+  return (templates[langKey] || templates.en)();
+}
 
 function consultationEngine(text, lang) {
   const lower = (text || '').toLowerCase();
   const langKey = (['en', 'ar', 'ar-LB', 'ar-KH', 'fr', 'de'].includes(lang)) ? lang : 'en';
+  const wordCount = (text || '').trim().split(/\s+/).filter(w => w.length > 0).length;
+  const isLongMessage = wordCount >= 20;
 
   const detectedBusinesses = [];
   for (const [type, keywords] of Object.entries(BUSINESS_KEYWORDS)) {
@@ -652,6 +934,25 @@ function consultationEngine(text, lang) {
       consulting: { en: 'Consulting/Advisory Business', ar: 'استشارات أعمال', 'ar-LB': 'استشارات', 'ar-KH': 'استشارات', fr: 'Conseil/Consulting', de: 'Unternehmensberatung' },
       logistics: { en: 'Logistics/Shipping/Delivery', ar: 'لوجستيات/شحن/توصيل', 'ar-LB': 'لوجستيات', 'ar-KH': 'لوجستيات', fr: 'Logistique/Livraison', de: 'Logistik/Versand' },
       ecommerce_general: { en: 'E-Commerce Business', ar: 'تجارة إلكترونية', 'ar-LB': 'تجارة إلكترونية', 'ar-KH': 'تجارة إلكترونية', fr: 'E-Commerce', de: 'E-Commerce' },
+      education_platform: { en: 'Education/Learning Platform', ar: 'منصة تعليمية', 'ar-LB': 'منصة تعليمية', 'ar-KH': 'منصة تعليمية', fr: 'Plateforme Éducative', de: 'Bildungsplattform' },
+      event_management: { en: 'Event Management', ar: 'إدارة فعاليات', 'ar-LB': 'تنظيم فعاليات', 'ar-KH': 'إدارة فعاليات', fr: 'Gestion d\'Événements', de: 'Veranstaltungsmanagement' },
+      health_tech: { en: 'Health Tech / Telemedicine', ar: 'تقنية صحية / طب عن بُعد', 'ar-LB': 'طب أونلاين', 'ar-KH': 'تقنية صحية', fr: 'Health Tech / Télémédicine', de: 'Gesundheitstechnologie' },
+      fintech: { en: 'Fintech / Digital Payments', ar: 'تقنية مالية / دفع رقمي', 'ar-LB': 'تقنية مالية', 'ar-KH': 'تقنية مالية', fr: 'Fintech / Paiement Numérique', de: 'Finanztechnologie' },
+      subscription_box: { en: 'Subscription Box Service', ar: 'خدمة صندوق اشتراك', 'ar-LB': 'صندوق اشتراك', 'ar-KH': 'صندوق اشتراك', fr: 'Service Box d\'Abonnement', de: 'Abo-Box-Service' },
+      coworking: { en: 'Coworking / Shared Space', ar: 'مساحة عمل مشتركة', 'ar-LB': 'مكتب مشترك', 'ar-KH': 'مساحة مشتركة', fr: 'Espace de Coworking', de: 'Coworking-Space' },
+      media_production: { en: 'Media / Video Production', ar: 'إنتاج إعلامي / فيديو', 'ar-LB': 'إنتاج', 'ar-KH': 'إنتاج إعلامي', fr: 'Production Média/Vidéo', de: 'Medien-/Videoproduktion' },
+      saas: { en: 'SaaS / Cloud Software', ar: 'برمجيات سحابية SaaS', 'ar-LB': 'SaaS', 'ar-KH': 'برمجيات سحابية', fr: 'SaaS / Logiciel Cloud', de: 'SaaS / Cloud-Software' },
+      real_estate_platform: { en: 'Real Estate Platform', ar: 'منصة عقارات', 'ar-LB': 'منصة عقارات', 'ar-KH': 'منصة عقارات', fr: 'Plateforme Immobilière', de: 'Immobilienplattform' },
+      food_delivery: { en: 'Food Delivery / Cloud Kitchen', ar: 'توصيل أكل / مطبخ سحابي', 'ar-LB': 'توصيل أكل', 'ar-KH': 'توصيل أكل', fr: 'Livraison de Repas', de: 'Essenslieferung' },
+      personal_brand: { en: 'Personal Brand / Influencer', ar: 'براند شخصي / مؤثر', 'ar-LB': 'براند شخصي', 'ar-KH': 'براند شخصي', fr: 'Marque Personnelle', de: 'Persönliche Marke' },
+      marketplace: { en: 'Marketplace / Multi-Vendor Platform', ar: 'سوق إلكتروني', 'ar-LB': 'marketplace', 'ar-KH': 'سوق إلكتروني', fr: 'Place de Marché', de: 'Marktplattform' },
+      iot_hardware: { en: 'IoT / Smart Devices', ar: 'أجهزة ذكية / إنترنت الأشياء', 'ar-LB': 'أجهزة ذكية', 'ar-KH': 'أجهزة ذكية', fr: 'IoT / Objets Connectés', de: 'IoT / Smart Devices' },
+      online_community: { en: 'Online Community / Membership', ar: 'مجتمع أونلاين / عضوية', 'ar-LB': 'مجتمع أونلاين', 'ar-KH': 'مجتمع أونلاين', fr: 'Communauté en Ligne', de: 'Online-Gemeinschaft' },
+      print_on_demand: { en: 'Print on Demand', ar: 'طباعة عند الطلب', 'ar-LB': 'طباعة عند الطلب', 'ar-KH': 'طباعة عند الطلب', fr: 'Impression à la Demande', de: 'Print-on-Demand' },
+      nonprofit_platform: { en: 'Nonprofit / Donation Platform', ar: 'منصة تبرعات / جمعية', 'ar-LB': 'جمعية خيرية', 'ar-KH': 'جمعية خيرية', fr: 'Plateforme de Dons', de: 'Spendenplattform' },
+      booking_service: { en: 'Booking / Appointment Service', ar: 'خدمة حجز مواعيد', 'ar-LB': 'حجز مواعيد', 'ar-KH': 'حجز مواعيد', fr: 'Service de Réservation', de: 'Buchungsservice' },
+      analytics_platform: { en: 'Analytics / BI Platform', ar: 'منصة تحليلات / ذكاء أعمال', 'ar-LB': 'تحليلات', 'ar-KH': 'تحليلات', fr: 'Plateforme Analytique', de: 'Analyseplattform' },
+      social_platform: { en: 'Social Platform / Network', ar: 'منصة تواصل اجتماعي', 'ar-LB': 'سوشيال ميديا', 'ar-KH': 'منصة تواصل', fr: 'Plateforme Sociale', de: 'Soziale Plattform' },
     };
     return nameMap[b]?.[langKey] || nameMap[b]?.en || b;
   });
@@ -671,10 +972,52 @@ function consultationEngine(text, lang) {
       inventory: { en: 'Inventory Management Issues', ar: 'مشاكل إدارة المخزون', 'ar-LB': 'مشاكل بضاعة', 'ar-KH': 'مشاكل مخزون', fr: 'Gestion d\'Inventaire', de: 'Bestandsprobleme' },
       employee_management: { en: 'Employee/Staff Management', ar: 'إدارة الموظفين', 'ar-LB': 'إدارة موظفين', 'ar-KH': 'إدارة موظفين', fr: 'Gestion du Personnel', de: 'Mitarbeiterverwaltung' },
       customer_tracking: { en: 'Customer Tracking/CRM Needs', ar: 'تتبع العملاء', 'ar-LB': 'متابعة زباين', 'ar-KH': 'متابعة عملاء', fr: 'Suivi Clients', de: 'Kundenverfolgung' },
+      data_migration: { en: 'Data Migration', ar: 'ترحيل بيانات', 'ar-LB': 'نقل بيانات', 'ar-KH': 'ترحيل بيانات', fr: 'Migration de Données', de: 'Datenmigration' },
+      system_integration: { en: 'System Integration', ar: 'تكامل الأنظمة', 'ar-LB': 'ربط أنظمة', 'ar-KH': 'تكامل الأنظمة', fr: 'Intégration Système', de: 'Systemintegration' },
+      brand_identity: { en: 'Brand Identity', ar: 'هوية بصرية', 'ar-LB': 'هوية بصرية', 'ar-KH': 'هوية بصرية', fr: 'Identité Visuelle', de: 'Markenidentität' },
+      customer_retention: { en: 'Customer Retention', ar: 'الاحتفاظ بالزبائن', 'ar-LB': 'احتفاظ بالزباين', 'ar-KH': 'احتفاظ بالعملاء', fr: 'Rétention Clients', de: 'Kundenbindung' },
+      market_positioning: { en: 'Market Positioning', ar: 'تموضع السوق', 'ar-LB': 'تموضع السوق', 'ar-KH': 'تموضع السوق', fr: 'Positionnement Marché', de: 'Marktpositionierung' },
+      content_strategy: { en: 'Content & Digital Marketing', ar: 'تسويق محتوى ورقمي', 'ar-LB': 'content marketing', 'ar-KH': 'تسويق رقمي', fr: 'Content & Marketing Digital', de: 'Content & Digitales Marketing' },
+      team_management: { en: 'Team/Project Management', ar: 'إدارة فريق ومشاريع', 'ar-LB': 'إدارة شغل', 'ar-KH': 'إدارة فريق', fr: 'Gestion d\'Équipe/Projet', de: 'Team-/Projektmanagement' },
+      legal_compliance: { en: 'Legal/Compliance', ar: 'امتثال وقانوني', 'ar-LB': 'قانوني', 'ar-KH': 'امتثال', fr: 'Juridique/Conformité', de: 'Compliance/Rechtlich' },
+      monetization: { en: 'Monetization Strategy', ar: 'استراتيجية تحقيق أرباح', 'ar-LB': 'ربح من البزنس', 'ar-KH': 'استراتيجية أرباح', fr: 'Stratégie de Monétisation', de: 'Monetarisierungsstrategie' },
+      user_experience: { en: 'User Experience (UX)', ar: 'تجربة مستخدم', 'ar-LB': 'تجربة مستخدم', 'ar-KH': 'تجربة مستخدم', fr: 'Expérience Utilisateur', de: 'Benutzerfreundlichkeit' },
+      analytics_reporting: { en: 'Analytics & Reporting', ar: 'تحليلات وتقارير', 'ar-LB': 'تحليلات', 'ar-KH': 'تحليلات وتقارير', fr: 'Analytiques & Reporting', de: 'Analytik & Berichterstattung' },
+      automation_workflows: { en: 'Workflow Automation', ar: 'أتمتة سير العمل', 'ar-LB': 'أتمتة شغل', 'ar-KH': 'أتمتة شغل', fr: 'Automatisation de Flux', de: 'Workflow-Automatisierung' },
     };
     return nameMap[p]?.[langKey] || nameMap[p]?.en || p;
   });
 
+  // Extract specific details from long messages
+  const details = extractDetails(text);
+
+  // For short messages with no detection, ask clarifying questions
+  if (!isLongMessage && detectedBusinesses.length === 0 && detectedProblems.length === 0) {
+    return {
+      businessTypes: [],
+      problems: [],
+      services: [],
+      serviceNames: [],
+      analysis: generateClarifyingQuestions(langKey),
+      priority: 'medium',
+      needsMoreInfo: true,
+    };
+  }
+
+  // For long messages, generate detailed personalized analysis
+  if (isLongMessage) {
+    return {
+      businessTypes: detectedBusinesses,
+      problems: detectedProblems,
+      services: [...suggestedServices],
+      serviceNames: serviceList,
+      analysis: generateDetailedAnalysis(details, businessNames, problemNames, serviceList, text, langKey),
+      priority: detectedProblems.length > 0 ? 'high' : 'medium',
+      needsMoreInfo: false,
+    };
+  }
+
+  // Short message with some detection — use original template
   const analysisReplies = {
     en: (biz, probs, svcs) => {
       let msg = '';
@@ -778,6 +1121,7 @@ function consultationEngine(text, lang) {
     serviceNames: serviceList,
     analysis: analysisText,
     priority: detectedProblems.length > 0 ? 'high' : 'medium',
+    needsMoreInfo: false,
   };
 }
 
