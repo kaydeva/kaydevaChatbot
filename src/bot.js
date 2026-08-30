@@ -1116,22 +1116,22 @@ const handleMessage = async ({ sessionId, channel = 'web', text = '', lang: lang
     consultationStates.set(sessionId, { analysis, step: 'collecting_contact', originalMessage: combinedText });
 
     const consultIntroReplies = {
-      en: `Great, now I have a clearer picture! 💡`,
-      ar: `ممتاز، الحين صار عندي صورة أوضح! 💡`,
-      'ar-LB': `حلو، هلق صارت عندي صورة أوضح! 💡`,
-      'ar-KH': `ممتاز، الحين صارت عندي صورة أوضح! 💡`,
-      fr: `Super, j'ai maintenant une image plus claire ! 💡`,
-      de: `Super, jetzt habe ich ein klareres Bild! 💡`,
+      en: `I love where this is going! 🔥 Here's what I found after analyzing your idea:`,
+      ar: `فكرة رائعة! 🔥 هذا يلي لقيته بعد ما حللت فكرتك:`,
+      'ar-LB': `فكرة كتير حلوة! 🔥 هيدا يلي لقيته بعد ما حللت فكرتك:`,
+      'ar-KH': `فكرة رائعة! 🔥 هذا يلي لقيته بعد ما حللت فكرتك:`,
+      fr: `J'adore où cela mène ! 🔥 Voici ce que j'ai trouvé après avoir analysé votre idée :`,
+      de: `Ich liebe, wohin das führt! 🔥 Hier ist, was ich gefunden habe, nachdem ich Ihre Idee analysiert habe:`,
     };
     const introText = consultIntroReplies[lang] || consultIntroReplies.en;
 
     const consultContactReplies = {
-      en: `\n\nWould you like to share your contact info (email / phone / WhatsApp) so Kathy can discuss this with you in detail? Or type "skip" to continue chatting with me.`,
-      ar: `\n\nهل تريد مشاركة بيانات التواصل (البريد / رقم الهاتف / واتساب) لكي تستطيع Kathy مناقشة هذا معك بالتفاصيل؟ أو اكتب "تخطي" لتكمل معي.`,
-      'ar-LB': `\n\nبدك تترك بيانات التواصل (إيميل / رقم / واتساب) لحتى Kathy تحكي معك بالتفاصيل؟ أو اكتب "skip" لتكمل معي.`,
-      'ar-KH': `\n\nبدك تترك بيانات التواصل (ايميل / رقم / واتساب) عشان Kathy تناقشك بالتفاصيل؟ أو اكتب "تخطي" لتكمل معي.`,
-      fr: `\n\nSouhaitez-vous partager vos coordonnées (email / téléphone / WhatsApp) pour que Kathy puisse en discuter avec vous en détail ? Ou tapez "skip".`,
-      de: `\n\nMöchten Sie Ihre Kontaktdaten teilen (E-Mail / Telefon / WhatsApp), damit Kathy dies im Detail mit Ihnen besprechen kann? Oder tippen Sie "skip".`,
+      en: `\n\nWant to bring this to life? Share your contact info (email / phone / WhatsApp) and Kathy will personally help you build this. Or type "skip" to keep exploring with me!`,
+      ar: `\n\nبدك تحوّل هال idea لحقيقة؟ شاركنا بيانات التواصل (إيميل / رقم / واتساب) وKathy رح تساعدك تبنيه شخصياً. أو اكتب "خطي" لتكمل تستكشف معي!`,
+      'ar-LB': `\n\nبدك تحوّل هالفكرة لحقيقة؟ شاركنا بيانات التواصل (إيميل / رقم / واتساب) وKathy رح تساعدك تبنيه شخصياً. أو اكتب "skip" لتكمل تستكشف معي!`,
+      'ar-KH': `\n\nبدك تحوّل هالفكرة لحقيقة؟ شاركنا بيانات التواصل (ايميل / رقم / واتساب) وKathy بتساعدك تبنيه شخصياً. أو اكتب "تخطي" لتكمل تستكشف معي!`,
+      fr: `\n\nVous voulez donner vie à cette idée ? Partagez vos coordonnées et Kathy vous aidera personnellement à la construire. Ou tapez "skip" pour continuer à explorer avec moi !`,
+      de: `\n\nMöchten Sie diese Idee Realität werden lassen? Teilen Sie Ihre Kontaktdaten und Kathy wird Ihnen persönlich beim Bau helfen. Oder tippen Sie "skip", um weiter mit mir zu erkunden!`,
     };
     const contactText = consultContactReplies[lang] || consultContactReplies.en;
 
@@ -1513,12 +1513,12 @@ ${analysis.analysis}
     consultationStates.set(sessionId, { analysis: null, step: 'collecting_details', originalMessage: text, collectedMessages: [text], lang });
 
     const thinkReplies = {
-      en: `I'd love to help you think this through! 💡 To give you the best guidance, I need to understand your situation better.\n\n**Tell me a bit more:**\n1. What's your business or project about? (e.g., restaurant, online store, app idea, graduation project...)\n2. What's the main challenge or goal you're working on?\n3. Do you have any preferences for the solution? (website, app, dashboard, automation...)\n\nYou can reply all at once or one by one — whatever feels natural!`,
-      ar: `يسعدني أساعدك تفهم الموضوع! 💡 عشان أعطيك أفضل توجيه، لازم أفهم وضعك أكتر.\n\n**أخبرني شوي أكتر:**\n1. شو بزنسك أو مشروعك عن شو؟ (مطعم، متجر إلكتروني، فكرة تطبيق، مشروع تخرج...)\n2. شو التحدي الرئيسي أو الهدف يلي تشتغل عليه؟\n3. عندك تفضيلات للحل؟ (موقع، تطبيق، داشبورد، أتمتة...)\n\nتقدر ترد كل شي مرة وحدة أو بالتدريج — كيف ما تحب!`,
-      'ar-LB': `مساعدك كتير تفهم الموضوع! 💡 عشان أعطيك أحلى توجيه، لازم أفهم وضعك أكتر.\n\n**خبرني شوي أكتر:**\n1. شو بزنسك أو مشروعك؟ (مطعم، متجر، فكرة تطبيق، مشروع تخرج...)\n2. شو أكبر تحدي أو هدف تشتغل عليه؟\n3. عندك تفضيلات للحل؟ (موقع، تطبيق، داشبورد، أتمتة...)\n\nتقدر ترد كل شي مرة وحدة أو بالتدريج — يللا كيف ما تحب!`,
-      'ar-KH': `يسعدني أساعدك تفهم الموضوع! 💡 عشان أعطيك أفضل توجيه، لازم أفهم وضعك أكتر.\n\n**خبرني شوي أكتر:**\n1. شو بزنسك أو مشروعك؟ (مطعم، متجر، فكرة تطبيق، مشروع تخرج...)\n2. شو أكبر تحدي أو هدف تشتغل عليه؟\n3. عندك تفضيلات للحل؟ (موقع، تطبيق، لوحة تحكم، أتمتة...)\n\nتقدر ترد كل شي مرة وحدة أو بالتدريج — كيف ما تحب!`,
-      fr: `J'adorerais vous aider à réfléchir ! 💡 Pour vous guider au mieux, j'ai besoin de mieux comprendre votre situation.\n\n**Dites-moi un peu plus :**\n1. Quel est votre business ou projet ? (restaurant, boutique en ligne, idée d'app, projet de fin d'études...)\n2. Quel est le principal défi ou objectif que vous poursuivez ?\n3. Avez-vous des préférences pour la solution ? (site web, app, tableau de bord, automatisation...)\n\nVous pouvez répondre d'un coup ou progressivement — comme vous préférez !`,
-      de: `Ich helfe Ihnen gerne beim Nachdenken! 💡 Um Ihnen die beste Beratung zu geben, muss ich Ihre Situation besser verstehen.\n\n**Erzählen Sie mir ein wenig mehr:**\n1. Worum geht es in Ihrem Geschäft oder Projekt? (Restaurant, Online-Shop, App-Idee, Abschlussprojekt...)\n2. Was ist die größte Herausforderung oder das Ziel, an dem Sie arbeiten?\n3. Haben Sie Präferenzen für die Lösung? (Website, App, Dashboard, Automatisierung...)\n\nSie können alles auf einmal oder nach und nach antworten — wie es Ihnen am besten gefällt!`,
+      en: `That's exactly what I'm here for! 💡 Think of me as your digital strategy partner — I'll help you shape your idea into a real solution.\n\nAt Kaydeva, we build **websites, dashboards, mobile apps, AI agents, CRM systems, ERP systems, and automation** — all customized to fit your business.\n\nNow tell me about **your idea** 🚀\n• What's your business or project about?\n• What problem are you trying to solve?\n• What would success look like for you?\n\nJust share whatever's on your mind — even if it's just a rough thought. I'll analyze it and recommend the perfect digital solution for you!`,
+      ar: `هذا بالضبط اللي أنا هنا عشانه! 💡 فكّر فيّ شريكك الاستراتيجي الرقمي — رح أساعدك تشكّل فكرتك لحل حقيقي.\n\nفي Kaydeva نبني **مواقع، داشبوردات، تطبيقات موبايل، وكلاء ذكاء اصطناعي، أنظمة CRM، ERP، وأتمتة** — كلها مخصصة لتناسب بزنسك.\n\nالحين أخبرني عن **فكرتك** 🚀\n• شو بزنسك أو مشروعك عن شو؟\n• شو المشكلة يلي تحاول تحلها؟\n• شو النجاح يعني لك؟\n\nشاركني أي شي يخطر في بالك — حتى لو فكرة بسيطة. رح أحللها وأقترحلك الحل الرقمي المثالي!`,
+      'ar-LB': `هيدا بالضبط يلي أنا هون عشانه! 💡 فكّر فيّ شريكك الاستراتيجي الرقمي — رح أساعدك تشكّل فكرتك لحل حقيقي.\n\nبـ Kaydeva بنعمل **مواقع، داشبوردات، تطبيقات موبايل، شات بوتات ذكية، سيستم CRM، ERP، وأتمتة** — كلها مخصصة لبزنسك.\n\nيللا أخبرني عن **فكرتك** 🚀\n• شو بزنسك أو مشروعك؟\n• شو المشكلة يلي تحاول تحلها؟\n• شو النجاح يعني لك؟\n\nشاركني أي شي يخطر في بالك — حتى لو فكرة بسيطة. رح أحللها وأقترحلك الحل الرقمي المثالي!`,
+      'ar-KH': `هذا بالضبط اللي أنا هنا عشانه! 💡 فكّر فيّ شريكك الاستراتيجي الرقمي — بساعدك تشكّل فكرتك لحل حقيقي.\n\nبـ Kaydeva نبني **مواقع، داشبوردات، تطبيقات موبايل، شات بوتات ذكية، نظام CRM، ERP، وأتمتة** — كلها مخصصة لبزنسك.\n\nالحين أخبرني عن **فكرتك** 🚀\n• شو بزنسك أو مشروعك؟\n• شو المشكلة يلي تحاول تحلها؟\n• شو النجاح يعني لك؟\n\nشاركني أي شي يخطر في بالك — حتى لو فكرة بسيطة. رح أحللها وأقترحلك الحل الرقمي المثالي!`,
+      fr: `C'est exactement pour ça que je suis là ! 💡 Considérez-moi votre partenaire en stratégie digitale — je vous aiderai à transformer votre idée en une vraie solution.\n\nChez Kaydeva, nous créons des **sites web, tableaux de bord, applications mobiles, agents IA, systèmes CRM, ERP et automatisation** — tout est personnalisé pour votre activité.\n\nParlez-moi de **votre idée** 🚀\n• Quel est votre business ou projet ?\n• Quel problème essayez-vous de résoudre ?\nà quoi ressemblerait le succès pour vous ?\n\nPartagez ce qui vous passe par la tête — même si c'est juste une idée vague. Je l'analyserai et vous recommanderai la solution digitale parfaite !`,
+      de: `Genau dafür bin ich hier! 💡 Betrachten Sie mich als Ihren digitalen Strategiepartner — ich helfe Ihnen, Ihre Idee in eine echte Lösung zu verwandeln.\n\nBei Kaydeva bauen wir **Websites, Dashboards, Mobile Apps, KI-Assistenten, CRM-Systeme, ERP-Systeme und Automatisierung** — alles maßgeschneidert für Ihr Geschäft.\n\nErzählen Sie mir von **Ihrer Idee** 🚀\n• Worum geht es in Ihrem Geschäft oder Projekt?\n• Welches Problem versuchen Sie zu lösen?\n• Was würde Erfolg für Sie bedeuten?\n\nTeilen Sie mir mit, was Ihnen durch den Kopf geht — auch wenn es nur ein grober Gedanke ist. Ich analysiere es und empfehle Ihnen die perfekte digitale Lösung!`,
     };
     const thinkText = thinkReplies[lang] || thinkReplies.en;
     replies.push({ type: 'text', text: thinkText });
