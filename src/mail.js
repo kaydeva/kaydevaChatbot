@@ -10,7 +10,7 @@ const SMTP_PORT = Number(process.env.SMTP_PORT) || 587;
 const SMTP_USER = process.env.SMTP_USER;
 const SMTP_PASS = process.env.SMTP_PASS;
 const MAIL_FROM = process.env.MAIL_FROM || 'Kaydeva Bot <bot@kaydeva.com>';
-const OWNER_EMAIL = process.env.OWNER_EMAIL || 'kaydeva.godigital@gmail.cm';
+const OWNER_EMAIL = process.env.OWNER_EMAIL || 'kaydeva.godigital@gmail.com';
 
 // ---------------------------------------------------------------------------
 // Minimal SMTP client (no external dependencies). Implements EHLO, STARTTLS,

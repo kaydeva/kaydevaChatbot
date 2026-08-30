@@ -9,7 +9,7 @@ const { sendEmail, buildOrderEmailBody, buildEscalationEmailBody } = require('./
 const db = require('./db');
 
 // ---- Constants ----
-const OWNER_EMAIL = process.env.OWNER_EMAIL || 'kaydeva.godigital@gmail.cm';
+const OWNER_EMAIL = process.env.OWNER_EMAIL || 'kaydeva.godigital@gmail.com';
 
 // ---- Intent detection regexes (multilingual + Arabizi) ----
 const ORDER_ACTIONS = ['order', 'hire', 'want', 'need', 'build', 'make', 'create', 'price quote', 'get', 'buy', 'طلب', 'بدي', 'ابي', 'أريد', 'نطلب', 'bde', 'baddi', 'beddi', 'badde'];
@@ -89,8 +89,9 @@ const NEGATIVE_RESPONSE_PATTERNS = [
   /\b(?:schlecht|nicht\s+gut|schrecklich|müde|krank|traurig)\b/i,
 ];
 const CONTACT_KATHY_PATTERNS = [
-  /\b(?:talk|speak|chat|connect|reach|contact|get\s+in\s+touch|message)\s+(?:to\s+|with\s+)?(?:kathy|kawthar|cat(?:hy)?)\b/i,
+  /\b(?:talk|speak|chat|connect|reach|contact|get\s+in\s+touch|message)\s+(?:out\s+)?(?:to\s+|with\s+)?(?:kathy|kawthar|cat(?:hy)?)\b/i,
   /\b(?:how\s+(?:can\s+)?(?:i\s+)?(?:reach|contact|talk|speak|get\s+in\s+touch|message)\s+(?:kathy|kawthar|cat(?:hy)?)?)\b/i,
+  /\bhow\s+to\s+(?:reach|contact|talk|speak|message)(?:\s+out)?\s+(?:to\s+)?(?:kathy|kawthar|cat(?:hy)?)\b/i,
   /\b(?:where|how)\s+(?:is|can\s+i\s+(?:find|reach|contact))\s+(?:kathy|kawthar|cat(?:hy)?)\b/i,
   /\b(?:kathy|kawthar|cat(?:hy)?)\s*['']?\s*(?:s\s+)?(?:number|phone|email|whatsapp|instagram|contact|info)\b/i,
   /\b(?:give\s+me|send\s+me|share|what(?:'s|\s+is))\s+(?:kathy|kawthar|cat(?:hy)?)\s*['']?\s*(?:s\s+)?(?:number|phone|email|whatsapp|instagram|contact|info)\b/i,
@@ -99,6 +100,13 @@ const CONTACT_KATHY_PATTERNS = [
   /\b(?:شلون\s+(?:بilledk|ابلّغ|łoconnection)\s*(?:كاتي|كوثر|كاثي)?)\b/i,
   /\b(?:comment\s+(?:contacter|joindre|parler\s+à))\s+(?:kathy|kawthar)\b/i,
   /\b(?:wie\s+(?:kann\s+)?(?:ich\s+)?(?:kathy|kawthar)\s+(?:erreichen|kontaktieren|ansprechen))\b/i,
+  /\b(?:book|booking|schedule|set\s+up|arrange)\s+(?:a\s+)?(?:call|consultation|meeting|session)\b/i,
+  /\b(?:how\s+(?:can\s+)?(?:i\s+)?(?:book|schedule|arrange)\s+(?:a\s+)?(?:call|consultation|meeting|session))\b/i,
+  /\b(?:where|how)\s+(?:can\s+i\s+)?(?:book|schedule)\b/i,
+  /\b(?:حجز|موعد|مكالمة)\b/i,
+  /\b(?:baddi|bde)\s+(?:hajz|帐簿|حجز)\b/i,
+  /\b(?:comment\s+(?:réserver|prendre\s+un\s+rendez-vous))\b/i,
+  /\b(?:wie\s+(?:kann\s+)?(?:ich\s+)?(?:buchen|vereinbaren))\b/i,
 ];
 const RATING_PATTERN = /^\s*([1-5])\s*(?:[\/\s]*5)?\s*(★|stars?|نجمة|نجم|نجوم|etoile|sterne)\b(?:\s+(.*))?$/i;
 const MULTILINGUAL_SUGGESTIONS = {
@@ -1143,22 +1151,22 @@ ${analysis.analysis}
     const consultConfirmReplies = {
       en: contactInfo
         ? `Thank you! Your consultation has been saved and Kathy will reach out to you shortly at **${contactInfo}**. 💛\n\nIn the meantime, feel free to ask me anything about our services, pricing, or capabilities!`
-        : `No problem! Your consultation has been saved. Kathy will review your request and get in touch. 💛\n\nYou can also reach Kathy directly:\n📧 kaydeva.godigital@gmail.cm\n💬 WhatsApp: +961 71 943 426\n\nFeel free to keep chatting with me!`,
+        : `No problem! Your consultation has been saved. Kathy will review your request and get in touch. 💛\n\nYou can also reach Kathy directly:\n📧 kaydeva.godigital@gmail.com\n💬 WhatsApp: +961 71 943 426\n\nFeel free to keep chatting with me!`,
       ar: contactInfo
         ? `شكراً! تم حفظ طلب الاستشارة وسنتواصل معك قريباً على **${contactInfo}**. 💛\n\nفي هالوقت، تقدر تسألني عن أي شيعنا الخدمات！`
-        : `لا مشكلة! تم حفظ طلب الاستشارة. ستراجعه Kathy وتتواصل معك. 💛\n\nتقدر تتواصل مع Kathy مباشرة:\n📧 kaydeva.godigital@gmail.cm\n💬 واتساب: +961 71 943 426\n\nتقدر تكمل معي!`,
+        : `لا مشكلة! تم حفظ طلب الاستشارة. ستراجعه Kathy وتتواصل معك. 💛\n\nتقدر تتواصل مع Kathy مباشرة:\n📧 kaydeva.godigital@gmail.com\n💬 واتساب: +961 71 943 426\n\nتقدر تكمل معي!`,
       'ar-LB': contactInfo
         ? `يسلمو! تم حفظ طلب الاستشارة ورح تواصل معك Kathy على **${contactInfo}**. 💛\n\nيللا بدها أي شي عن الخدمات أو الأسعار أسألني!`
-        : `لا مشكلة! تم حفظ طلب الاستشارة. رح تراجعه Kathy وتتواصل معك. 💛\n\nتقدر تتواصل مع Kathy مباشرة:\n📧 kaydeva.godigital@gmail.cm\n💬 واتساب: +961 71 943 426\n\nتقدر تكمل معي!`,
+        : `لا مشكلة! تم حفظ طلب الاستشارة. رح تراجعه Kathy وتتواصل معك. 💛\n\nتقدر تتواصل مع Kathy مباشرة:\n📧 kaydeva.godigital@gmail.com\n💬 واتساب: +961 71 943 426\n\nتقدر تكمل معي!`,
       'ar-KH': contactInfo
         ? `مشكور! تم حفظ طلب الاستشارة ونتواصل وياك على **${contactInfo}**. 💛\n\nفي هالوقت، أسألني عن أي شي عن الخدمات أو الأسعار!`
-        : `ما في مشكلة! تم حفظ طلب الاستشارة. Kathy تراجعه وتتواصل وياك. 💛\n\nتقدر تتواصل مع Kathy مباشرة:\n📧 kaydeva.godigital@gmail.cm\n💬 واتساب: +961 71 943 426\n\nتقدر تكمل معي!`,
+        : `ما في مشكلة! تم حفظ طلب الاستشارة. Kathy تراجعه وتتواصل وياك. 💛\n\nتقدر تتواصل مع Kathy مباشرة:\n📧 kaydeva.godigital@gmail.com\n💬 واتساب: +961 71 943 426\n\nتقدر تكمل معي!`,
       fr: contactInfo
         ? `Merci ! Votre consultation a été enregistrée et Kathy vous contactera sous peu au **${contactInfo}**. 💛\n\nEn attendant, n'hésitez pas à me poser des questions sur nos services !`
-        : `Pas de problème ! Votre consultation a été enregistrée. Kathy examinera votre demande et vous contactera. 💛\n\nVous pouvez aussi contacter Kathy directement :\n📧 kaydeva.godigital@gmail.cm\n💬 WhatsApp : +961 71 943 426\n\nN'hésitez pas à continuer à discuter avec moi !`,
+        : `Pas de problème ! Votre consultation a été enregistrée. Kathy examinera votre demande et vous contactera. 💛\n\nVous pouvez aussi contacter Kathy directement :\n📧 kaydeva.godigital@gmail.com\n💬 WhatsApp : +961 71 943 426\n\nN'hésitez pas à continuer à discuter avec moi !`,
       de: contactInfo
         ? `Vielen Dank! Ihre Beratung wurde gespeichert und Kathy wird sich in Kürze bei Ihnen melden unter **${contactInfo}**. 💛\n\nIn der Zwischenzeit können Sie mir gerne Fragen zu unseren Services stellen!`
-        : `Kein Problem! Ihre Beratung wurde gespeichert. Kathy wird Ihre Anfrage prüfen und sich bei Ihnen melden. 💛\n\nSie können Kathy auch direkt erreichen:\n📧 kaydeva.godigital@gmail.cm\n💬 WhatsApp: +961 71 943 426\n\nFühlen Sie sich frei, weiter mit mir zu chatten!`,
+        : `Kein Problem! Ihre Beratung wurde gespeichert. Kathy wird Ihre Anfrage prüfen und sich bei Ihnen melden. 💛\n\nSie können Kathy auch direkt erreichen:\n📧 kaydeva.godigital@gmail.com\n💬 WhatsApp: +961 71 943 426\n\nFühlen Sie sich frei, weiter mit mir zu chatten!`,
     };
     const confirmText = consultConfirmReplies[lang] || consultConfirmReplies.en;
     replies.push({ type: 'text', text: confirmText });
@@ -1272,12 +1280,12 @@ ${analysis.analysis}
 
   if (intent === 'contact_kathy') {
     const contactReplies = {
-      en: "Of course! Here's how you can reach Kathy directly:\n\n📧 **Email**: kaydeva.godigital@gmail.cm\n💬 **WhatsApp**: +961 71 943 426\n📸 **Instagram**: @codedbykathy\n\nShe'll be happy to hear from you! 💛",
-      ar: "بالطبع! إليك طرق التواصل مع Kathy مباشرة:\n\n📧 **البريد الإلكتروني**: kaydeva.godigital@gmail.cm\n💬 **واتساب**: +961 71 943 426\n📸 **إنستغرام**: @codedbykathy\n\nستكون سعيدة بالتواصل معك! 💛",
-      'ar-LB': "أكيد! هيدا الأكواد تواصل مع Kathy مباشرة:\n\n📧 **إيميل**: kaydeva.godigital@gmail.cm\n💬 **واتساب**: +961 71 943 426\n📸 **إنستغرام**: @codedbykathy\n\nرح تفرج عليك! 💛",
-      'ar-KH': "أكيد! هذي طريقة التواصل مع Kathy مباشرة:\n\n📧 **ايميل**: kaydeva.godigital@gmail.cm\n💬 **واتساب**: +961 71 943 426\n📸 **انستغرام**: @codedbykathy\n\nبتحب تسمع منك! 💛",
-      fr: "Bien sûr ! Voici comment contacter Kathy directement :\n\n📧 **E-mail** : kaydeva.godigital@gmail.cm\n💬 **WhatsApp** : +961 71 943 426\n📸 **Instagram** : @codedbykathy\n\nElle sera ravie d'avoir de vos nouvelles ! 💛",
-      de: "Natürlich! So erreichen Sie Kathy direkt:\n\n📧 **E-Mail**: kaydeva.godigital@gmail.cm\n💬 **WhatsApp**: +961 71 943 426\n📸 **Instagram**: @codedbykathy\n\nSie freut sich, von Ihnen zu hören! 💛",
+      en: "Great question! 💛 Here's how you can reach Kathy:\n\n📞 **Book a Call** — Simply tap on \"Book a Call\" and send your booking to Kathy. She'll get back to you as soon as possible!\n\n📧 **Email**: kaydeva.godigital@gmail.com\n📸 **Instagram DM**: @codedbykathy\n\nAll of Kathy's connection links can be found in the **Link Tab** on her profile. Feel free to reach out — she'd love to hear from you! 💛",
+      ar: "سؤال ممتاز! 💛 إليك طريقة التواصل مع Kathy:\n\n📞 **حجز مكالمة** — ببساطة اضغط على \"Book a Call\" وأرسل حجزك لـ Kathy. ستعود إليك في أقرب وقت ممكن!\n\n📧 **البريد الإلكتروني**: kaydeva.godigital@gmail.com\n📸 **رسالة إنستغرام**: @codedbykathy\n\nجميع روابط التواصل مع Kathy متاحة في **تاب الروابط** على حسابها. لا تتردد في التواصل — ستكون سعيدة بالسماع منك! 💛",
+      'ar-LB': "سؤال منيح! 💛 هيك بتقدر تتواصل مع Kathy:\n\n📞 **Book a Call** — اضغط على \"Book a Call\" وبعث حجزك لـ Kathy. رح ترد عليك على طول!\n\n📧 **إيميل**: kaydeva.godigital@gmail.com\n📸 **إنستغرام**: @codedbykathy\n\nكل روابط التواصل مع Kathy موجودة بـ **تاب الروابط** بحسابها. يللا تواصل — رح تفرح فيك! 💛",
+      'ar-KH': "سؤال ممتاز! 💛 هذي طريقة التواصل مع Kathy:\n\n📞 **Book a Call** — اضغط على \"Book a Call\" وأرسل حجزك لـ Kathy. بترد عليك على طول!\n\n📧 **ايميل**: kaydeva.godigital@gmail.com\n📸 **انستغرام**: @codedbykathy\n\nكل روابط التواصل مع Kathy موجودة بـ **تاب الروابط** بحسابها. لا تتردد — بتحب تسمع منك! 💛",
+      fr: "Excellente question ! 💛 Voici comment contacter Kathy :\n\n📞 **Réserver un appel** — Cliquez simplement sur \"Book a Call\" et envoyez votre réservation à Kathy. Elle vous répondra dès que possible !\n\n📧 **E-mail** : kaydeva.godigital@gmail.com\n📸 **Instagram DM** : @codedbykathy\n\nTous les liens de contact de Kathy se trouvent dans l'**onglet Links** de son profil. N'hésitez pas à la contacter — elle sera ravie d'avoir de vos nouvelles ! 💛",
+      de: "Tolle Frage! 💛 So erreichen Sie Kathy:\n\n📞 **Termin buchen** — Klicken Sie einfach auf \"Book a Call\" und senden Sie Ihre Buchung an Kathy. Sie wird sich so schnell wie möglich bei Ihnen melden!\n\n📧 **E-Mail**: kaydeva.godigital@gmail.com\n📸 **Instagram DM**: @codedbykathy\n\nAlle Kontaktdienste von Kathy finden Sie im **Link-Tab** auf ihrem Profil. Zögern Sie nicht, Kathy zu kontaktieren — sie freut sich, von Ihnen zu hören! 💛",
     };
     const contactText = contactReplies[lang] || contactReplies.en;
     replies.push({ type: 'text', text: contactText });

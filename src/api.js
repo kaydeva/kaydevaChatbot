@@ -14,7 +14,7 @@ const bot = require('./bot');
 // Configuration
 const DASHBOARD_TOKEN = process.env.DASHBOARD_TOKEN || '';
 const PORT = Number(process.env.PORT) || 3000;
-const OWNER_EMAIL = process.env.OWNER_EMAIL || 'kaydeva.godigital@gmail.cm';
+const OWNER_EMAIL = process.env.OWNER_EMAIL || 'kaydeva.godigital@gmail.com';
 
 // MIME types for static serving
 const MIME_TYPES = {

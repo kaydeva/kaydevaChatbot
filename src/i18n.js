@@ -144,7 +144,7 @@ const detectLang = (text) => {
   // Use flexible matching so "kifak", "kefak", "kefk", "kfk" all match
   // Set arabizi: true since user is writing Arabic in Latin script
   // BUT: skip common English words that happen to match (e.g. "hello" → "ahla")
-  const COMMON_EN_WORDS = new Set(['hello', 'hey', 'hi', 'yes', 'no', 'ok', 'bye', 'good', 'nice', 'fine', 'well', 'love', 'cool', 'super', 'great', 'awesome', 'help', 'what', 'when', 'where', 'how', 'who', 'why', 'can', 'you', 'the', 'and', 'for', 'not', 'but', 'with', 'this', 'that', 'from', 'have', 'make', 'like', 'want', 'need', 'know', 'think', 'right', 'sure', 'thing', 'time', 'day', 'way', 'new', 'old', 'big', 'little', 'first', 'last', 'long', 'great', 'high', 'small', 'large', 'next', 'early', 'young', 'important', 'few', 'public', 'bad', 'same', 'able']);
+  const COMMON_EN_WORDS = new Set(['hello', 'hey', 'hi', 'hii', 'hiii', 'helloo', 'hellooo', 'heyy', 'heyyy', 'heyyyy', 'yes', 'no', 'ok', 'bye', 'good', 'nice', 'fine', 'well', 'love', 'cool', 'super', 'great', 'awesome', 'help', 'what', 'when', 'where', 'how', 'who', 'why', 'can', 'you', 'the', 'and', 'for', 'not', 'but', 'with', 'this', 'that', 'from', 'have', 'make', 'like', 'want', 'need', 'know', 'think', 'right', 'sure', 'thing', 'time', 'day', 'way', 'new', 'old', 'big', 'little', 'first', 'last', 'long', 'great', 'high', 'small', 'large', 'next', 'early', 'young', 'important', 'few', 'public', 'bad', 'same', 'able']);
   const hasEnglishWord = lower.split(/\s+/).some(w => COMMON_EN_WORDS.has(w));
   // Match single-word keywords (exact or prefix) AND multi-word keywords (exact match)
   const pureLatinLbHits = LB_KEYWORDS.filter(k => {
