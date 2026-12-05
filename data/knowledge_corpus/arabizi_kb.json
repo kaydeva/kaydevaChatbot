@@ -1,0 +1,254 @@
+{
+  "documents": [
+    {
+      "doc_id": "arabizi_who_kaydeva",
+      "source": "arabizi_kb",
+      "category": "company_profile",
+      "topic": "company_profile",
+      "service_types": ["website", "dashboard", "mobile_app", "crm", "erp", "ai_agent"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "tags": ["kaydeva", "kathy", "kawthar", "min", "who", "about", "studio", "min hayde", "shu kaydeva"],
+      "content": {
+        "ar-LATN": "Kaydeva huwe digital studio assasto Kathy (Kawthar Abdulla) — Full-Stack Developer w UI/UX Designer ma3 shehedet Business & IT mn IU University.\n\nBnebni websites sari3a w fa5me, dashboards live, POS & inventory systems, CRM w ERP, mobile apps (iOS & Android), workflow automation, w AI agents mn l sefer b branding ra2i w code nadif. Bneshteghel ma3 zabayen mn kel l 3alam b English, Arabic, Arabizi, French, w German!"
+      }
+    },
+    {
+      "doc_id": "arabizi_pricing_general",
+      "source": "arabizi_kb",
+      "category": "pricing",
+      "topic": "pricing_general_pricing",
+      "service_types": ["website", "dashboard", "automation", "ai_agent", "ecommerce"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$250–$400 landing / $1,500+ full",
+      "tags": ["sa3ar", "as3ar", "se3er", "2adeh", "2adesh", "kam", "btkallef", "price", "cost", "budget"],
+      "content": {
+        "ar-LATN": "As3ar l mashari3 b Kaydeva btballesh hek:\n• Landing Page / Portfolio: $250–$400 7asab l design wl animations\n• E-Commerce Store: $600–$1,500 lal starter, w $1,500+ lal custom store\n• Dashboard / Admin Panel: $800–$1,500 lal asasi, w $1,500+ lal metkamel\n• CRM System: $800–$2,000 starter / $2,000–$5,000+ enterprise\n• ERP System: $2,000–$5,000 starter / $5,000–$15,000+ full platform\n• Mobile App / AI Agent / POS: btballesh mn $1,500+\n\nW ma te2la2 — hayde as3ar ta2riban bas! L se3er l neha2i betfassal ma3 Kathy 7asab fekretak w talabak."
+      }
+    },
+    {
+      "doc_id": "arabizi_pricing_landing_website",
+      "source": "arabizi_kb",
+      "category": "pricing",
+      "topic": "pricing_landing_page",
+      "service_types": ["website"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium"],
+      "price_range": "$250–$1,200",
+      "tags": ["website", "mawqi3", "maw2e3", "landing", "site", "sa3ar", "as3ar", "2adeh"],
+      "content": {
+        "ar-LATN": "As3ar l websites b Kaydeva:\n• Landing Page / Portfolio: $250–$400 (7asab l UI/UX wl animations)\n• Business Website (multi-page + booking/WhatsApp): $500–$1,200\n• Custom Web App / Portal: btballesh mn $1,500+\n\nKel l websites m3amoule mn l sefer (mish templates), sari3a, mobile-friendly, w bted3am Arabic RTL, English, French, w German. L se3er l neha2i bet7addad ma3 Kathy!"
+      }
+    },
+    {
+      "doc_id": "arabizi_crm_info",
+      "source": "arabizi_kb",
+      "category": "crm_erp",
+      "topic": "crm_system",
+      "service_types": ["crm"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$800–$5,000+",
+      "tags": ["crm", "zabayn", "zabayen", "leads", "motaba3a", "sa3ar crm", "as3ar crm", "clients", "pipeline"],
+      "content": {
+        "ar-LATN": "Eh akid! Bnebni CRM System m5assas 100% la shoghlak.\n\nL CRM bsa3dak tedir kel l zabayen b ma7al wa7ad, ttebe3 l leads wl sales pipeline, teb3at follow-up reminders la7alo, w tetalle3 reports lal mabi3at — w finna nerboto bl WhatsApp, email, payment gateways, w website taba3ak bala monthly fees 3a kel mowazaf!\n\n💰 As3ar ta2riban: $800–$2,000 lal starter CRM, w $2,000–$5,000+ lal enterprise platform. L se3er l neha2i ma3 Kathy."
+      }
+    },
+    {
+      "doc_id": "arabizi_erp_info",
+      "source": "arabizi_kb",
+      "category": "crm_erp",
+      "topic": "erp_system",
+      "service_types": ["erp"],
+      "verticals": [],
+      "company_sizes": ["medium", "enterprise"],
+      "price_range": "$2,000–$15,000+",
+      "tags": ["erp", "makhzoun", "mowazafin", "rawateb", "mo7asabe", "sa3ar erp", "inventory", "hr", "accounting"],
+      "content": {
+        "ar-LATN": "Eh akid! Bnebni ERP System m5assas berbot kel 3amaliyat l sherke b platform we7de: l makhzoun (inventory), l mowazafin wl rawateb (HR & payroll), l mo7asabe wl fawatir, l mabi3at, w live executive dashboards.\n\nHayda belghi l Excel wl data l mba3tara w b3atik ro2ye live la shoghlak.\n💰 As3ar ta2riban: $2,000–$5,000 lal starter ERP (2–3 modules), w $5,000–$15,000+ lal enterprise platform."
+      }
+    },
+    {
+      "doc_id": "arabizi_pos_inventory",
+      "source": "arabizi_kb",
+      "category": "capabilities",
+      "topic": "pos_system",
+      "service_types": ["pos_system", "dashboard"],
+      "verticals": ["pharmacy", "retail_store", "clothing_store", "restaurant", "cafe", "bakery"],
+      "company_sizes": ["small", "medium", "enterprise"],
+      "price_range": "$1,500–$3,500",
+      "tags": ["pos", "kashir", "barcode", "makhzoun", "bdo3a", "fawatir", "expiry", "inventory"],
+      "content": {
+        "ar-LATN": "Eh! Bnebni POS & Inventory Management System m5assas fi:\n• Barcode scanning w tba3et fawatir sari3a\n• Real-time inventory tracking w tanbihat 2abel ma te5las l bdo3a aw ye5las l expiry date\n• Sala7iyat la kel mowazaf (cashier / manager / owner)\n• Ta2arir mabi3at w arbah yawmiye w edaret forou3 mota3addide\n\n💰 Se3er ta2riban: $1,500–$3,500 7asab 3adad l features wl forou3."
+      }
+    },
+    {
+      "doc_id": "arabizi_dashboard",
+      "source": "arabizi_kb",
+      "category": "pricing",
+      "topic": "dashboard_deep_guide",
+      "service_types": ["dashboard", "analytics"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$800–$2,500+",
+      "tags": ["dashboard", "dashbord", "ta2arir", "arbah", "analytics", "charts", "sa3ar dashboard", "2adeh dashboard"],
+      "content": {
+        "ar-LATN": "Bnebni Dashboards fa5me w sari3a (Glassmorphism UI) bterbot 3al database, l POS, aw l online store taba3ak.\n\nBtshouf fiha l mabi3at, l arbah, l makhzoun, w ada2 l mowazafin b real-time charts ma3 CSV/PDF export w role permissions.\n💰 Se3er ta2riban: $800–$1,500 lal starter dashboard, w $1,500+ lal multi-role analytics platform. L se3er l neha2i betfassal ma3 Kathy!"
+      }
+    },
+    {
+      "doc_id": "arabizi_mobile_app",
+      "source": "arabizi_kb",
+      "category": "pricing",
+      "topic": "mobile_app_deep_guide",
+      "service_types": ["mobile_app"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$1,500–$5,000+",
+      "tags": ["mobile app", "tatbi2", "app", "ios", "android", "iphone", "sa3ar app", "sa3ar tatbi2"],
+      "content": {
+        "ar-LATN": "Eh akid! Bnebni Mobile Apps la iOS w Android b UI smooth, performance 2awi, push notifications, online payments, w admin dashboard.\n\n💰 As3ar ta2riban:\n• MVP Mobile App: $1,500–$3,500\n• Full-Featured iOS & Android App: $3,500–$5,000+\n\n5aberni shu fekret l app la a3tik ta2dir adak!"
+      }
+    },
+    {
+      "doc_id": "arabizi_automation_whatsapp",
+      "source": "arabizi_kb",
+      "category": "automation",
+      "topic": "automation_deep_guide",
+      "service_types": ["automation"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$250–$3,500+",
+      "tags": ["automation", "otomatik", "whatsapp", "watsap", "email", "reports", "orders", "workflow"],
+      "content": {
+        "ar-LATN": "L Automation b Kaydeva btwaffer 3lek 10–25 se3a shoghol yadawi kel jem3a:\n• WhatsApp / Telegram Automation ($1,500–$3,500): order confirmations, appointment reminders, auto-replies\n• Order Automation ($1,500–$3,000): live inventory updates + team alerts\n• Email Automation ($800–$2,000): receipts, welcome flows, follow-ups\n• Report Automation ($1,500–$2,500): scheduled PDF/Excel KPI summaries\n• Simple single workflows btballesh mn $250–$400!"
+      }
+    },
+    {
+      "doc_id": "arabizi_ai_agent",
+      "source": "arabizi_kb",
+      "category": "services",
+      "topic": "ai_agent_deep_guide",
+      "service_types": ["ai_agent"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$400–$5,000+",
+      "tags": ["ai agent", "chatbot", "bot", "rag", "sa3ar chatbot", "sa3ar ai", "assistant"],
+      "content": {
+        "ar-LATN": "Bnebni AI Agents & Smart Chatbots (metli tamam!) beshteghlo 24/7 3al website, WhatsApp, aw Telegram:\n• Befhamo English, Arabic, Arabizi, French, w German\n• Marboutin b real Knowledge Base (RAG) 3an shoghlak\n• Bejma3o orders, b3amlo lead qualification, w fiyon admin analytics dashboard\n\n💰 Se3er ta2riban: $400–$800 lal FAQ bot l basit, w $1,500–$5,000+ lal advanced AI agent ma3 RAG w integrations."
+      }
+    },
+    {
+      "doc_id": "arabizi_graduation_project",
+      "source": "arabizi_kb",
+      "category": "services",
+      "topic": "graduation_projects",
+      "service_types": ["graduation"],
+      "verticals": ["university"],
+      "company_sizes": ["solo"],
+      "price_range": "$400–$1,000+",
+      "tags": ["graduation", "ta5aroj", "jam3a", "university", "mashrou3", "ppt", "report"],
+      "content": {
+        "ar-LATN": "Eh akid! Bensa3ed toulab l jam3a b mashari3 ta5aroj kemle:\n• Clean full-stack code (website, dashboard, mobile app, aw AI system)\n• Documentation & academic report\n• Presentation-ready PPT slides momayyaze w mish mkarra\n\n💰 Se3er ta2riban: $400–$1,000+ 7asab l features. Shu ta5assosak w mawdou3 mashrou3ak?"
+      }
+    },
+    {
+      "doc_id": "arabizi_timeline_mvp",
+      "source": "arabizi_kb",
+      "category": "faq",
+      "topic": "timeline",
+      "service_types": ["website", "dashboard", "mobile_app", "crm", "erp"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "tags": ["timeline", "wa2et", "waqt", "kam yom", "2adeh bya5od", "mvp", "duration", "how long"],
+      "content": {
+        "ar-LATN": "L wa2et betwa2af 3a 7ajem l mashrou3:\n• Landing Page / Simple Website: kam yom (3–7 days)\n• E-Commerce / Dashboard / CRM: mn 2 la 4 asabi3\n• Full Mobile App / ERP: kam osbou3 7asab l modules\n\nW finna dayman nballesh b MVP sari3 w nezid features 5atwe b 5atwe kel ma yekbar shoghlak!"
+      }
+    },
+    {
+      "doc_id": "arabizi_industry_pharmacy",
+      "source": "arabizi_kb",
+      "category": "industry_scenario",
+      "topic": "pharmacy_digital_solutions",
+      "service_types": ["pos_system", "dashboard", "crm", "automation"],
+      "verticals": ["pharmacy"],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$1,500–$5,000+",
+      "tags": ["saydaliye", "saydaliya", "pharmacy", "adwiye", "dawa", "makhzoun", "expiry", "pos"],
+      "content": {
+        "ar-LATN": "Lal Saydaliye (w 5assatan ma3 3–15 mowazaf), a7san digital stack bansa7ak fi:\n1. POS & Pharmacy Inventory System ($1,500–$3,500): barcode scanning, tanbihat expiry date w batch, reorder alerts lal mowarridin, w sala7iyat la kel mowazaf.\n2. Sales & Stock Dashboard ($800–$1,500+): btshouf l arbah, l asnaf l sari3a, w ta2arir l kashir live.\n3. Patient Refill CRM + WhatsApp Automation ($800–$2,000): reminders la7alon lal zabayen 3a mawa3id tajdid l adwiye.\n\nHayda bemna3 5asayer l expiry w berbot kel l mowazafin 3a makhzoun wa7ad live!"
+      }
+    },
+    {
+      "doc_id": "arabizi_industry_clinic_hospital",
+      "source": "arabizi_kb",
+      "category": "industry_scenario",
+      "topic": "clinic_digital_solutions",
+      "service_types": ["booking_system", "crm", "automation", "website", "erp"],
+      "verticals": ["clinic", "hospital"],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$600–$15,000+",
+      "tags": ["3iyade", "clinic", "doktor", "asnan", "mustashfa", "hospital", "mawa3id", "7ajez"],
+      "content": {
+        "ar-LATN": "Lal 3iyade (tebbiye, asnan, aw tajmil), a7san 7al:\n1. Website + Online Booking ($600–$1,500) la ye7jezo l marda 24/7\n2. Patient CRM & Billing ($1,500–$3,500) la malaffat l marda wl motaba3at\n3. WhatsApp Appointment Reminders ($800–$2,000) bte5affef l no-shows la 7ad 60%!\n\nW lal Mustashfayat (20+ staff), bnebni Hospital ERP metkamel ($5,000–$15,000+) berbot l este2bal, l mo5tabar, l saydaliye, wl mo7asabe."
+      }
+    },
+    {
+      "doc_id": "arabizi_industry_restaurant_cafe_bakery",
+      "source": "arabizi_kb",
+      "category": "industry_scenario",
+      "topic": "restaurant_digital_solutions",
+      "service_types": ["website", "ecommerce", "pos_system", "dashboard", "automation"],
+      "verticals": ["restaurant", "cafe", "bakery"],
+      "company_sizes": ["solo", "small", "medium"],
+      "price_range": "$400–$3,500+",
+      "tags": ["mat3am", "restaurant", "cafe", "2ahwe", "ma5baz", "bakery", "7alawiyat", "menu", "qr"],
+      "content": {
+        "ar-LATN": "Lal Mat3am / Cafe / Ma5baz & 7alawiyat:\n1. Website + Digital QR Menu / Custom Order Store ($400–$1,500): talabat mobashara bala commission + 7ajez tawlat aw ta5sis cake orders ma3 deposit payment.\n2. POS & Kitchen / Production Dashboard ($1,200–$3,000): bterbot l talabat bl makhzoun w btshouf mabi3atak l yawmiye live.\n3. WhatsApp Auto-Confirmations & Loyalty CRM ($800–$2,000) la yerja3o l zabayen dayman!"
+      }
+    },
+    {
+      "doc_id": "arabizi_industry_real_estate_law_accounting",
+      "source": "arabizi_kb",
+      "category": "industry_scenario",
+      "topic": "real_estate_digital_solutions",
+      "service_types": ["website", "crm", "ai_agent", "automation", "dashboard"],
+      "verticals": ["real_estate", "law_firm", "accounting_firm"],
+      "company_sizes": ["solo", "small", "medium"],
+      "price_range": "$800–$4,500+",
+      "tags": ["3a2arat", "real estate", "mo7ami", "law firm", "mo7aseb", "accounting", "leads", "crm"],
+      "content": {
+        "ar-LATN": "Lal 3a2arat / Makteb Mo7amat / Makteb Mo7asabe:\n• 3a2arat: Luxury Property Website ($800–$2,500) + Real Estate CRM ($1,200–$3,500) + 24/7 WhatsApp AI Lead Qualifier.\n• Mo7amat: Prestige Website + Legal Case CRM ma3 tanbihat mawa3id l ma7akem wl fawatir ($1,500–$4,000).\n• Mo7asabe: Secure Client Document Portal + Tax-Deadline CRM + Automated Monthly Financial Reports ($1,500–$3,500)."
+      }
+    },
+    {
+      "doc_id": "arabizi_industry_retail_ecommerce_salon_gym",
+      "source": "arabizi_kb",
+      "category": "industry_scenario",
+      "topic": "ecommerce_digital_solutions",
+      "service_types": ["ecommerce", "pos_system", "booking_system", "dashboard", "crm", "automation"],
+      "verticals": ["ecommerce", "retail_store", "clothing_store", "beauty_salon", "gym", "logistics", "school"],
+      "company_sizes": ["solo", "small", "medium"],
+      "price_range": "$600–$4,500+",
+      "tags": ["ma7al", "boutique", "matjar", "ecommerce", "salon", "gym", "tawsil", "logistics", "madrase", "school"],
+      "content": {
+        "ar-LATN": "Lal Ma7allat, Online Stores, Salons, Gyms, Logistics, w Madares:\n• Retail / Boutique / E-Commerce: Online Store ($600–$1,500+) + POS/Inventory sync + WhatsApp order alerts.\n• Beauty Salon / Spa: Luxury Website + Online Booking by stylist ($600–$1,500) + 24h WhatsApp reminders.\n• Gym: Membership & QR Check-in Dashboard ($1,200–$2,800) + auto renewal reminders.\n• Logistics: Live Tracking Portal + Driver Mobile App + Dispatch Dashboard ($1,500–$5,000+).\n• School / Academy: Student Attendance, Grades & Tuition Dashboard + Parent Alerts ($1,500–$4,000)."
+      }
+    },
+    {
+      "doc_id": "arabizi_excel_migration_and_custom_value",
+      "source": "arabizi_kb",
+      "category": "consultation_guide",
+      "topic": "migrating_from_paper_excel",
+      "service_types": ["dashboard", "crm", "erp", "automation"],
+      "verticals": [],
+      "company_sizes": ["small", "medium"],
+      "price_range": "$800–$3,500+",
+      "tags": ["excel", "wara2", "daftar", "yadawi", "fawda", "custom", "ownership", "monthly fees"],
+      "content": {
+        "ar-LATN": "Eza ba3dak bteshteghel 3al Excel aw wara2 w dafater, finna nen2ol kel l data taba3ak dighri 3a cloud dashboard nadif w sahil (l mowazafin bet3allamo 3leh b nos se3a!).\n\nW a7la shi ma3 Kaydeva: l system bsir melkak 100% bala monthly per-user subscriptions, mfassal 3a shoghlak, w bed3am Arabic/English w multi-currency!"
+      }
+    }
+  ]
+}

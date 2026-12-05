@@ -3,6 +3,16 @@ node_modules/
 
 # Environment variables
 .env
+backend/.env
+
+# Python backend venv & local caches / embedded vector store
+backend/.venv/
+backend/.cache/
+data/qdrant_local/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
 
 # Local database
 data/*.db
@@ -26,3 +36,5 @@ npm-debug.log*
 # IDE
 .vscode/
 .idea/
+
+.vercel

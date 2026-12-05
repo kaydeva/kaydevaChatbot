@@ -1,0 +1,156 @@
+{
+  "documents": [
+    {
+      "doc_id": "service_guide_crm",
+      "source": "expanded_services",
+      "category": "crm_erp",
+      "topic": "crm_deep_guide",
+      "service_types": ["crm"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$800–$5,000+",
+      "tags": ["crm", "sales pipeline", "leads", "follow up", "client database", "whatsapp crm", "retention", "إدارة عملاء", "سي آر إم"],
+      "content": {
+        "en": "Kaydeva Custom CRM Systems — When You Need One & What's Included: You need a custom CRM when leads get lost in WhatsApp/Instagram DMs, follow-ups are forgotten, or multiple staff talk to the same customers without shared history. Core modules we build: Contact & Company Directory, Visual Drag-and-Drop Sales Pipeline, Automated Follow-Up Reminders, Activity/Call/Note Logs, WhatsApp & Email Integration, Lead Source Attribution, and Sales KPI Dashboards. Unlike bloated SaaS CRMs with expensive per-seat monthly fees, Kaydeva builds a tailored CRM you own 100%. Pricing: Starter CRM ($800–$2,000) for 1–10 users; Enterprise Multi-Role CRM ($2,000–$5,000+) with automation & API integrations.",
+        "ar": "أنظمة CRM المخصصة من Kaydeva: تحتاج CRM عندما تضيع رسائل العملاء بين واتساب وإنستغرام أو تُنسى المتابعات. نبني: دليل عملاء موحد، مسار مبيعات مرئي (Pipeline)، تذكيرات متابعة تلقائية، ربط بالواتساب والإيميل، ولوحات تقارير مبيعات — بدون رسوم شهرية لكل مستخدم. الأسعار: $800–$2,000 للنظام الأساسي و$2,000–$5,000+ للمتكامل.",
+        "ar-LB": "سيستم CRM من Kaydeva: بتحتاجه بس تضيع رسائل الزباين بالواتساب أو تنسى المتابعة. بنبني سجل زباين موحد، Pipeline مبيعات، تذكيرات أوتوماتيك، ربط بالواتساب والإيميل، وتقارير — وبيكون ملكك 100% بلا اشتراك شهري لكل موظف. الأسعار: $800–$2,000 للأساسي و$2,000–$5,000+ للمتكامل.",
+        "ar-KH": "نظام CRM مخصص من Kaydeva: يحل مشكلة ضياع العملاء وعدم المتابعة. يشمل قاعدة عملاء، أنابيب مبيعات، تذكيرات تلقائية، وربط بالواتساب والإيميل بملكية كاملة. الأسعار: $800–$2,000 للأساسي و$2,000–$5,000+ للمتكامل.",
+        "fr": "Systèmes CRM sur mesure Kaydeva : idéal lorsque les prospects se perdent sur WhatsApp/e-mail. Modules inclus : base contacts, pipeline visuel, relances automatisées, intégration WhatsApp/e-mail et tableaux de bord ventes — sans abonnement par utilisateur. Tarifs : 800 $–2 000 $ (Starter) à 2 000 $–5 000 $+ (Entreprise).",
+        "de": "Individuelle CRM-Systeme von Kaydeva: ideal, wenn Leads in WhatsApp/E-Mails verloren gehen. Module: Kontaktdatenbank, visuelle Sales-Pipeline, automatische Follow-ups, WhatsApp-/E-Mail-Integration und Vertriebs-Dashboards — ohne laufende Nutzergebühren. Preise: 800 $–2.000 $ (Starter) bis 2.000 $–5.000 $+ (Enterprise)."
+      }
+    },
+    {
+      "doc_id": "service_guide_erp",
+      "source": "expanded_services",
+      "category": "crm_erp",
+      "topic": "erp_deep_guide",
+      "service_types": ["erp"],
+      "verticals": [],
+      "company_sizes": ["medium", "enterprise"],
+      "price_range": "$2,000–$15,000+",
+      "tags": ["erp", "inventory", "hr", "payroll", "accounting", "procurement", "multi-branch", "نظام موارد", "تخطيط موارد"],
+      "content": {
+        "en": "Kaydeva Custom ERP Systems — Unifying Operations Under One Roof: Recommended when a growing company (typically 10+ employees or multiple departments/branches) struggles with disconnected Excel sheets, inventory mismatches, payroll errors, and slow month-end reporting. Modular architecture allows phased rollout: Inventory & Warehouse Control, Purchasing & Suppliers, Sales & Invoicing, Accounting & Expense Tracking, HR/Attendance/Payroll, Role-Based Access Permissions, and Executive Live Dashboards. Pricing: Modular Starter ERP ($2,000–$5,000, 2–3 core modules) scaling to Full Enterprise ERP ($5,000–$15,000+).",
+        "ar": "أنظمة ERP المخصصة من Kaydeva: مثالية للشركات النامية (10+ موظفين أو عدة فروع) التي تعاني من تشتت البيانات بين ملفات إكسل. نبنيها بنظام وحدات مرن: المخزون والمستودعات، المشتريات والموردون، المبيعات والفوترة، المحاسبة، الموارد البشرية والرواتب، وصلاحيات المستخدمين. الأسعار: $2,000–$5,000 للأساسي و$5,000–$15,000+ للشامل.",
+        "ar-LB": "سيستم ERP من Kaydeva: مثالي بس تكبر الشركة أو يكون عندك عدة فروع وتضيع الداتا بالإكسل. بنعمله وحدات حسب حاجتك: بضاعة، موردين، فواتير، محاسبة، موظفين ورواتب، مع صلاحيات وتقارير لحظية. الأسعار: $2,000–$5,000 للأساسي و$5,000–$15,000+ للشامل.",
+        "ar-KH": "نظام ERP مخصص من Kaydeva: يوحّد المخزون والمشتريات والمبيعات والمحاسبة والموارد البشرية في منصة واحدة مع إمكانية التوسع المرحلي. الأسعار: $2,000–$5,000 للأساسي و$5,000–$15,000+ للشامل.",
+        "fr": "Systèmes ERP sur mesure Kaydeva : conçu pour les entreprises en croissance (10+ employés ou multi-sites) afin d'unifier stocks, achats, facturation, comptabilité, RH/paie et tableaux de bord directionnels. Déploiement modulaire : 2 000 $–5 000 $ (Starter) à 5 000 $–15 000 $+ (Complet).",
+        "de": "Individuelle ERP-Systeme von Kaydeva: vereint Lager, Einkauf, Vertrieb, Buchhaltung, HR/Lohnabrechnung und Management-Dashboards für wachsende Unternehmen (10+ Mitarbeiter). Modularer Rollout: 2.000 $–5.000 $ (Starter) bis 5.000 $–15.000 $+ (Enterprise)."
+      }
+    },
+    {
+      "doc_id": "service_guide_dashboard",
+      "source": "expanded_services",
+      "category": "services",
+      "topic": "dashboard_deep_guide",
+      "service_types": ["dashboard", "analytics"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$800–$3,500+",
+      "tags": ["dashboard", "admin panel", "kpi", "charts", "real-time", "analytics", "reporting", "glassmorphism", "داشبورد", "لوحة تحكم", "تحليلات"],
+      "content": {
+        "en": "Kaydeva Executive & Operational Dashboards: Turn blind decision-making into instant clarity. We design cinematic dark/light glassmorphic dashboards connected directly to your databases, POS, e-commerce, or APIs. Key features: Real-Time KPI Cards, Interactive Charts & Time-Series Trends, Multi-Role Access (Owner, Manager, Staff), Live Alerts for low stock or revenue drops, and One-Click CSV/PDF Export. Pricing: Starter Admin Dashboard ($800–$1,500); Full Multi-Role Analytics Platform ($1,500–$3,500+).",
+        "ar": "لوحات التحكم والتحليلات من Kaydeva: تحوّل البيانات المتفرقة إلى رؤية لحظية واضحة. نربطها بقاعدة بياناتك أو المتجر أو الـ POS مع مؤشرات أداء KPI، رسوم بيانية تفاعلية، صلاحيات متعددة، تنبيهات فورية، وتصدير CSV/PDF. الأسعار: $800–$1,500 للأساسية و$1,500+ للمنصات المتقدمة.",
+        "ar-LB": "داشبوردات Kaydeva: بتعطيك رؤية لحظية لكل أرقام شغلك بديزاين فخم (Glassmorphism). تشمل KPIs، Charts تفاعلية، صلاحيات للموظفين، تنبيهات فورية، وتصدير تقارير CSV/PDF. الأسعار: $800–$1,500 للبسيط و$1,500+ للمتكامل.",
+        "ar-KH": "لوحات التحكم من Kaydeva: تعرض مبيعاتك ومخزونك وأداءك لحظياً مع رسوم بيانية وتقارير قابلة للتصدير وصلاحيات متعددة. الأسعار: $800–$1,500 للأساسية و$1,500+ للمتكاملة.",
+        "fr": "Tableaux de bord Kaydeva : transformez vos données en décisions rapides grâce à des KPI temps réel, graphiques interactifs, accès multi-rôles, alertes et exports CSV/PDF. Tarifs : 800 $–1 500 $ (Starter) à 1 500 $+ (Avancé).",
+        "de": "Kaydeva Dashboards: verwandeln verstreute Daten in Echtzeit-Klarheit mit KPI-Karten, interaktiven Diagrammen, Rollenrechten, Warnungen und CSV-/PDF-Export. Preise: 800 $–1.500 $ (Starter) bis 1.500 $+ (Enterprise)."
+      }
+    },
+    {
+      "doc_id": "service_guide_mobile_app",
+      "source": "expanded_services",
+      "category": "services",
+      "topic": "mobile_app_deep_guide",
+      "service_types": ["mobile_app"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$1,500–$5,000+",
+      "tags": ["mobile app", "ios", "android", "cross-platform", "push notifications", "app store", "play store", "تطبيق موبايل", "تطبيق جوال"],
+      "content": {
+        "en": "Kaydeva Mobile Apps (iOS & Android): Built for businesses that need repeat customer engagement, push notifications, GPS/camera/barcode scanning, or on-the-go staff tools. Includes smooth native-feel UI/UX, secure authentication, cloud backend API, payment gateway integration, push notifications, and App Store / Google Play launch preparation. Pricing: Lean MVP Mobile App ($1,500–$3,500) to validate fast; Full-Featured iOS & Android App with Admin Dashboard ($3,500–$5,000+).",
+        "ar": "تطبيقات الموبايل (iOS وAndroid) من Kaydeva: مثالية للولاء المتكرر والإشعارات الفورية أو تطبيقات السائقين والفرق الميدانية. تشمل واجهة سلسة، حسابات آمنة، سيرفر وAPI، دفع إلكتروني، وإشعارات Push. الأسعار: $1,500–$3,500 للـ MVP و$3,500–$5,000+ للتطبيق الشامل.",
+        "ar-LB": "تطبيقات الموبايل (iOS & Android) من Kaydeva: واجهة سلسة، إشعارات Push، دفع إلكتروني، وربط كامل مع داشبورد إدارة. الأسعار: $1,500–$3,500 للـ MVP و$3,500–$5,000+ للتطبيق الكامل.",
+        "ar-KH": "تطبيقات الجوال (iOS وAndroid) من Kaydeva: تصميم سلس، إشعارات فورية، بوابات دفع، ولوحة إدارة خلفية. الأسعار: $1,500–$3,500 للـ MVP و$3,500–$5,000+ للكامل.",
+        "fr": "Applications mobiles iOS & Android Kaydeva : interface fluide, notifications push, paiements intégrés, API cloud et tableau de bord admin. Tarifs : 1 500 $–3 500 $ (MVP) à 3 500 $–5 000 $+ (Complet).",
+        "de": "Mobile Apps (iOS & Android) von Kaydeva: flüssiges UI, Push-Benachrichtigungen, Zahlungen, Cloud-Backend und Admin-Dashboard. Preise: 1.500 $–3.500 $ (MVP) bis 3.500 $–5.000 $+ (Vollversion)."
+      }
+    },
+    {
+      "doc_id": "service_guide_website",
+      "source": "expanded_services",
+      "category": "services",
+      "topic": "website_deep_guide",
+      "service_types": ["website"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$250–$1,500+",
+      "tags": ["website", "landing page", "portfolio", "seo", "multilingual", "responsive", "business site", "موقع إلكتروني", "صفحة هبوط"],
+      "content": {
+        "en": "Kaydeva Custom Websites & Luxury Landing Pages: Hand-crafted from scratch (never slow generic templates) with modern luxury aesthetics, mobile responsiveness, SEO foundations, multilingual RTL/LTR support (Arabic, English, French, German), fast loading speed, and lead-capture / booking / WhatsApp integrations. Pricing: High-Converting Landing Page or Portfolio ($250–$400); Multi-Page Business Website with CMS/Booking ($500–$1,200); Custom Web Applications & Portals ($1,500+).",
+        "ar": "المواقع الإلكترونية من Kaydeva: مصممة ومبرمجة من الصفر بسرعة عالية وتصميم فخم متجاوب مع الموبايل ودعم كامل للعربية (RTL) واللغات الأخرى مع SEO ونماذج حجز وواتساب. الأسعار: $250–$400 لصفحة الهبوط أو البورتفوليو؛ $500–$1,200 لموقع شركة متعدد الصفحات؛ $1,500+ لتطبيقات الويب المخصصة.",
+        "ar-LB": "مواقع Kaydeva: معمولة من الصفر بديزاين فخم وسرعة عالية، متجاوبة عالموبايل، بتدعم عربي RTL ولغات تانية، ومربوطة بالواتساب والحجز. الأسعار: $250–$400 لصفحة هبوط، $500–$1,200 لموقع شركة كامل، و$1,500+ للأنظمة المخصصة.",
+        "ar-KH": "مواقع Kaydeva: برمجة مخصصة من الصفر بهوية فخمة وسرعة عالية ودعم كامل للعربية وSEO. الأسعار: $250–$400 لصفحة الهبوط، $500–$1,200 لموقع شركة، و$1,500+ للمنصات المخصصة.",
+        "fr": "Sites web sur mesure Kaydeva : conçus de zéro avec design luxueux, vitesse optimale, responsive mobile, SEO et support multilingue. Tarifs : 250 $–400 $ (landing page/portfolio), 500 $–1 200 $ (site vitrine multi-pages), 1 500 $+ (application web).",
+        "de": "Maßgeschneiderte Websites von Kaydeva: individuell programmiert, luxuriöses Design, blitzschnell, mobilfreundlich, SEO-optimiert und mehrsprachig. Preise: 250 $–400 $ (Landingpage), 500 $–1.200 $ (Unternehmenswebsite), ab 1.500 $ (Web-App)."
+      }
+    },
+    {
+      "doc_id": "service_guide_automation",
+      "source": "expanded_services",
+      "category": "automation",
+      "topic": "automation_deep_guide",
+      "service_types": ["automation"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$250–$3,500+",
+      "tags": ["automation", "workflow", "whatsapp automation", "email automation", "report automation", "order automation", "api sync", "أتمتة", "سير عمل"],
+      "content": {
+        "en": "Kaydeva Business & Workflow Automation: Eliminates repetitive manual copying between spreadsheets, WhatsApp, emails, and invoices—typically saving teams 10–25 hours every week. Four core automation pillars: (1) Order Automation ($1,500–$3,000): instant confirmations, inventory sync, team alerts; (2) Email Automation ($800–$2,000): onboarding, receipts, follow-up drips; (3) Report Automation ($1,500–$2,500): scheduled PDF/Excel KPI digests; (4) WhatsApp/Telegram Messaging Automation ($1,500–$3,500): appointment reminders, broadcasts, two-way bots. Simple single-workflow scripts start at $250–$400.",
+        "ar": "أنظمة الأتمتة من Kaydeva: تلغي العمل اليدوي المتكرر وتوفر 10–25 ساعة أسبوعياً. تشمل: أتمتة الطلبات ($1,500–$3,000)، أتمتة الإيميلات ($800–$2,000)، أتمتة التقارير ($1,500–$2,500)، وأتمتة رسائل واتساب وتيليجرام ($1,500–$3,500). الأتمتة البسيطة تبدأ من $250–$400.",
+        "ar-LB": "الأتمتة من Kaydeva: بتوفّر عليك ساعات شغل يدوي كل جمعة. تشمل أتمتة طلبات ($1,500–$3,000)، إيميلات ($800–$2,000)، تقارير ($1,500–$2,500)، وواتساب/تيليجرام ($1,500–$3,500). السكريبتات البسيطة بتبلش من $250–$400.",
+        "ar-KH": "أتمتة الأعمال من Kaydeva: توفر وقت فريقك عبر أتمتة الطلبات، الإيميلات، التقارير، ورسائل الواتساب. تبدأ البسيطة من $250–$400 والمتكاملة من $1,500+.",
+        "fr": "Automatisation Kaydeva : élimine les tâches manuelles répétitives (commandes, e-mails, rapports, WhatsApp/Telegram) et fait gagner 10 à 25 heures/semaine. Scripts simples dès 250 $–400 $, systèmes complets de 800 $ à 3 500 $+.",
+        "de": "Geschäftsautomatisierung von Kaydeva: eliminiert wiederkehrende Handarbeit bei Bestellungen, E-Mails, Berichten und WhatsApp/Telegram (10–25 Std. Zeitersparnis/Woche). Einfache Workflows ab 250 $–400 $, komplette Systeme 800 $–3.500 $+."
+      }
+    },
+    {
+      "doc_id": "service_guide_ai_agent",
+      "source": "expanded_services",
+      "category": "services",
+      "topic": "ai_agent_deep_guide",
+      "service_types": ["ai_agent"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$400–$5,000+",
+      "tags": ["ai agent", "chatbot", "rag", "multilingual bot", "lead qualification", "customer support", "شات بوت", "وكيل ذكاء اصطناعي"],
+      "content": {
+        "en": "Kaydeva AI Agents & RAG Assistants (Just Like Me!): We engineer intelligent, domain-grounded assistants that operate 24/7 on your Website, WhatsApp, Telegram, or Messenger. Capabilities: Multilingual & Arabic Dialect/Arabizi understanding, Vector Knowledge Base (RAG) trained strictly on your real services & FAQs, Guided Order/Booking Collection, Lead Qualification, Sentiment Awareness, Analytics Dashboard, and Smart Human Escalation. Pricing: Simple FAQ/Lead Bot ($400–$800); Production RAG Consultant Agent with Dashboard & Integrations ($1,500–$5,000+).",
+        "ar": "وكلاء الذكاء الاصطناعي والشات بوت من Kaydeva: يعملون 24/7 على موقعك وواتساب وتيليجرام بفهم متعدد اللغات واللهجات، بحث ذكي في قاعدة معرفتك (RAG)، جمع طلبات وحجوزات، تأهيل عملاء، لوحة تحليلات، وتصعيد ذكي للبشر. الأسعار: $400–$800 للبوت البسيط و$1,500–$5,000+ لوكيل RAG المتكامل.",
+        "ar-LB": "وكلاء الـ AI والشات بوت من Kaydeva (متلي تماماً!): بيشتغلوا 24/7 عالويب والواتساب بعدة لغات ولهجات، مربوطين بمعلومات شركتك (RAG)، بيجمعوا طلبات وبيأهلوا الزباين مع داشبورد تحليلات. الأسعار: $400–$800 للبسيط و$1,500–$5,000+ للمتكامل.",
+        "ar-KH": "وكلاء الذكاء الاصطناعي من Kaydeva: شات بوت ذكي 24/7 للموقع والواتساب بقاعدة معرفة RAG وجمع طلبات ولوحة تحليلات. الأسعار: $400–$800 للبسيط و$1,500–$5,000+ للمتقدم.",
+        "fr": "Agents IA & Chatbots RAG Kaydeva : disponibles 24/7 sur site web, WhatsApp et Telegram avec multilinguisme, base de connaissances vectorielle, prise de commandes, qualification de leads et tableau de bord. Tarifs : 400 $–800 $ (simple) à 1 500 $–5 000 $+ (RAG avancé).",
+        "de": "KI-Assistenten & RAG-Chatbots von Kaydeva: 24/7 auf Website, WhatsApp & Telegram mit Mehrsprachigkeit, Vektor-Wissensbasis (RAG), Bestellaufnahme, Lead-Qualifizierung und Analyse-Dashboard. Preise: 400 $–800 $ (einfach) bis 1.500 $–5.000 $+ (RAG)."
+      }
+    },
+    {
+      "doc_id": "service_guide_business_analysis",
+      "source": "expanded_services",
+      "category": "consultation_guide",
+      "topic": "business_analysis_consulting",
+      "service_types": ["dashboard", "crm", "erp", "automation", "website"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "Included in project scoping / Custom roadmap",
+      "tags": ["business analysis", "digital transformation", "strategy", "roadmap", "architecture", "scoping", "تحليل أعمال", "تحول رقمي", "استشارة"],
+      "content": {
+        "en": "Kaydeva Business Analysis & Digital Transformation: Led by Kathy (Business & IT background), every Kaydeva project begins by analyzing your actual operational bottlenecks—not selling unnecessary software. We map your current workflow (paper, Excel, WhatsApp, disconnected tools), identify the highest-ROI quick win, define clear MVP phases, choose the right architecture (Website vs. CRM vs. Dashboard vs. ERP vs. Automation), and give you a transparent timeline and budget before development starts.",
+        "ar": "تحليل الأعمال والتحول الرقمي في Kaydeva: بفضل خلفية Kathy في الأعمال وتكنولوجيا المعلومات (Business & IT)، نبدأ كل مشروع بتحليل نقاط الاختناق الفعلية في عملك، ورسم خارطة طريق واضحة بأعلى عائد استثمار وبمراحل MVP مدروسة قبل كتابة أي سطر كود.",
+        "ar-LB": "تحليل الأعمال في Kaydeva: لأن Kathy خلفيتها Business & IT، ما بنبيعك سيستم ما بتحتاجه — بنحلل كيف بتشتغل اليوم، بنحدد أكبر مشكلة عم تضيع وقتك أو أرباحك، وبنرسم خارطة طريق واضحة قبل ما نبلش شغل.",
+        "ar-KH": "تحليل الأعمال والتحول الرقمي في Kaydeva: نحلل عملياتك الحالية ونحدد الحل الأعلى عائداً بوضوح قبل التنفيذ بفضل خبرة Business & IT.",
+        "fr": "Analyse métier & transformation digitale Kaydeva : grâce à la double formation Business & IT de Kathy, nous cartographions vos goulots d'étranglement réels et définissons une feuille de route MVP rentable avant d'écrire la moindre ligne de code.",
+        "de": "Business-Analyse & Digitale Transformation bei Kaydeva: Durch Kathys Business-&-IT-Hintergrund analysieren wir zuerst Ihre realen Engpässe und erstellen eine klare MVP-Roadmap mit hohem ROI, bevor die Entwicklung beginnt."
+      }
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "documents": [
+    {
+      "doc_id": "automation_category_orders",
+      "source": "bot.js",
+      "category": "automation",
+      "topic": "automation_orders",
+      "service_types": [
+        "automation"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "1.500 $ – 3.000 $",
+      "tags": [
+        "automation",
+        "orders",
+        "أتمتة",
+        "workflow",
+        "automatisation",
+        "automatisierung"
+      ],
+      "content": {
+        "en": "📦 Order Automation\n\nWe build a complete order processing system that automatically receives orders, sends instant confirmations to customers, updates your inventory in real-time, notifies your team, and generates order summaries — all without manual work.\n\nEstimated Price Range: $1,500 – $3,000",
+        "ar": "📦 أتمتة الطلبات\n\nبنبني سيستم معالجة طلبات كامل يستقبل الطلبات أوتوماتيكياً، يرسل تأكيدات فورية للزبائن، يحدث المخزون لحظة بلحظة، يبلّغ فريقك، وينتج ملخصات طلبات — كلها بدون تدخل يدوي.\n\nEstimated Price Range: $1,500 – $3,000",
+        "ar-LB": "📦 أتمتة الطلبات\n\nبنعمل سيستم معالجة طلبات كامل بيشتغل أوتوماتيك — بياخذ الطلبات، بيبعت تأكيد للزبون، بحدث البضاعة، بيخبر الفريق، وبنطلعلك ملخص — كلها بدون ما تعمل شي.\n\nEstimated Price Range: $1,500 – $3,000",
+        "ar-KH": "📦 أتمتة الطلبات\n\nنبني نظام معالجة طلبات متكامل يستقبل الطلبات تلقائياً، يرسل تأكيدات للزبائن، يحدث المخزون، يبلّغ الفريق، ويصدر تقارير — كل هذا بدون تدخل يدوي.\n\nEstimated Price Range: $1,500 – $3,000",
+        "fr": "📦 Automatisation des commandes\n\nNous créons un système complet de traitement des commandes qui reçoit automatiquement les commandes, envoie des confirmations instantanées, met à jour l'inventaire en temps réel, notifie votre équipe et génère des résumés — tout sans travail manuel.\n\nEstimated Price Range: 1 500 $ – 3 000 $",
+        "de": "📦 Auftrags-Automatisierung\n\nWir bauen ein vollständiges Auftragsverarbeitungssystem, das Aufträge automatisch entgegennimmt, sofortige Bestätigungen sendet, Ihren Bestand in Echtzeit aktualisiert, Ihr Team benachrichtigt und Auftragszusammenfassungen erstellt — alles ohne manuelle Arbeit.\n\nEstimated Price Range: 1.500 $ – 3.000 $"
+      }
+    },
+    {
+      "doc_id": "automation_category_emails",
+      "source": "bot.js",
+      "category": "automation",
+      "topic": "automation_emails",
+      "service_types": [
+        "automation"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "800 $ – 2.000 $",
+      "tags": [
+        "automation",
+        "emails",
+        "أتمتة",
+        "workflow",
+        "automatisation",
+        "automatisierung"
+      ],
+      "content": {
+        "en": "📧 Email Automation\n\nWe create automated email systems that handle welcome sequences for new subscribers, transactional emails (receipts, confirmations), follow-up campaigns, re-engagement flows, and marketing drips — all triggered by user actions or schedules.\n\nEstimated Price Range: $800 – $2,000",
+        "ar": "📧 أتمتة الإيميلات\n\nبنبني أنظمة إيميلات أوتوماتيكية تتولى ترحيب المشتركين الجدد، الإيميلات التعاملية (إيصالات، تأكيدات)، حملات المتابعة، رسائل إعادة التفعيل، وسلسلة التسويق — كلها مبنية على أحداث المستخدم أو جداول زمنية.\n\nEstimated Price Range: $800 – $2,000",
+        "ar-LB": "📧 أتمتة الإيميلات\n\nبنعمل سيستم إيميلات أوتوماتيك — بيرحب بالمشتركين الجدد، بيبعت إيصالات وتأكيدات، بيعمل متابعة للزباين، ورسائل تسويقية — كلها تلقائية حسب أحداث المستخدم.\n\nEstimated Price Range: $800 – $2,000",
+        "ar-KH": "📧 أتمتة الإيميلات\n\nنبني أنظمة إيميلات تلقائية تتولى ترحيب المشتررين، الإيميلات التعاملية، حملات المتابعة، ورسائل التسويق — كلها مبنية على أحداث المستخدم أو جداول زمنية.\n\nEstimated Price Range: $800 – $2,000",
+        "fr": "📧 Automatisation des e-mails\n\nNous créons des systèmes d'e-mails automatisés qui gèrent les séquences de bienvenue, les e-mails transactionnels (reçus, confirmations), les campagnes de suivi, les messages de réengagement et les campagnes marketing — le tout déclenché par les actions utilisateur.\n\nEstimated Price Range: 800 $ – 2 000 $",
+        "de": "📧 E-Mail-Automatisierung\n\nWir erstellen automatisierte E-Mail-Systeme für Begrüßungsreihen, transaktionale E-Mails (Quittungen, Bestätigungen), Follow-up-Kampagnen, Re-Engagement-Flows und Marketing-Drip-Sequenzen — alles basierend auf Benutzeraktionen oder Zeitplänen.\n\nEstimated Price Range: 800 $ – 2.000 $"
+      }
+    },
+    {
+      "doc_id": "automation_category_reports",
+      "source": "bot.js",
+      "category": "automation",
+      "topic": "automation_reports",
+      "service_types": [
+        "automation"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "1.500 $ – 2.500 $",
+      "tags": [
+        "automation",
+        "reports",
+        "أتمتة",
+        "workflow",
+        "automatisation",
+        "automatisierung"
+      ],
+      "content": {
+        "en": "📊 Report Automation\n\nWe build report automation systems that pull data from your databases, APIs, or spreadsheets, generate visual reports with charts and analytics, schedule automatic delivery via email or dashboard, and send alerts when key metrics change — so you always stay informed without lifting a finger.\n\nEstimated Price Range: $1,500 – $2,500",
+        "ar": "📊 أتمتة التقارير\n\nبنبني سيستم تقارير أوتوماتيكية يسحب البيانات من قواعد البيانات أو الـ APIs أو الجداول، وينتج تقارير بصرية مع رسوم بيانية وتحليلات، ويرسلها تلقائياً عبر الإيميل أو الداشبورد، ويبعت تنبيهات когда المؤشرات تتغير — باش تبقى على علم بدون ما تعمل شي.\n\nEstimated Price Range: $1,500 – $2,500",
+        "ar-LB": "📊 أتمتة التقارير\n\nبنعمل سيستم تقارير أوتوماتيك بيسحب البيانات من الداتابيز أو الـ APIs، بيعمل تقارير مرئية مع charts وتحليلات، بيبعتها أوتوماتيكياً بالإيميل أو الداشبورد، وبنبلّغك لما يتغير شي مهم — كلها بدون ما تفتح شي.\n\nEstimated Price Range: $1,500 – $2,500",
+        "ar-KH": "📊 أتمتة التقارير\n\nنبني أنظمة تقارير تلقائية تسحب البيانات من قواعد البيانات أو واجهات البرمجة، وتنتج تقارير بصرية مع رسوم بيانية، وترسلها تلقائياً عبر البريد أو لوحة التحكم، وتنبهك عند تغير المؤشرات الرئيسية.\n\nEstimated Price Range: $1,500 – $2,500",
+        "fr": "📊 Automatisation des rapports\n\nNous créons des systèmes de rapports automatisés qui extraient des données de vos bases de données ou APIs, génèrent des rapports visuels avec graphiques et analyses, planifient la livraison automatique par e-mail ou tableau de bord, et envoient des alertes lorsque les indicateurs clés changent.\n\nEstimated Price Range: 1 500 $ – 2 500 $",
+        "de": "📊 Berichts-Automatisierung\n\nWir bauen Berichtsautomatisierungssysteme, die Daten aus Ihren Datenbanken oder APIs abrufen, visuelle Berichte mit Diagrammen und Analysen erstellen, die automatische Zustellung per E-Mail oder Dashboard planen und Alarme senden, wenn sich wichtige Kennzahlen ändern.\n\nEstimated Price Range: 1.500 $ – 2.500 $"
+      }
+    },
+    {
+      "doc_id": "automation_category_messages",
+      "source": "bot.js",
+      "category": "automation",
+      "topic": "automation_messages",
+      "service_types": [
+        "automation"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "1.500 $ – 3.500 $",
+      "tags": [
+        "automation",
+        "messages",
+        "أتمتة",
+        "workflow",
+        "automatisation",
+        "automatisierung"
+      ],
+      "content": {
+        "en": "💬 Messaging Automation\n\nWe build automated messaging systems across WhatsApp, SMS, Telegram, and social platforms — including instant order confirmations, appointment reminders, promotional broadcasts, auto-replies to FAQs, and two-way conversational flows — all connected to your business system.\n\nEstimated Price Range: $1,500 – $3,500",
+        "ar": "💬 أتمتة الرسائل\n\nبنبني أنظمة رسائل أوتوماتيكية عبر واتساب، SMS، تيليجرام، ومنصات التواصل — تشمل تأكيدات الطلبات الفورية، تذكيرات المواعيد، البث الترويجي، الردود التلقائية على الأسئلة الشائعة، وتدفقات المحادثة الثنائية — كلها متصلة بنظام شغلك.\n\nEstimated Price Range: $1,500 – $3,500",
+        "ar-LB": "💬 أتمتة الرسائل\n\nبنعمل سيستم رسائل أوتوماتيك عالواتساب، SMS، تيليجرام، وسوشيال — بيشمل تأكيدات طلبات فورية، تذكيرات مواعيد، بث ترويجي، ردود تلقائية عالأسئلة الشائعة، ومحادثات ثنائية — كلها مربوطة بشغلك.\n\nEstimated Price Range: $1,500 – $3,500",
+        "ar-KH": "💬 أتمتة الرسائل\n\nنبني أنظمة رسائل تلقائية عبر الواتساب، SMS، التيليجرام، ومنصات التواصل — تشمل تأكيدات الطلبات الفورية، تذكيرات المواعيد، البث الترويجي، الردود التلقائية، ومحادثات ثنائية — كلها متصلة بنظامك.\n\nEstimated Price Range: $1,500 – $3,500",
+        "fr": "💬 Automatisation des messages\n\nNous créons des systèmes de messagerie automatisés via WhatsApp, SMS, Telegram et les réseaux sociaux — confirmations de commande instantanées, rappels de rendez-vous, diffusions promotionnelles, réponses automatiques aux FAQ et flux conversationnels bidirectionnels — le tout connecté à votre système métier.\n\nEstimated Price Range: 1 500 $ – 3 500 $",
+        "de": "💬 Messaging-Automatisierung\n\nWir erstellen automatisierte Nachrichtensysteme über WhatsApp, SMS, Telegram und soziale Plattformen — inklusive sofortiger Auftragsbestätigungen, Terminerinnerungen, werblichen Sendungen, auto-Antworten auf FAQs und bidirektionaler Gesprächsabläufe — alles mit Ihrem Business-System verbunden.\n\nEstimated Price Range: 1.500 $ – 3.500 $"
+      }
+    },
+    {
+      "doc_id": "studio_services_overview",
+      "source": "bot.js",
+      "category": "services",
+      "topic": "studio_services_overview",
+      "service_types": [
+        "website",
+        "dashboard",
+        "mobile_app",
+        "graduation",
+        "ui_ux",
+        "automation",
+        "ai_agent",
+        "crm",
+        "erp"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "tags": [
+        "services",
+        "offer",
+        "خدمات",
+        "ماذا تقدمون"
+      ],
+      "content": {
+        "en": "We offer a wide range of digital services at Kaydeva:\n\n🌐 **Website** — Custom websites, portfolios, e-commerce, landing pages\n📊 **Dashboard** — Real-time dashboards with charts, analytics & glassmorphism UI\n📱 **Mobile App** — iOS & Android apps with native-feel performance\n🎓 **Graduation Project** — Full-stack academic projects with clean code & pro design\n🎨 **UI/UX Design** — Wireframes, prototypes, and polished interfaces\n⚡ **Automation** — Workflow automation, email sequences, report generation\n🤖 **AI Agent** — Smart chatbots, virtual assistants & conversational AI\n📇 **CRM System** — Customer relationship management & lead tracking\n🏭 **ERP System** — Enterprise resource planning, inventory, HR, accounting\n\nWhich service interests you? I can help you place an order right away!",
+        "ar": "نقدم مجموعة واسعة من الخدمات الرقمية في Kaydeva:\n\n🌐 **موقع إلكتروني** — مواقع مخصصة، بورتفوليوهات، متاجر إلكترونية، صفحات هبوط\n📊 **لوحة تحكم** — لوحات تحكم بيانات حية مع رسوم بيانية وتصميم glassmorphic\n📱 **تطبيق موبايل** — تطبيقات iOS و Android بأداء احترافي\n🎓 **مشروع تخرج** — مشاريع أكاديمية كاملة ببرمجة نظيفة وتصميم احترافي\n🎨 **تصميم UI/UX** — wireframes ونماذج أولية وواجهات مُحكمة\n⚡ **أتمتة** — أتمتة سير العمل، سلاسل إيميلات، توليد تقارير\n🤖 **شات بوت** — بوتات ذكية ومساعدات افتراضية وذكاء اصطناعي تواصلي\n📇 **نظام CRM** — إدارة علاقات العملاء وتتبع العملاء المحتملين\n🏭 **نظام ERP** — تخطيط موارد المؤسسات، المخزون، الموارد البشرية، المحاسبة\n\nأي خدمة تهمك؟ أقدر أساعدك بالطلب مباشرة!",
+        "ar-LB": "بنقدم خدمات رقمية كتير في Kaydeva:\n\n🌐 **موقع إلكتروني** — مواقع مخصصة، بورتفوليوهات، متاجر، صفحات هبوط\n📊 **داشبورد** — داشبوردات بيانات حية مع رسوم بيانية وديزاين glassmorphic\n📱 **تطبيق موبايل** — تطبيقات iOS و Android بتحس فيها natural\n🎓 **مشروع تخرج** — مشاريع أكاديمية كاملة ببرمجة نظيفة وديزاين احترافي\n🎨 **تصميم UI/UX** — wireframes ونماذج أولية وواجهات حلوة\n⚡ **أتمتة** — أتمتة شغل، سلاسل إيميلات، تقارير\n🤖 **شات بوت** — بوتات ذكية ومساعدات افتراضية\n📇 **سيستم CRM** — إدارة زباين ومتابعة leads\n🏭 **سيستم ERP** — إدارة شركات وبضائع وموظفين ومحاسبة\n\nشو يلي بدك فيه؟ بقدر أساعدك بالطلب الحين!",
+        "ar-KH": "نقدم خدمات رقمية وايد في Kaydeva:\n\n🌐 **موقع إلكتروني** — مواقع مخصصة، بورتفوليوهات، متاجر، صفحات هبوط\n📊 **لوحة تحكم** — لوحات تحكم بيانات حية مع رسوم بيانية وتصميم glassmorphic\n📱 **تطبيق موبايل** — تطبيقات iOS و Android بأداء ممتاز\n🎓 **مشروع تخرج** — مشاريع أكاديمية كاملة ببرمجة نظيفة وتصميم احترافي\n🎨 **تصميم UI/UX** — wireframes ونماذج أولية وواجهات حلوة\n⚡ **أتمتة** — أتمتة شغل، سلاسل إيميلات، تقارير\n🤖 **شات بوت** — بوتات ذكية ومساعدات افتراضية\n📇 **نظام CRM** — إدارة العملاء ومتابعة العملاء المحتملين\n🏭 **نظام ERP** — إدارة المؤسسات، المخزون، الموظفين، المحاسبة\n\nأي خدمة تهمك؟ أقدر أساعدك بالطلب الحين!",
+        "fr": "Nous offrons une large gamme de services numériques chez Kaydeva :\n\n🌐 **Site Web** — Sites personnalisés, portfolios, e-commerce, landing pages\n📊 **Tableau de bord** — Tableaux de bord en temps réel avec graphiques et design glassmorphism\n📱 **App Mobile** — Applications iOS et Android avec performance native\n🎓 **Projet de fin d'études** — Projets académiques complets avec code propre et design pro\n🎨 **Design UI/UX** — Wireframes, prototypes et interfaces polies\n⚡ **Automatisation** — Automatisation de flux de travail, séquences d'e-mails, génération de rapports\n🤖 **Agent IA** — Chatbots intelligents, assistants virtuels & IA conversationnelle\n📇 **Système CRM** — Gestion de la relation client et suivi des prospects\n🏭 **Système ERP** — Planification des ressources entreprise, inventaire, RH, comptabilité\n\nQuel service vous intéresse ? Je peux vous aider à passer commande !",
+        "de": "Wir bieten eine breite Palette an Digitaldienstleistungen bei Kaydeva:\n\n🌐 **Website** — Individuelle Webseiten, Portfolios, E-Commerce, Landing Pages\n📊 **Dashboard** — Echtzeit-Dashboards mit Diagrammen und Glassmorphism-Design\n📱 **Mobile App** — iOS & Android Apps mit nativer Leistung\n🎓 **Abschlussprojekt** — Vollständige akademische Projekte mit sauberem Code und professionellem Design\n🎨 **UI/UX Design** — Wireframes, Prototypen und polierte Oberflächen\n⚡ **Automatisierung** — Workflow-Automatisierung, E-Mail-Sequenzen, Berichterstellung\n🤖 **KI-Assistent** — Intelligente Chatbots, virtuelle Assistenten & Konversations-KI\n📇 **CRM-System** — Kundenverwaltung & Lead-Verfolgung\n🏭 **ERP-System** — Unternehmensressourcenplanung, Inventar, HR, Buchhaltung\n\nWelcher Service interessiert ich? Ich kann Ihnen sofort bei der Bestellung helfen!"
+      }
+    },
+    {
+      "doc_id": "studio_who_is_kaydeva",
+      "source": "bot.js",
+      "category": "company_profile",
+      "topic": "studio_who_is_kaydeva",
+      "service_types": [
+        "website",
+        "dashboard",
+        "mobile_app",
+        "crm",
+        "erp",
+        "ai_agent"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "tags": [
+        "kaydeva",
+        "kathy",
+        "kawthar",
+        "founder",
+        "about",
+        "portfolio",
+        "studio"
+      ],
+      "content": {
+        "en": "**Kaydeva** is a specialized digital studio founded by **Kathy (Kawthar)** — a passionate full-stack developer and UI/UX designer.\n\n🚀 **What we do:**\n• Custom Websites & E-Commerce\n• Real-time Dashboards & Analytics\n• Mobile Apps (iOS & Android)\n• Graduation Projects\n• UI/UX Design & Prototyping\n• Workflow Automation\n• AI Agents & Smart Chatbots\n• CRM Systems (Customer Relationship Management)\n• ERP Systems (Enterprise Resource Planning)\n\n💡 **Our philosophy:** We don't just build digital products — we craft memorable experiences with cinematic design, glassmorphism, and cutting-edge technology.\n\nReady to start your project? Just tell me what you need!",
+        "ar": "**Kaydeva** هو استوديو رقمي متخصص أسسته **Kathy (كوثر)** — مبرمجة Full-stack ومصممة UI/UX شغوفة.\n\n🚀 **شو بنشغل به:**\n• مواقع إلكترونية ومتاجر مخصصة\n• لوحات تحكم وتحليلات بيانات لحظية\n• تطبيقات موبايل (iOS و Android)\n• مشاريع تخرج\n• تصميم UI/UX ونماذج أولية\n• أتمتة سير العمل\n• شات بوتات ذكية ووكلاء ذكاء اصطناعي\n• أنظمة CRM (إدارة علاقات العملاء)\n• أنظمة ERP (تخطيط موارد المؤسسات)\n\n💡 **فلسفتنا:** ما بنشتري منتجات رقمية بس — بل بنشكل تجارب لا تُنسى بتصميم سينمائي، glassmorphism، وأحدث التقنيات.\n\nهل جاهز تبدأ مشروعك؟ أخبرني شو محتاج!",
+        "ar-LB": "**Kaydeva** هو استوديو رقمي متخصص أسسته **Kathy (كوثر)** — مبرمجة ومصممة UI/UX شغوفة.\n\n🚀 **شو بشتغلوا فيه:**\n• مواقع إلكترونية ومتاجر مخصصة\n• داشبوردات وتحليلات بيانات حية\n• تطبيقات موبايل (iOS و Android)\n• مشاريع تخرج\n• تصميم UI/UX ونماذج أولية\n• أتمتة شغل\n• شات بوتات ذكية ووكلاء ذكاء اصطناعي\n• سيستم CRM (إدارة زباين)\n• سيستم ERP (إدارة شركات)\n\n💡 **فلسفتنا:** ما بنبيع منتجات بس — بل بنعمل تجارب تاخذ العقل بديزاين سينمائي، glassmorphism، وأحدث التقنيات.\n\nهلّق جاهز تبدا مشروعك؟ قلّي شو محتاج!",
+        "ar-KH": "**Kaydeva** هو استوديو رقمي متخصص أسسته **Kathy (كوثر)** — مبرمجة ومصممة UI/UX شغوفة.\n\n🚀 **شو يشتغلون فيه:**\n• مواقع إلكترونية ومتاجر مخصصة\n• لوحات تحكم وتحليلات بيانات حية\n• تطبيقات موبايل (iOS و Android)\n• مشاريع تخرج\n• تصميم UI/UX ونماذج أولية\n• أتمتة شغل\n• شات بوتات ذكية ووكلاء ذكاء اصطناعي\n• نظام CRM (إدارة العملاء)\n• نظام ERP (إدارة المؤسسات)\n\n💡 **فلسفتنا:** ما نبيع منتجات بس — بل نسوي تجارب تاخذ العقل بديزاين سينمائي، glassmorphism، وأحدث التقنيات.\n\nهلّق جاهز تبدا مشروعك؟ قلنا شو تحتاج!",
+        "fr": "**Kaydeva** est un studio numérique spécialisé fondé par **Kathy (Kawthar)** — une développeuse full-stack et designer UI/UX passionnée.\n\n🚀 **Ce que nous faisons :**\n• Sites Web & E-Commerce sur mesure\n• Tableaux de bord & Analyses en temps réel\n• Applications Mobiles (iOS & Android)\n• Projets de fin d'études\n• Design UI/UX & Prototypage\n• Automatisation des flux de travail\n• Agents IA & Chatbots intelligents\n• Systèmes CRM (Gestion de la Relation Client)\n• Systèmes ERP (Planification des Ressources Entreprise)\n\n💡 **Notre philosophie :** Nous ne créons pas seulement des produits numériques — nous façonnons des expériences mémorables avec un design cinématique, du glassmorphism et des technologies de pointe.\n\nPrêt à démarrer votre projet ? Dites-moi ce dont vous avez besoin !",
+        "de": "**Kaydeva** ist ein spezialisiertes digitales Studio, gegründet von **Kathy (Kawthar)** — eine leidenschaftliche Full-Stack-Entwicklerin und UI/UX-Designerin.\n\n🚀 **Was wir machen:**\n• Individuelle Webseiten & E-Commerce\n• Echtzeit-Dashboards & Analysen\n• Mobile Apps (iOS & Android)\n• Abschlussprojekte\n• UI/UX Design & Prototyping\n• Workflow-Automatisierung\n• KI-Assistenten & Intelligente Chatbots\n• CRM-Systeme (Kundenverwaltung)\n• ERP-Systeme (Unternehmensressourcenplanung)\n\n💡 **Unsere Philosophie:** Wir bauen nicht nur digitale Produkte — wir gestalten unvergessliche Erlebnisse mit cinematischem Design, Glassmorphism und modernster Technologie.\n\nBereit, Ihr Projekt zu starten? Sagen Sie mir, was Sie brauchen!"
+      }
+    },
+    {
+      "doc_id": "studio_creativity_portfolio",
+      "source": "bot.js",
+      "category": "company_profile",
+      "topic": "studio_creativity_portfolio",
+      "service_types": [
+        "ui_ux",
+        "dashboard",
+        "website"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "tags": [
+        "creativity",
+        "cinematic",
+        "glassmorphism",
+        "3d",
+        "storytelling",
+        "portfolio",
+        "luxury"
+      ],
+      "content": {
+        "en": "💡 **Creativity Mode Activated!**\nAt Kaydeva, we create high-impact digital experiences:\n\n• **Cinematic Dashboards**: Dark-mode glassmorphism with real-time dynamic data widgets.\n• **Scroll-Based Storytelling**: Interactive web pages that react to scroll with fluid 3D elements.\n• **AI Personalization**: Intelligent UI that adapts to user behavior & sentiment.\n• **Micro-Animations**: Smooth interactions using state-of-the-art web technology.\n\nTell us your project concept and we'll craft a custom innovation proposal for you!",
+        "ar": "💡 **تم تفعيل وضع الإبداع!**\nفي Kaydeva نبني تجارب رقمية فائقة التميز:\n\n• **لوحات تحكم سينمائية**: تصميم Glassmorphic داكن مع أدوات تفاعلية في الوقت الحقيقي.\n• **سرد القصص بالتمرير**: صفحات ويب تتفاعل بسلاسة مع التمرير وتأثيرات ثلاثية الأبعاد.\n• **تخصيص بالذكاء الاصطناعي**: واجهات تتكيف مع سلوك وتفاعل الزائر.\n• **تفاعلات دقيقة**: حركات فائقة النعومة بأحدث تقنيات الويب.\n\nشاركنا فكرتك وسنصيغ لك مقترحاً مبتكراً فريداً!",
+        "ar-LB": "💡 **وضع الإبداع شغال!**\nبـ Kaydeva بنعمل ديزاينات تاخد العقل:\n\n• **داشبوردات سينمائية**: أشكال Glassmorphism داكنة مع تفاعلات حية.\n• **Storytelling بالتمرير**: مواقع بتتفاعل بسلاسة مع الـ Scroll.\n• **ذكاء اصطناعي ذكي**: واجهة بتفهم وتتأقلم مع المستخدم.\n\nخبرنا عن فكرتك وبنبتكرلك أحلى سيناريو!",
+        "ar-KH": "💡 **تم تفعيل وضع الإبداع!**\nفي Kaydeva نقدم لك حلول رقمية مبتكرة جداً:\n\n• **لوحات تحكم سينمائية**: تصاميم داكنة راقية مع بيانات تفاعلية.\n• **سرد القصص بالتمرير**: صفحات تتفاعل مع حركة المستخدم.\n• **تخصيص بالذكاء الاصطناعي**: واجهات ذكية تتأقلم مع الزائر.\n\nأعطنا فكرتك ونجهز لك مقترح مبتكر وخرافي!",
+        "fr": "💡 **Mode Créativité Activé !**\nChez Kaydeva, nous créons des expériences numériques captivantes :\n\n• **Tableaux de bord cinématiques** : Glassmorphism sombre avec widgets dynamiques.\n• **Narration interactive** : Pages web réagissant au défilement avec éléments 3D.\n• **Personnalisation par IA** : Interface adaptée au comportement de l'utilisateur.\n\nPartagez votre idée et nous créerons une proposition sur mesure !",
+        "de": "💡 **Kreativitätsmodus Aktiviert!**\nBei Kaydeva schaffen wir digitale Erlebnisse mit hohem Impact:\n\n• **Cinematic Dashboards**: Dark-Mode Glassmorphism mit Echtzeit-Widgets.\n• **Scroll-basiertes Storytelling**: Interaktive Webseiten mit 3D-Elementen.\n• **KI-Personalisierung**: Intelligente UI, die sich an das Verhalten anpasst.\n\nErzählen Sie uns Ihre Idee und wir erstellen ein maßgeschneidertes Konzept!"
+      }
+    },
+    {
+      "doc_id": "studio_contact_kathy",
+      "source": "bot.js",
+      "category": "faq",
+      "topic": "studio_contact_kathy",
+      "service_types": [],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "tags": [
+        "contact",
+        "kathy",
+        "email",
+        "instagram",
+        "book a call",
+        "whatsapp",
+        "تواصل",
+        "حجز"
+      ],
+      "content": {
+        "en": "Great question! 💛 Here's how you can reach Kathy:\n\n📞 **Book a Call** — Simply tap on \"Book a Call\" and send your booking to Kathy. She'll get back to you as soon as possible!\n\n📧 **Email**: kaydeva.godigital@gmail.com\n📸 **Instagram DM**: @codedbykathy\n\nAll of Kathy's connection links can be found in the **Link Tab** on her profile. Feel free to reach out — she'd love to hear from you! 💛",
+        "ar": "سؤال ممتاز! 💛 إليك طريقة التواصل مع Kathy:\n\n📞 **حجز مكالمة** — ببساطة اضغط على \"Book a Call\" وأرسل حجزك لـ Kathy. ستعود إليك في أقرب وقت ممكن!\n\n📧 **البريد الإلكتروني**: kaydeva.godigital@gmail.com\n📸 **رسالة إنستغرام**: @codedbykathy\n\nجميع روابط التواصل مع Kathy متاحة في **تاب الروابط** على حسابها. لا تتردد في التواصل — ستكون سعيدة بالسماع منك! 💛",
+        "ar-LB": "سؤال منيح! 💛 هيك بتقدر تتواصل مع Kathy:\n\n📞 **Book a Call** — اضغط على \"Book a Call\" وبعث حجزك لـ Kathy. رح ترد عليك على طول!\n\n📧 **إيميل**: kaydeva.godigital@gmail.com\n📸 **إنستغرام**: @codedbykathy\n\nكل روابط التواصل مع Kathy موجودة بـ **تاب الروابط** بحسابها. يللا تواصل — رح تفرح فيك! 💛",
+        "ar-KH": "سؤال ممتاز! 💛 هذي طريقة التواصل مع Kathy:\n\n📞 **Book a Call** — اضغط على \"Book a Call\" وأرسل حجزك لـ Kathy. بترد عليك على طول!\n\n📧 **ايميل**: kaydeva.godigital@gmail.com\n📸 **انستغرام**: @codedbykathy\n\nكل روابط التواصل مع Kathy موجودة بـ **تاب الروابط** بحسابها. لا تتردد — بتحب تسمع منك! 💛",
+        "fr": "Excellente question ! 💛 Voici comment contacter Kathy :\n\n📞 **Réserver un appel** — Cliquez simplement sur \"Book a Call\" et envoyez votre réservation à Kathy. Elle vous répondra dès que possible !\n\n📧 **E-mail** : kaydeva.godigital@gmail.com\n📸 **Instagram DM** : @codedbykathy\n\nTous les liens de contact de Kathy se trouvent dans l'**onglet Links** de son profil. N'hésitez pas à la contacter — elle sera ravie d'avoir de vos nouvelles ! 💛",
+        "de": "Tolle Frage! 💛 So erreichen Sie Kathy:\n\n📞 **Termin buchen** — Klicken Sie einfach auf \"Book a Call\" und senden Sie Ihre Buchung an Kathy. Sie wird sich so schnell wie möglich bei Ihnen melden!\n\n📧 **E-Mail**: kaydeva.godigital@gmail.com\n📸 **Instagram DM**: @codedbykathy\n\nAlle Kontaktdienste von Kathy finden Sie im **Link-Tab** auf ihrem Profil. Zögern Sie nicht, Kathy zu kontaktieren — sie freut sich, von Ihnen zu hören! 💛"
+      }
+    }
+  ]
+}

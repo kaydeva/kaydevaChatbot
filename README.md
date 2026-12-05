@@ -1,158 +1,151 @@
-# Kaydeva Chatbot
+# Kaydeva AI Consultant Chatbot (v2.0 — FastAPI + Qdrant Hybrid RAG)
 
-Multilingual AI chatbot for [Kaydeva](https://kaydeva.dev) digital studio. Built with pure Node.js (no frameworks), Supabase, and OpenAI.
+Production-grade multilingual AI digital consultant chatbot for [Kaydeva](https://kaydeva-godigital.com) digital studio (founded by Kathy / Kawthar Abdulla).
 
-## Features
+Migrated from Node.js keyword lookup to a true **Python FastAPI + PostgreSQL + Qdrant Hybrid RAG** architecture with a **5-tier \$0-cost LLM Cascade (Gemini → Groq → Automatic Local RAG Fallback)** while preserving 100% backward compatibility with the live portfolio chat embed and admin dashboard.
 
-- **6 Languages**: English, Arabic (Fos7a/Lebanese/Khaleeji), French, German
-- **Arabizi Support**: Detects and responds to Arabic written in Latin script (e.g. "kifak", "3am")
-- **AI-Powered**: OpenAI integration for smart responses, with fallback to built-in RAG engine
-- **Emotion Detection**: Responds with empathy based on user sentiment
-- **Typo Detection**: Catches misspellings and suggests corrections
-- **Service Orders**: Collects project requirements through guided conversational flow
-- **CRM/ERP Systems**: Handles inquiries about custom business software
-- **Consultation Engine**: Analyzes business needs and recommends services
-- **Smart Escalation**: Routes complex questions to human (Kathy)
-- **Star Ratings**: Collects user feedback with gamification badges
-- **Admin Dashboard**: Real-time analytics, orders, escalations, ratings
+---
 
-## Services
+## Key Capabilities
 
-| Service | Description |
-|---------|-------------|
-| Websites | Portfolios, e-commerce, business sites ($250-$800+) |
-| Dashboards | Admin panels, analytics, financial ($800-$1500+) |
-| Mobile Apps | iOS & Android ($1500-$5000+) |
-| Graduation Projects | Full-stack academic projects ($400-$1000+) |
-| UI/UX Design | Figma prototypes, wireframes |
-| Automation | WhatsApp/Telegram bots, email automation |
-| CRM Systems | Customer relationship management |
-| ERP Systems | Enterprise resource planning |
+- **True Qdrant Hybrid RAG Pipeline**
+  - **120 curated knowledge documents / 630 localized chunks** covering Kaydeva's services, pricing, CRM/ERP, automation, AI agents, portfolio, FAQs, cross-selling playbooks, and **19+ dedicated industry scenarios** (pharmacies, clinics, hospitals, restaurants, cafes, bakeries, real estate, law firms, logistics, schools, universities, gyms, beauty salons, e-commerce, retail, startups, SaaS, accounting, financial services).
+  - **Dense multilingual embeddings** (`sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`) + **BM25 sparse vectors** (`Qdrant/bm25`) fused with Reciprocal Rank Fusion (RRF) and context/profile metadata reranking.
+- **5-Tier \$0-Cost LLM Cascade with Automatic Failover**
+  1. Google Gemini (`gemini-flash-lite-latest`)
+  2. Google Gemini (`gemini-3.1-flash-lite`)
+  3. Groq (`openai/gpt-oss-120b`)
+  4. Groq (`openai/gpt-oss-20b`)
+  5. **Built-in Local Qdrant RAG + Consultation Engine** — if any free tier hits rate/quota limits (`HTTP 429`), the backend cools that tier down and seamlessly cascades to the next tier or resumes on the local model with zero downtime and \$0 spend.
+  - Strictly grounded in retrieved Kaydeva knowledge and real pricing ranges, with clean plain-text formatting (zero `**` markdown asterisks).
+- **6 Languages + Authentic Natural Lebanese Arabizi + Pronunciation/Typo Engine**
+  - Supports **English, Standard Arabic, Lebanese Arabic, Gulf Arabic, Natural Lebanese Arabizi (`ar-LATN`), French, and German**.
+  - Universal phonetic pronunciation keys (`latin_phonetic_key`, `arabic_phonetic_key`), consonant & numeral-insensitive Arabizi phrase skeletons (`kifak` = `kefak` = `keefak` = `kifac`; `chou` = `shu`; `mch 3aref` = `mesh aref` = `ma baaref`), and Damerau-Levenshtein fuzzy matching.
+- **Persistent Multi-Turn Memory & 6-Factor Consultation Engine**
+  - Remembers business vertical, team size, pain points, current tools (e.g., paper/Excel/WhatsApp), budget, urgency, and coreference (`"the first option"`, `"what about the CRM?"`, `"how much?"`) across turns in PostgreSQL (or SQLite locally).
+- **Full Legacy Feature Parity**
+  - 9-service guided order collection FSM with mid-order RAG Q&A, lead generation, smart escalation to Kathy, gamified star ratings & badges, SMTP/outbox email alerts, WhatsApp/Messenger webhooks, and protected Admin Analytics Dashboard (`/dashboard` & `/admin`).
 
-## Quick Start
-
-```bash
-# Clone
-git clone <your-repo-url>
-cd kaydeva-chatbot
-
-# Install (zero npm dependencies — uses only Node.js built-ins)
-npm install
-
-# Configure
-cp .env.example .env
-# Edit .env with your keys
-
-# Run
-npm start
-```
-
-Server starts at `http://localhost:3000`
-
-- Chat UI: `http://localhost:3000/`
-- Dashboard: `http://localhost:3000/dashboard`
-
-## Configuration
-
-All config is via environment variables (`.env` file):
-
-| Variable | Required | Description |
-|----------|----------|-------------|
-| `PORT` | No | Server port (default: 3000) |
-| `OPENAI_API_KEY` | No | OpenAI key for smart responses (falls back to RAG) |
-| `OPENAI_BASE_URL` | No | Custom OpenAI-compatible API endpoint |
-| `KAYDEVA_MODEL` | No | Model name (default: gpt-4o-mini) |
-| `SUPABASE_URL` | No | Supabase project URL for cloud database |
-| `SUPABASE_KEY` | No | Supabase anon key |
-| `SMTP_HOST` | No | SMTP server for email notifications |
-| `SMTP_PORT` | No | SMTP port (default: 587) |
-| `SMTP_USER` | No | SMTP username |
-| `SMTP_PASS` | No | SMTP password |
-| `MAIL_FROM` | No | Sender email address |
-| `OWNER_EMAIL` | No | Where to send notifications |
-| `DASHBOARD_TOKEN` | No | Token to protect dashboard APIs |
+---
 
 ## Architecture
 
-```
-server.js          — HTTP server (raw Node.js, no Express)
-├── src/
-│   ├── api.js     — Route handlers (/api/*)
-│   ├── bot.js     — Conversation engine (intent, order flows, responses)
-│   ├── i18n.js    — Language detection & dialect classification
-│   ├── emotion.js — Sentiment/emotion analysis
-│   ├── analyzer.js— Thinking engine, pricing, consultation
-│   ├── rag.js     — Knowledge base search & scoring
-│   ├── llm.js     — OpenAI integration
-│   ├── mail.js    — SMTP email sender
-│   ├── db.js      — Database abstraction (SQLite / Supabase)
-│   └── supabase.js— Supabase REST API client
+```text
+kaydeva-chatbot/
+├── railway.toml                   # Railway Dockerfile + /api/health zero-downtime deploy config
+├── docker-compose.yml             # Optional local PostgreSQL + Qdrant + FastAPI stack
+├── backend/
+│   ├── Dockerfile                 # Production Python 3.12 container (pre-warms ONNX + Qdrant index)
+│   ├── pyproject.toml             # FastAPI, Pydantic v2, SQLAlchemy 2.0, Qdrant, FastEmbed, Alembic
+│   ├── .env.local.example         # Clean environment variable template (no secrets)
+│   ├── alembic/                   # Async database schema migrations
+│   ├── scripts/
+│   │   ├── extract_legacy_kb.py   # Legacy knowledge extraction utility
+│   │   ├── ingest_qdrant.py       # Hybrid dense + sparse Qdrant corpus ingestion CLI
+│   │   ├── preflight_boot.py      # Production boot check (migrations + Qdrant self-heal)
+│   │   └── test_rag.py            # Local interactive RAG retrieval test CLI
+│   ├── tests/
+│   │   ├── unit/                  # NLP, phonetic/Arabizi, profiler, inference, 429 cascade tests
+│   │   ├── rag_eval/              # 19-query multilingual Recall@4 retrieval benchmark
+│   │   └── integration/           # Full FastAPI multi-turn, order FSM, rating & analytics tests
+│   └── app/
+│       ├── main.py                # FastAPI entrypoint, CORS, static UI, global error safety net
+│       ├── core/                  # Settings (pydantic-settings) & admin session security
+│       ├── db/                    # Async SQLAlchemy models, SSL-safe Postgres/SQLite session & repo
+│       ├── schemas/               # Backward-compatible Pydantic API contracts
+│       ├── api/routes/            # /api/health, /api/chat, /api/orders, /api/analytics/*, webhooks
+│       └── services/
+│           ├── nlp/               # Language/dialect, Arabizi skeletons, phonetic spell corrector, emotion
+│           ├── rag/               # Chunker, FastEmbed dense+BM25, Qdrant store, reranker, retriever
+│           ├── reasoning/         # Persistent memory, profiler, implied-need inference, discourse
+│           ├── consultation/      # 6-factor recommendation engine, 15 services, cross-sell graph
+│           ├── llm/               # 5-tier $0 Gemini -> Groq -> Local RAG cascade
+│           ├── chat/              # Intent router, 9-service order FSM, composer, orchestrator
+│           └── notifications/     # Async SMTP & DB email outbox
 ├── data/
-│   ├── kb.json    — Knowledge base (services, pricing, FAQ)
-│   └── kaydeva.db — SQLite database (local mode)
-└── public/
-    ├── index.html       — Chat UI (glassmorphism design)
-    ├── dashboard.html   — Admin analytics dashboard
-    ├── css/             — Styles
-    └── js/              — Client-side logic
+│   └── knowledge_corpus/          # 120 canonical JSON knowledge documents (legacy + expanded + Arabizi)
+├── public/                        # Existing glassmorphism Chat UI & embeddable widget (unchanged)
+└── dashboard/                     # Existing protected Admin Analytics Dashboard (unchanged)
 ```
 
-## How It Works
+---
 
-1. User sends a message
-2. `i18n.js` detects language and dialect (EN/AR/AR-LB/AR-KH/FR/DE)
-3. `emotion.js` analyzes sentiment
-4. `bot.js` determines intent (greeting, pricing, order, question, etc.)
-5. If OpenAI is configured, `llm.js` generates a smart answer
-6. Otherwise, `rag.js` searches the knowledge base and `analyzer.js` processes the query
-7. Response is sent back in the detected language
+## Local Development & Testing
 
-## Deployment
+### 1. Create Environment & Install Dependencies (Python 3.12)
 
-### Railway (recommended)
-
-```bash
-# Fix host binding in server.js line 116:
-# Change: server.listen(port, '127.0.0.1');
-# To:     server.listen(port, '0.0.0.0');
-
-git push to GitHub → Deploy on Railway → Set env variables
+```powershell
+cd backend
+uv venv .venv --python 3.12
+uv pip install --python .\.venv\Scripts\python.exe -e ".[dev]"
 ```
 
-### Render
+### 2. Configure Local `.env`
 
-```bash
-# Connect GitHub repo → Auto-detects Node.js
-# Note: SMTP ports blocked on free tier (use Resend API instead)
+```powershell
+Copy-Item .env.local.example .env
+# Optional: set LLM_ENABLED=true and add free GEMINI_API_KEY / GROQ_API_KEY
 ```
 
-### Firebase Hosting (frontend only)
+### 3. Migrate Database & Ingest Qdrant Locally
 
-```bash
-firebase init hosting → public/ as source → firebase deploy
-# Backend still needs a separate host (Railway, Render, etc.)
+```powershell
+$env:HF_HUB_DISABLE_XET="1"
+.\.venv\Scripts\alembic.exe upgrade head
+.\.venv\Scripts\python.exe -m scripts.ingest_qdrant --recreate
 ```
 
-## Supabase Setup (Optional)
+### 4. Run Backend Locally
 
-If using Supabase instead of local SQLite:
+```powershell
+$env:HF_HUB_DISABLE_XET="1"
+.\.venv\Scripts\uvicorn.exe app.main:app --reload --port 3000
+```
 
-1. Create a project at [supabase.com](https://supabase.com)
-2. Run the schema in SQL Editor (`data/schema.sql` or `data/supabase_schema.sql`)
-3. Set `SUPABASE_URL` and `SUPABASE_KEY` in `.env`
-4. Set `SUPABASE_SERVICE_KEY` for dashboard write operations
+- **Chat UI:** `http://localhost:3000/`
+- **Admin Dashboard:** `http://localhost:3000/dashboard` (or `/admin`)
+- **Health Check:** `http://localhost:3000/api/health`
 
-## Dashboard
+### 5. Run Full Automated Test Suite
 
-The admin dashboard (`/dashboard`) shows:
-- Total chats, messages, orders, escalations
-- Average rating & conversion rate
-- Service orders table with status
-- Escalated questions
-- Most frequent questions
-- Star ratings with feedback
+```powershell
+$env:HF_HUB_DISABLE_XET="1"
+.\.venv\Scripts\pytest.exe -v
+```
 
-Protect with `DASHBOARD_TOKEN` env variable.
+---
+
+## Environment Variables
+
+| Variable | Required | Description |
+|----------|----------|-------------|
+| `PORT` | Auto on Railway | HTTP listen port (default `8080` in Docker / `3000` locally) |
+| `DATABASE_URL` | Prod recommended | PostgreSQL URL (`postgresql+asyncpg://...` or `postgres://...`; falls back to SQLite locally) |
+| `QDRANT_URL` | Optional | Remote Qdrant Server / Qdrant Cloud URL (leave empty to use embedded local Qdrant on disk) |
+| `QDRANT_API_KEY` | Optional | API key for Qdrant Cloud (if `QDRANT_URL` is set) |
+| `QDRANT_COLLECTION` | No | Vector collection name (default `kaydeva_kb_v1`) |
+| `RERANKER_ENABLED` | No | Set `false` for fast, lightweight Railway RAM usage (hybrid + metadata reranker stays active) |
+| `HF_HUB_DISABLE_XET` | Recommended | Set `1` for reliable ONNX model downloads |
+| `LLM_ENABLED` | No | `true` to enable free Gemini → Groq cascade; `false` for 100% offline local Qdrant RAG |
+| `GEMINI_API_KEY` | Optional | Free Google AI Studio key (Tier 1 & 2) |
+| `GEMINI_MODELS` | No | Comma-separated Gemini models (default `gemini-flash-lite-latest,gemini-3.1-flash-lite`) |
+| `GROQ_API_KEY` | Optional | Free Groq API key (Tier 3 & 4) |
+| `GROQ_MODELS` | No | Comma-separated Groq models (default `openai/gpt-oss-120b,openai/gpt-oss-20b`) |
+| `DASHBOARD_PASSWORD` | Recommended | Password for `/dashboard` admin login |
+| `SESSION_SECRET_KEY` | Recommended | Long random signing secret for admin cookies |
+| `OWNER_EMAIL` | No | Notification target email (`kaydeva.godigital@gmail.com`) |
+| `SMTP_HOST` / `SMTP_PORT` / `SMTP_USER` / `SMTP_PASS` / `MAIL_FROM` | Optional | SMTP settings for order/consultation/escalation alerts |
+| `CORS_ORIGINS` | No | Allowed origins for embedded portfolio widget (default `*`) |
+
+---
+
+## Railway Production Deployment
+
+1. Push to `main` — [railway.toml](railway.toml) automatically builds [backend/Dockerfile](backend/Dockerfile) and validates `GET /api/health` before routing live traffic (zero-downtime cutover).
+2. Add your Railway PostgreSQL plugin (or Supabase PostgreSQL `DATABASE_URL`) and set your environment variables in Railway (`LLM_ENABLED=true`, `GEMINI_API_KEY`, `GROQ_API_KEY`, `DASHBOARD_PASSWORD`, `SESSION_SECRET_KEY`, `RERANKER_ENABLED=false`, `HF_HUB_DISABLE_XET=1`, optional `SMTP_*` and `QDRANT_URL`).
+3. Keep your existing custom domain attached to the Railway service — all `/api/*`, `/dashboard`, and `/` portfolio embed endpoints remain 100% backward-compatible.
+
+---
 
 ## License
 

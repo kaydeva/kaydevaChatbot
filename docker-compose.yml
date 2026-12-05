@@ -1,0 +1,53 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: kaydeva-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-kaydeva}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-kaydeva_local_password}
+      POSTGRES_DB: ${POSTGRES_DB:-kaydeva}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - kaydeva_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-kaydeva} -d ${POSTGRES_DB:-kaydeva}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  qdrant:
+    image: qdrant/qdrant:v1.12.1
+    container_name: kaydeva-qdrant
+    restart: unless-stopped
+    ports:
+      - "${QDRANT_HTTP_PORT:-6333}:6333"
+      - "${QDRANT_GRPC_PORT:-6334}:6334"
+    volumes:
+      - kaydeva_qdrant_data:/qdrant/storage
+
+  backend:
+    profiles: ["full"]
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: kaydeva-backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+    env_file:
+      - backend/.env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-kaydeva}:${POSTGRES_PASSWORD:-kaydeva_local_password}@postgres:5432/${POSTGRES_DB:-kaydeva}
+      QDRANT_URL: http://qdrant:6333
+      PORT: 9876
+    ports:
+      - "9876:9876"
+
+volumes:
+  kaydeva_pgdata:
+  kaydeva_qdrant_data:

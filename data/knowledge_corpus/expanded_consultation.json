@@ -1,0 +1,79 @@
+{
+  "documents": [
+    {
+      "doc_id": "consult_excel_paper_migration",
+      "source": "expanded_consultation",
+      "category": "consultation_guide",
+      "topic": "migrating_from_paper_excel",
+      "service_types": ["dashboard", "crm", "erp", "automation"],
+      "verticals": ["pharmacy", "retail_store", "clinic", "logistics", "accounting_firm", "restaurant"],
+      "company_sizes": ["small", "medium"],
+      "price_range": "$800–$3,500+",
+      "tags": ["excel", "spreadsheets", "paper", "notebooks", "manual entry", "migration", "digitalize", "إكسل", "ورقي", "يدوي"],
+      "content": {
+        "en": "Moving From Paper & Excel to a Real Digital System: Most small businesses with 3–20 employees outgrow Excel when multiple staff overwrite files, stock counts drift from reality, or owners spend evenings summing daily sales manually. Kaydeva migrates your existing Excel sheets directly into a clean cloud database + intuitive web dashboard with role permissions—requiring almost zero technical training for staff and delivering immediate ROI within weeks.",
+        "ar": "الانتقال من الورق وإكسل إلى نظام رقمي متكامل: عند وجود 3–20 موظفاً، تبدأ أخطاء الإدخال وتضارب ملفات إكسل. في Kaydeva نقوم بترحيل جداولك الحالية مباشرة إلى قاعدة بيانات سحابية ولوحة تحكم سهلة الاستخدام لا تحتاج تدريباً معقداً للفريق.",
+        "ar-LB": "الانتقال من الدفاتر والإكسل لسيستم رقمي: بس يصير عندك 3 موظفين أو أكتر، الإكسل بيضيع الوقت وبصير فيه أخطاء. فينا ننقل ملفاتك الحالية دغري على سيستم سهل وسريع بتتعلم عليه الفريق بنص ساعة.",
+        "ar-KH": "الانتقال من الورق والإكسل إلى نظام سحابي: نرحّل بياناتك الحالية مباشرة إلى لوحة تحكم سهلة الاستخدام بصلاحيات لكل موظف.",
+        "fr": "Passer du papier et d'Excel à un vrai système : Kaydeva importe directement vos fichiers Excel existants dans une base cloud sécurisée avec tableau de bord intuitif et rôles utilisateurs, sans formation complexe.",
+        "de": "Umstieg von Papier & Excel auf ein digitales System: Kaydeva migriert Ihre bestehenden Excel-Tabellen direkt in eine sichere Cloud-Datenbank mit intuitivem Dashboard und Mitarbeiterrollen."
+      }
+    },
+    {
+      "doc_id": "consult_custom_vs_off_the_shelf",
+      "source": "expanded_consultation",
+      "category": "consultation_guide",
+      "topic": "custom_build_vs_saas",
+      "service_types": ["crm", "erp", "dashboard", "ecommerce", "website"],
+      "verticals": [],
+      "company_sizes": ["small", "medium", "enterprise"],
+      "price_range": "One-time custom build — 100% ownership",
+      "tags": ["custom vs saas", "why custom", "ownership", "monthly fees", "subscriptions", "shopify vs custom", "ليش مخصص", "ملكية"],
+      "content": {
+        "en": "Why Choose a Custom Kaydeva System Over Generic Subscriptions? Generic SaaS platforms charge recurring per-user monthly fees forever, force you into rigid workflows, and mix English/Arabic poorly. With Kaydeva: (1) You own 100% of your system and data with zero per-seat SaaS taxes; (2) Every screen is tailored to your exact local workflow (e.g., cash-on-delivery, multi-currency, RTL Arabic/English/French); (3) Luxury custom branding that sets you apart from template competitors.",
+        "ar": "لماذا نظام مخصص من Kaydeva بدل الاشتراكات الجاهزة؟ المنصات الجاهزة تفرض رسوماً شهرية لكل موظف وتقيّدك بقوالب جامدة. مع Kaydeva تمتلك نظامك وبياناتك 100%، مصمماً خصيصاً لطبيعة عملك (عربي/إنجليزي، تعدد عملات، دفع عند الاستلام) بهوية بصرية فاخرة.",
+        "ar-LB": "ليش سيستم مخصص من Kaydeva بدل الاشتراكات الجاهزة؟ الاشتراكات الجاهزة بتكلفك شهرياً ع كل موظف وما بتتناسب مع شغلك. معنا السيستم ملكك 100%، مصمم ع قياس شغلك، وبيدعم عربي وإنجليزي وعملات متعددة.",
+        "ar-KH": "ميزة النظام المخصص من Kaydeva: ملكية كاملة 100% بدون رسوم شهرية لكل مستخدم، وتصميم مفصل حسب طبيعة عملك ولغتك.",
+        "fr": "Pourquoi un système sur mesure Kaydeva plutôt qu'un SaaS générique ? Zéro frais mensuels par utilisateur, propriété à 100 % de vos données, adaptation exacte à vos processus et design haut de gamme.",
+        "de": "Warum ein individuelles Kaydeva-System statt Standard-SaaS? Keine laufenden Gebühren pro Mitarbeiter, 100 % Dateneigentum, maßgeschneiderte Abläufe und unverwechselbares Premium-Design."
+      }
+    },
+    {
+      "doc_id": "consult_budget_guidance",
+      "source": "expanded_consultation",
+      "category": "consultation_guide",
+      "topic": "budget_alignment_and_roi",
+      "service_types": ["website", "dashboard", "crm", "erp", "mobile_app", "automation"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$250–$15,000+ (flexible tiers)",
+      "tags": ["budget", "expensive", "cheaper", "small budget", "afford", "payment plan", "ميزانية محدودة", "غالي", "أرخص"],
+      "content": {
+        "en": "Working With Any Realistic Budget at Kaydeva: Don't worry if you're unsure about budget—every price I share is a rough estimate and Kathy works flexibly with clients. Under $500: start with a luxury Landing Page ($250–$400) or targeted single workflow automation. $600–$1,500: Starter E-Commerce Store, Admin Dashboard, Starter CRM, or Multi-Page Website. $1,500–$3,500: Full POS/Inventory, Custom Web App, AI Agent, or Mobile MVP. $3,500+: Multi-platform Mobile Apps or Enterprise ERP. We always recommend starting with the module that pays for itself fastest.",
+        "ar": "المرونة مع الميزانية في Kaydeva: لا تقلق بشأن الميزانية — كل الأرقام تقريبية وKathy تناقش معك أنسب خيار. أقل من $500: صفحة هبوط فاخرة ($250–$400) أو أتمتة بسيطة. $600–$1,500: متجر إلكتروني، لوحة تحكم أساسية، أو CRM. $1,500–$3,500: نظام POS/مخزون، تطبيق MVP، أو شات بوت RAG. نبدأ دائماً بالجزء الأسرع عائداً.",
+        "ar-LB": "المرونة بالميزانية بـ Kaydeva: ولا يهمك إذا ميزانيتك محدودة — فينا نبلش بأهم خطوة بتجيبلك عائد سريع: تحت $500 صفحة هبوط فخمة أو أتمتة بسيطة؛ بين $600–$1,500 متجر أو داشبورد أو CRM أساسي؛ من $1,500+ أنظمة كاملة أو AI أو موبايل MVP. والسعر النهائي بيتفصل مع Kathy.",
+        "ar-KH": "خيارات مرنة حسب الميزانية: تحت $500 صفحة هبوط أو أتمتة؛ $600–$1,500 متجر أو داشبورد أو CRM؛ من $1,500+ أنظمة متكاملة وتطبيقات وAI. والاتفاق النهائي دائماً مع Kathy.",
+        "fr": "Adapter la solution à votre budget : moins de 500 $ (landing page/automatisation simple), 600 $–1 500 $ (e-commerce, dashboard ou CRM starter), 1 500 $–3 500 $ (POS, MVP mobile, agent IA). Les tarifs finaux sont toujours ajustés avec Kathy.",
+        "de": "Lösungen passend zu jedem Budget: unter 500 $ (Landingpage/einfache Automatisierung), 600 $–1.500 $ (E-Commerce, Starter-Dashboard/CRM), 1.500 $–3.500 $ (POS, Mobile-MVP, KI-Assistent). Endpreise werden immer flexibel mit Kathy abgestimmt."
+      }
+    },
+    {
+      "doc_id": "consult_discovery_questions",
+      "source": "expanded_consultation",
+      "category": "consultation_guide",
+      "topic": "discovery_framework",
+      "service_types": ["website", "dashboard", "crm", "erp", "automation", "ai_agent", "mobile_app"],
+      "verticals": [],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "tags": ["discovery", "questions", "how to start", "process", "steps", "onboarding", "كيف نبدأ", "خطوات العمل"],
+      "content": {
+        "en": "How We Turn Your Idea Into a Live System (Kaydeva 4-Step Process): (1) Discovery — tell us your business type, team size, biggest daily bottleneck, and main goal (more clients, better control, or saving time); (2) Tailored Blueprint & Estimate — Kathy reviews your scope and gives a clear feature list, timeline, and price; (3) Design & Build — interactive UI/UX preview followed by clean full-stack development with milestone demos; (4) Launch & Support — live deployment, team onboarding, and ongoing scalability.",
+        "ar": "كيف نحول فكرتك إلى نظام حي (منهجية Kaydeva من 4 خطوات): (1) الاستكشاف — نحدد نوع العمل وحجم الفريق والتحدي اليومي؛ (2) خطة وتسعير واضح مع Kathy؛ (3) التصميم والبرمجة مع معاينات مرحلية؛ (4) الإطلاق والتدريب والدعم.",
+        "ar-LB": "كيف بنشتغل بـ Kaydeva (4 خطوات واضحة): (1) بنفهم شغلك وفريقك والمشكلة؛ (2) Kathy بتعطيك خطة واضحة وسعر ومدة تنفيذ؛ (3) ديزاين وبرمجة مع متابعة خطوة بخطوة؛ (4) إطلاق ودعم.",
+        "ar-KH": "آلية العمل في Kaydeva: (1) فهم النشاط والتحديات؛ (2) عرض فني وسعر وزمن واضح؛ (3) تصميم وبرمجة احترافية؛ (4) إطلاق ودعم.",
+        "fr": "Processus Kaydeva en 4 étapes : (1) Découverte de votre activité et besoins ; (2) Plan clair, délai et devis avec Kathy ; (3) Design UI/UX et développement par jalons ; (4) Mise en ligne et accompagnement.",
+        "de": "Unser 4-Schritte-Prozess bei Kaydeva: (1) Analyse von Geschäft & Engpässen; (2) Klares Konzept, Zeitplan & Angebot mit Kathy; (3) UI/UX-Design & Entwicklung mit Zwischenständen; (4) Go-Live & Support."
+      }
+    }
+  ]
+}

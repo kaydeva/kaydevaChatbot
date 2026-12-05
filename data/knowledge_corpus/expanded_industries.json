@@ -1,0 +1,365 @@
+{
+  "documents": [
+    {
+      "doc_id": "industry_pharmacy",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "pharmacy_digital_solutions",
+      "service_types": ["pos_system", "dashboard", "crm", "automation", "website"],
+      "verticals": ["pharmacy", "clinic"],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$1,500–$5,000+",
+      "tags": ["pharmacy", "pharmacist", "medicine", "drugstore", "prescriptions", "expiry tracking", "batch", "inventory", "pos", "صيدلية", "دواء", "أدوية", "مخزون أدوية", "saydaliya", "pharmacie", "apotheke"],
+      "content": {
+        "en": "For a pharmacy (especially with 3–15+ employees), the highest-impact digital stack starts with: (1) a Custom POS & Pharmacy Inventory Management System with barcode scanning, batch/expiry-date alerts, supplier reorder thresholds, and multi-staff role permissions ($1,500–$3,500); (2) a Real-Time Sales & Stock Dashboard tracking fast-moving items, margins, expired stock risk, and daily cashier reconciliation ($800–$1,500+); and (3) a Patient Refill CRM + WhatsApp Automation to send chronic-medication refill reminders and prescription-ready notifications ($800–$2,000). Complementary add-on: an online pharmacy catalog/delivery website or mobile app for OTC & beauty products ($600–$2,500). Why it fits: eliminates manual stock counting, prevents costly expiry losses, and keeps all pharmacists synced on live inventory.",
+        "ar": "للصيدليات (خصوصاً مع فريق من 3 إلى 15+ موظفاً)، الحل الرقمي الأكثر تأثيراً يشمل: (1) نظام POS وإدارة مخزون صيدلية مخصص مع قراءة الباركود، تنبيهات تواريخ الانتهاء والدفعات، حدود إعادة الطلب من الموردين، وصلاحيات متعددة للموظفين ($1,500–$3,500)؛ (2) لوحة تحكم مبيعات ومخزون لحظية لمتابعة الأصناف الأكثر مبيعاً والأرباح وتقارير الكاشير اليومية ($800–$1,500+)؛ (3) نظام CRM للمرضى مع أتمتة واتساب لتذكير المرضى بمواعيد تجديد الأدوية المزمنة ($800–$2,000). إضافة مكملة: متجر إلكتروني لمنتجات العناية والأدوية غير الموصوفة.",
+        "ar-LB": "لصيدلية (وخاصة إذا عندك 3 لـ 15 موظف أو أكتر)، أحسن حل رقمي بيبلش بـ: (1) سيستم POS وإدارة مخزون صيدلية مع باركود، تنبيهات لتواريخ الانتهاء، طلبات الموردين، وصلاحيات لكل موظف ($1,500–$3,500)؛ (2) داشبورد مبيعات وأرباح لحظي بتشوف فيه البضاعة السريعة والتقارير اليومية ($800–$1,500+)؛ (3) سيستم CRM + أتمتة واتساب لتذكير الزباين بمواعيد أدويتهم ($800–$2,000). وبس تكبر فينا نضيف متجر أونلاين لمستحضرات العناية.",
+        "ar-KH": "للصيدليات (خصوصاً مع 3 إلى 15+ موظف)، أفضل حل رقمي يبدأ بـ: (1) نظام نقاط بيع POS وإدارة مخزون أدوية مع باركود وتنبيهات انتهاء الصلاحية وصلاحيات الموظفين ($1,500–$3,500)؛ (2) لوحة تحكم مبيعات وأرباح ومخزون فورية ($800–$1,500+)؛ (3) نظام CRM وأتمتة واتساب لتنبيه العملاء بمواعيد تجديد الأدوية ($800–$2,000).",
+        "fr": "Pour une pharmacie (en particulier avec 3 à 15+ employés), la solution idéale comprend : (1) un système POS et gestion de stock avec codes-barres, alertes de péremption, seuils de réapprovisionnement et rôles employés (1 500 $–3 500 $) ; (2) un tableau de bord ventes et stocks en temps réel (800 $–1 500 $+) ; (3) un CRM patients avec automatisation WhatsApp pour les rappels de renouvellement (800 $–2 000 $).",
+        "de": "Für eine Apotheke (besonders mit 3–15+ Mitarbeitern) empfiehlt sich: (1) ein maßgeschneidertes POS- & Lagerverwaltungssystem mit Barcode-Scan, Verfallsdatum-Warnungen und Mitarbeiterrollen (1.500 $–3.500 $); (2) ein Echtzeit-Umsatz- & Bestands-Dashboard (800 $–1.500 $+); (3) ein Patienten-CRM mit WhatsApp-Automatisierung für Rezept-Erinnerungen (800 $–2.000 $)."
+      }
+    },
+    {
+      "doc_id": "industry_clinic",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "clinic_digital_solutions",
+      "service_types": ["booking_system", "crm", "dashboard", "website", "automation"],
+      "verticals": ["clinic", "health_tech"],
+      "company_sizes": ["solo", "small", "medium"],
+      "price_range": "$1,500–$4,500+",
+      "tags": ["clinic", "doctor", "dental", "dermatology", "medical", "patient", "appointments", "عيادة", "طبيب", "دكتور", "أسنان", "مواعيد", "clinique", "klinik"],
+      "content": {
+        "en": "For medical, dental, or dermatology clinics, Kaydeva recommends: (1) Online Appointment Booking & Patient Portal embedded on a clean clinic website ($600–$1,500); (2) Patient CRM & Visit History System managing patient records, treatment plans, follow-up schedules, and billing ($1,500–$3,500); (3) WhatsApp & SMS Appointment Reminder Automation to cut no-shows by up to 60% ($800–$2,000); and (4) Clinic Revenue & Doctor Schedule Dashboard ($800–$1,500+). For solo practitioners, start with a Website + Online Booking + WhatsApp Reminders; multi-doctor clinics benefit from full Patient CRM + Billing Dashboard.",
+        "ar": "للعيادات الطبية والأسنان والجلدية، نوصي في Kaydeva بـ: (1) موقع عيادة مع نظام حجز مواعيد أونلاين ($600–$1,500)؛ (2) نظام CRM للمرضى وسجل الزيارات والخطط العلاجية والفوترة ($1,500–$3,500)؛ (3) أتمتة تذكيرات المواعيد عبر واتساب وSMS لتقليل الغيابات ($800–$2,000)؛ (4) لوحة تحكم لإيرادات العيادة وجداول الأطباء ($800–$1,500+).",
+        "ar-LB": "لعيادة طبية أو أسنان أو تجميل، بننصح بـ: (1) موقع فخم مع سيستم حجز مواعيد أونلاين ($600–$1,500)؛ (2) سيستم CRM لملفات المرضى والمتابعات والفواتير ($1,500–$3,500)؛ (3) أتمتة تذكيرات مواعيد عالواتساب لتقليل الإلغاءات ($800–$2,000)؛ (4) داشبورد للإيرادات ومواعيد الدكاترة.",
+        "ar-KH": "للعيادات الطبية والأسنان، ننصح بـ: (1) موقع ونظام حجز مواعيد أونلاين ($600–$1,500)؛ (2) نظام CRM لملفات المرضى والفواتير ($1,500–$3,500)؛ (3) أتمتة تذكيرات المواعيد عبر الواتساب ($800–$2,000)؛ (4) لوحة تحكم مالية ومواعيد.",
+        "fr": "Pour une clinique médicale ou dentaire : (1) site web avec prise de rendez-vous en ligne (600 $–1 500 $) ; (2) CRM patients avec suivi des dossiers et facturation (1 500 $–3 500 $) ; (3) rappels automatisés WhatsApp/SMS pour réduire les absences (800 $–2 000 $) ; (4) tableau de bord des revenus et plannings.",
+        "de": "Für medizinische oder Zahnkliniken: (1) Website mit Online-Terminbuchung (600 $–1.500 $); (2) Patienten-CRM mit Akten- und Abrechnungsverwaltung (1.500 $–3.500 $); (3) automatisierte WhatsApp-/SMS-Terminerinnerungen (800 $–2.000 $); (4) Umsatz- und Arztplanungs-Dashboard."
+      }
+    },
+    {
+      "doc_id": "industry_hospital",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "hospital_digital_solutions",
+      "service_types": ["erp", "dashboard", "mobile_app", "crm", "automation"],
+      "verticals": ["hospital", "clinic"],
+      "company_sizes": ["medium", "enterprise"],
+      "price_range": "$5,000–$15,000+",
+      "tags": ["hospital", "medical center", "healthcare", "wards", "departments", "lab", "billing", "مستشفى", "مركز طبي", "أقسام", "hôpital", "krankenhaus"],
+      "content": {
+        "en": "For hospitals and multi-department medical centers (20+ staff), siloed tools cause bottlenecks across reception, labs, pharmacy, billing, and HR. Kaydeva builds: (1) Custom Hospital ERP & Operations Platform unifying patient intake, department routing, lab/radiology reports, pharmacy stock, HR shifts, and accounting ($5,000–$15,000+); (2) Executive Analytics Dashboard tracking bed occupancy, department throughput, revenue cycles, and KPIs ($1,500–$3,500+); (3) Patient Mobile App for appointment booking, lab results access, and instant notifications ($3,500–$5,000+); and (4) AI Triage & FAQ Assistant on website/WhatsApp to reduce call-center load ($1,500–$4,000).",
+        "ar": "للمستشفيات والمراكز الطبية متعددة الأقسام (20+ موظف)، نبني في Kaydeva: (1) نظام ERP طبي مخصص يربط الاستقبال والأقسام والمختبر والصيدلية والفوترة والموارد البشرية ($5,000–$15,000+)؛ (2) لوحة تحكم إدارية وتحليلية لمتابعة الإشغال والأداء والإيرادات ($1,500–$3,500+)؛ (3) تطبيق موبايل للمرضى لحجز المواعيد واستلام نتائج التحاليل ($3,500–$5,000+)؛ (4) شات بوت ذكي للرد الفوري على استفسارات المرضى.",
+        "ar-LB": "للمستشفيات والمراكز الطبية الكبيرة، بنبني: (1) سيستم ERP متكامل بيربط الاستقبال، المختبر، الصيدلية، المحاسبة والموظفين ($5,000–$15,000+)؛ (2) داشبورد إداري للإشغال والأداء المالي؛ (3) تطبيق موبايل للمرضى للنتائج والمواعيد؛ (4) شات بوت AI لتخفيف ضغط الاتصالات.",
+        "ar-KH": "للمستشفيات والمراكز الطبية، نبني: (1) نظام ERP متكامل يربط الأقسام والمختبر والصيدلية والمالية ($5,000–$15,000+)؛ (2) لوحة تحكم تنفيذية للمؤشرات؛ (3) تطبيق جوال للمرضى؛ (4) وكيل ذكاء اصطناعي للاستفسارات.",
+        "fr": "Pour les hôpitaux et centres médicaux : (1) ERP hospitalier sur mesure unifiant accueil, laboratoires, pharmacie, facturation et RH (5 000 $–15 000 $+) ; (2) tableau de bord directionnel des KPI (1 500 $–3 500 $+) ; (3) application mobile patients (3 500 $–5 000 $+) ; (4) assistant IA pour désengorger le standard.",
+        "de": "Für Krankenhäuser und medizinische Zentren: (1) individuelles Klinik-ERP für Aufnahme, Labor, Apotheke, Abrechnung und HR (5.000 $–15.000 $+); (2) Executive-KPI-Dashboard (1.500 $–3.500 $+); (3) Patienten-Mobile-App (3.500 $–5.000 $+); (4) KI-Assistent zur Entlastung des Empfangs."
+      }
+    },
+    {
+      "doc_id": "industry_restaurant",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "restaurant_digital_solutions",
+      "service_types": ["website", "booking_system", "pos_system", "dashboard", "automation", "mobile_app"],
+      "verticals": ["restaurant", "food_delivery"],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$600–$4,500+",
+      "tags": ["restaurant", "dining", "menu", "qr menu", "table booking", "kitchen", "delivery", "مطعم", "منيو", "حجز طاولات", "طلبات طعام", "restaurant", "gastronomie"],
+      "content": {
+        "en": "For restaurants, Kaydeva builds high-conversion dining and operations systems: (1) Luxury Restaurant Website with Digital QR Menu, Online Table Reservations, and Commission-Free Direct Ordering ($600–$1,500); (2) Kitchen Order & POS Management System syncing dine-in, takeaway, and delivery orders with live ingredient stock deduction ($1,500–$3,000); (3) Daily Sales, Food-Cost & Staff Performance Dashboard ($800–$1,500+); and (4) WhatsApp Order & Reservation Confirmation Automation ($800–$2,000). Multi-branch restaurants can scale into a Branded Mobile Ordering App with loyalty points ($2,500–$5,000+).",
+        "ar": "للمطاعم، نبني في Kaydeva: (1) موقع مطعم فاخر مع منيو QR رقمي وحجز طاولات وطلب مباشر بدون عمولات ($600–$1,500)؛ (2) نظام إدارة طلبات ومطبخ وPOS يربط الصالة والتوصيل بالمخزون ($1,500–$3,000)؛ (3) لوحة تحكم للمبيعات اليومية وتكلفة الطعام ($800–$1,500+)؛ (4) أتمتة تأكيد الطلبات والحجوزات عبر واتساب.",
+        "ar-LB": "للمطاعم بنعمل: (1) موقع مطعم مع منيو QR وحجز طاولات وطلب أونلاين مباشر ($600–$1,500)؛ (2) سيستم طلبات ومطبخ POS مع مخزون ($1,500–$3,000)؛ (3) داشبورد مبيعات يومية وأرباح؛ (4) أتمتة واتساب للطلبات والحجوزات.",
+        "ar-KH": "للمطاعم نبني: (1) موقع مع منيو رقمي وحجز طاولات وطلب مباشر ($600–$1,500)؛ (2) نظام POS وطلبات مطبخ مع مخزون ($1,500–$3,000)؛ (3) لوحة تحكم مبيعات يومية؛ (4) أتمتة واتساب للتأكيدات.",
+        "fr": "Pour les restaurants : (1) site web avec menu QR, réservation de tables et commande directe sans commission (600 $–1 500 $) ; (2) système POS et gestion cuisine/stocks (1 500 $–3 000 $) ; (3) tableau de bord ventes et marges ; (4) automatisation WhatsApp des commandes et réservations.",
+        "de": "Für Restaurants: (1) Website mit QR-Menü, Tischreservierung und direkter Online-Bestellung ohne Provision (600 $–1.500 $); (2) POS- & Küchen-/Bestandsverwaltung (1.500 $–3.000 $); (3) Tagesumsatz-Dashboard; (4) WhatsApp-Automatisierung für Bestellungen."
+      }
+    },
+    {
+      "doc_id": "industry_cafe",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "cafe_digital_solutions",
+      "service_types": ["website", "pos_system", "mobile_app", "crm", "automation"],
+      "verticals": ["cafe", "restaurant"],
+      "company_sizes": ["solo", "small", "medium"],
+      "price_range": "$400–$3,500+",
+      "tags": ["cafe", "coffee shop", "espresso", "loyalty", "pre-order", "qr menu", "كافيه", "مقهى", "قهوة", "كوفي شوب", "café", "kaffeehaus"],
+      "content": {
+        "en": "For cafes and specialty coffee shops, speed and repeat loyalty drive profit. Kaydeva recommends: (1) Modern Brand Website + Interactive QR Menu + Pre-Order Pickup ($350–$1,200); (2) Fast Counter POS & Daily Sales/Ingredient Dashboard tracking beans, milk, syrups, and peak-hour revenue ($1,200–$2,500); and (3) Digital Loyalty & Customer CRM (stamp cards, birthday offers, WhatsApp promotions) or a Branded Order-Ahead Mobile App ($1,500–$3,500) so regulars skip the morning queue.",
+        "ar": "للمقاهي والكوفي شوب، السرعة وولاء العملاء هما أساس الربح. نوصي بـ: (1) موقع عصري مع منيو QR وطلب مسبق للاستلام ($350–$1,200)؛ (2) نظام كاشير POS سريع ولوحة متابعة مبيعات ومواد أولية ($1,200–$2,500)؛ (3) نظام ولاء وCRM أو تطبيق موبايل للطلب المسبق وتجميع النقاط ($1,500–$3,500).",
+        "ar-LB": "للكافيه والكوفي شوب، بننصح بـ: (1) موقع ستايلش مع منيو QR وطلب مسبق ($350–$1,200)؛ (2) كاشير POS سريع وداشبورد مبيعات يومية ($1,200–$2,500)؛ (3) نظام ولاء ونقاط أو تطبيق موبايل للزباين الدائمين ($1,500–$3,500).",
+        "ar-KH": "للكافيهات، نوصي بـ: (1) موقع ومنيو QR وطلب مسبق ($350–$1,200)؛ (2) نظام كاشير POS ولوحة مبيعات ($1,200–$2,500)؛ (3) برنامج ولاء وتطبيق طلب مسبق ($1,500–$3,500).",
+        "fr": "Pour les cafés et coffee shops : (1) site moderne avec menu QR et commande à emporter (350 $–1 200 $) ; (2) caisse POS rapide et suivi des stocks quotidiens (1 200 $–2 500 $) ; (3) programme de fidélité CRM ou appli mobile de précommande (1 500 $–3 500 $).",
+        "de": "Für Cafés und Coffee Shops: (1) moderne Website mit QR-Menü und Vorbestellung (350 $–1.200 $); (2) schnelles POS-System mit Zutaten- und Umsatz-Dashboard (1.200 $–2.500 $); (3) digitales Treueprogramm oder Order-Ahead-App (1.500 $–3.500 $)."
+      }
+    },
+    {
+      "doc_id": "industry_bakery",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "bakery_digital_solutions",
+      "service_types": ["ecommerce", "automation", "dashboard", "pos_system", "website"],
+      "verticals": ["bakery", "restaurant"],
+      "company_sizes": ["solo", "small", "medium"],
+      "price_range": "$600–$3,000+",
+      "tags": ["bakery", "pastry", "patisserie", "cake orders", "custom cakes", "pre-order", "مخبز", "مخبوزات", "حلويات", "باتيسري", "كيك", "boulangerie", "pâtisserie", "bäckerei"],
+      "content": {
+        "en": "For bakeries, patisseries, and custom-cake studios, the biggest pain is juggling custom cake orders over WhatsApp/Instagram DMs and tracking production schedules. Kaydeva builds: (1) Custom Order & E-Commerce Website with cake-customization forms (size, flavor, pickup date/time, deposit payment via Stripe/Tap) ($600–$1,500); (2) Production & Delivery Schedule Dashboard so bakers see exact daily baking quotas and pickup slots ($800–$1,800); and (3) Automated WhatsApp/Email Order Confirmations & Pickup Reminders ($800–$2,000). Multi-branch bakeries add POS + raw-ingredient inventory tracking.",
+        "ar": "للمخابز ومحلات الحلويات والباتيسري، أكبر تحدٍ هو تنظيم طلبات الكيك المخصصة وجدول الإنتاج. نبني في Kaydeva: (1) متجر إلكتروني مع نماذج تخصيص الطلبات والدفع المسبق ($600–$1,500)؛ (2) لوحة تحكم لجدول الإنتاج ومواعيد التسليم اليومية ($800–$1,800)؛ (3) أتمتة تأكيدات الطلبات وتذكيرات الاستلام عبر واتساب ($800–$2,000).",
+        "ar-LB": "لمحل حلويات أو مخبز أو باتيسري، منعمل: (1) موقع ومتجر أونلاين مع طلب كيك مخصص ودفع عربون ($600–$1,500)؛ (2) داشبورد لجدول التحضير ومواعيد التسليم اليومية ($800–$1,800)؛ (3) أتمتة واتساب لتأكيد الطلبات والاستلام.",
+        "ar-KH": "للمخابز ومحلات الحلويات، نبني: (1) متجر إلكتروني لتخصيص الطلبات والحجز المسبق ($600–$1,500)؛ (2) لوحة تحكم جدول الإنتاج والتسليم ($800–$1,800)؛ (3) أتمتة تأكيد الطلبات عبر الواتساب.",
+        "fr": "Pour les boulangeries et pâtisseries : (1) site e-commerce avec personnalisation de gâteaux, créneaux de retrait et acompte en ligne (600 $–1 500 $) ; (2) tableau de bord de production quotidienne (800 $–1 800 $) ; (3) confirmations automatisées WhatsApp/e-mail.",
+        "de": "Für Bäckereien und Konditoreien: (1) Online-Shop mit Bestellkonfigurator für Torten, Abholzeiten und Anzahlung (600 $–1.500 $); (2) tägliches Produktions- & Liefer-Dashboard (800 $–1.800 $); (3) automatische WhatsApp-/E-Mail-Bestätigungen."
+      }
+    },
+    {
+      "doc_id": "industry_real_estate",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "real_estate_digital_solutions",
+      "service_types": ["website", "crm", "ai_agent", "dashboard", "automation"],
+      "verticals": ["real_estate", "real_estate_platform"],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$800–$5,000+",
+      "tags": ["real estate", "property", "broker", "listings", "apartments", "villas", "leads", "عقارات", "شقق", "فلل", "وسيط عقاري", "immobilier", "immobilien"],
+      "content": {
+        "en": "For real estate agencies and property developers, speed-to-lead wins deals. Kaydeva builds: (1) Luxury Property Listing Website/Portal with interactive map search, price/room/location filters, and viewing booking ($800–$2,500); (2) Real Estate CRM tracking buyer/tenant leads, agent assignments, property matching, commission pipelines, and follow-up reminders ($1,200–$3,500); (3) 24/7 Multilingual AI Lead-Qualification Agent on Website & WhatsApp capturing budget, area, and financing preferences automatically ($1,500–$3,500); and (4) Broker Performance & Deal Pipeline Dashboard.",
+        "ar": "لشركات العقارات والوسطاء، سرعة متابعة العملاء المحتملين تحسم الصفقات. نبني في Kaydeva: (1) موقع وبوابة عقارية فاخرة ببحث متقدم وفلاتر وحجز معاينات ($800–$2,500)؛ (2) نظام CRM عقاري لمتابعة المشترين والوسطاء وصفقات البيع والإيجار ($1,200–$3,500)؛ (3) شات بوت ذكي 24/7 على الموقع والواتساب لتأهيل العملاء تلقائياً ($1,500–$3,500).",
+        "ar-LB": "لمكتب أو شركة عقارات، بنعمل: (1) موقع عقارات فخم مع فلاتر بحث وخريطة وحجز معاينة ($800–$2,500)؛ (2) سيستم CRM عقاري لتنظيم الـ Leads والوسطاء والمتابعات ($1,200–$3,500)؛ (3) شات بوت AI عالويب والواتساب بيجمع ميزانية ومنطقة الزبون أوتوماتيك.",
+        "ar-KH": "لشركات العقارات والمكاتب العقارية، نبني: (1) بوابة عقارية فخمة مع بحث متقدم وحجز معاينات ($800–$2,500)؛ (2) نظام CRM عقاري لمتابعة العملاء والصفقات ($1,200–$3,500)؛ (3) وكيل ذكاء اصطناعي لتأهيل المشترين عبر الواتساب.",
+        "fr": "Pour les agences immobilières : (1) portail immobilier haut de gamme avec recherche filtrée et prise de rendez-vous (800 $–2 500 $) ; (2) CRM immobilier pour leads, agents et pipeline de commissions (1 200 $–3 500 $) ; (3) agent IA 24/7 sur site et WhatsApp pour qualifier les acheteurs.",
+        "de": "Für Immobilienagenturen: (1) hochwertiges Immobilienportal mit Filter-Suche und Besichtigungsbuchung (800 $–2.500 $); (2) Immobilien-CRM für Leads, Makler und Verkaufs-Pipelines (1.200 $–3.500 $); (3) 24/7 KI-Lead-Qualifizierungs-Agent."
+      }
+    },
+    {
+      "doc_id": "industry_law_firm",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "law_firm_digital_solutions",
+      "service_types": ["crm", "dashboard", "website", "automation", "booking_system"],
+      "verticals": ["law_firm"],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$800–$4,500+",
+      "tags": ["law firm", "lawyer", "attorney", "legal", "cases", "court deadlines", "retainer", "محامي", "مكتب محاماة", "قضايا", "قانوني", "avocat", "kanzlei"],
+      "content": {
+        "en": "For law firms and legal offices, missed court deadlines and scattered case documents are major risks. Kaydeva builds: (1) Prestige Law Firm Website with practice areas, multilingual trust positioning, and paid consultation booking ($400–$1,200); (2) Legal Case & Client Management CRM storing case files, hearing dates, automated deadline alerts, billable hours, and retainer invoices ($1,500–$4,000); and (3) Secure Client Portal & Automated Document/Reminder Workflows ($1,000–$2,500) so clients get status updates without constant phone calls.",
+        "ar": "لمكاتب المحاماة والاستشارات القانونية، تنظيم ملفات القضايا ومواعيد الجلسات أمر حاسم. نبني: (1) موقع مكتب محاماة فخم مع حجز استشارات ($400–$1,200)؛ (2) نظام CRM وإدارة قضايا لتتبع الملفات ومواعيد المحاكم والتنبيهات والفوترة ($1,500–$4,000)؛ (3) بوابة عملاء آمنة وأتمتة إشعارات التحديث.",
+        "ar-LB": "لمكتب محاماة، بنعمل: (1) موقع راقي مع حجز استشارات ($400–$1,200)؛ (2) سيستم CRM وإدارة قضايا لمتابعة الملفات، مواعيد الجلسات، التنبيهات، والفواتير ($1,500–$4,000)؛ (3) أتمتة تذكيرات وتقارير للعملاء.",
+        "ar-KH": "لمكاتب المحاماة، نبني: (1) موقع احترافي مع حجز استشارات ($400–$1,200)؛ (2) نظام إدارة قضايا وCRM للتنبيهات والفوترة ($1,500–$4,000)؛ (3) بوابة عملاء وإشعارات تلقائية.",
+        "fr": "Pour les cabinets d'avocats : (1) site vitrine prestigieux avec prise de rendez-vous (400 $–1 200 $) ; (2) CRM juridique pour dossiers, dates d'audience, alertes d'échéances et facturation (1 500 $–4 000 $) ; (3) portail client sécurisé et automatisations.",
+        "de": "Für Anwaltskanzleien: (1) seriöse Kanzlei-Website mit Beratungsbuchung (400 $–1.200 $); (2) Kanzlei-CRM für Akten, Gerichtstermine, Fristwarnungen und Abrechnung (1.500 $–4.000 $); (3) sicheres Mandantenportal."
+      }
+    },
+    {
+      "doc_id": "industry_logistics",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "logistics_digital_solutions",
+      "service_types": ["dashboard", "erp", "mobile_app", "automation", "website"],
+      "verticals": ["logistics"],
+      "company_sizes": ["small", "medium", "enterprise"],
+      "price_range": "$1,500–$10,000+",
+      "tags": ["logistics", "shipping", "delivery", "courier", "fleet", "warehouse", "tracking", "شحن", "توصيل", "لوجستيات", "مستودع", "livraison", "logistik"],
+      "content": {
+        "en": "For logistics, courier, and shipping companies, real-time visibility across drivers, warehouses, and customers cuts support calls dramatically. Kaydeva builds: (1) Live Shipment Tracking Portal & Website where clients enter tracking codes for instant status ($800–$1,800); (2) Dispatch & Fleet Operations Dashboard managing manifests, driver assignments, COD collection, warehouse inventory, and SLA KPIs ($1,500–$4,500); (3) Driver Mobile App for barcode scan pickup/drop-off, proof-of-delivery photo/signature ($2,000–$5,000); and (4) Automated WhatsApp/SMS Delivery Notifications ($1,500–$3,000). Larger carriers scale into a full Logistics ERP ($5,000–$12,000+).",
+        "ar": "لشركات الشحن والتوصيل واللوجستيات، نبني في Kaydeva: (1) موقع وبوابة تتبع شحنات لحظي للعملاء ($800–$1,800)؛ (2) لوحة تحكم تشغيل وأسطول لتوزيع السائقين وتحصيل الدفع عند الاستلام وإدارة المستودع ($1,500–$4,500)؛ (3) تطبيق موبايل للسائقين لمسح الباركود وإثبات التسليم ($2,000–$5,000)؛ (4) إشعارات واتساب/SMS تلقائية لكل مرحلة شحن.",
+        "ar-LB": "لشركة شحن أو توصيل، بنعمل: (1) موقع وبوابة تتبع شحنات أونلاين ($800–$1,800)؛ (2) داشبورد تشغيل لإدارة السائقين، الطلبات، المستودع، وتحصيل الكاش ($1,500–$4,500)؛ (3) تطبيق موبايل للسائقين مع باركود وإثبات تسليم؛ (4) إشعارات واتساب أوتوماتيك للزبون.",
+        "ar-KH": "لشركات الشحن واللوجستيات، نبني: (1) بوابة تتبع شحنات مباشرة ($800–$1,800)؛ (2) لوحة تحكم عمليات وأسطول ومستودعات ($1,500–$4,500)؛ (3) تطبيق سائقين؛ (4) إشعارات شحن تلقائية عبر الواتساب.",
+        "fr": "Pour les entreprises de logistique et livraison : (1) portail de suivi de colis en direct (800 $–1 800 $) ; (2) tableau de bord opérations/flotte/entrepôt (1 500 $–4 500 $) ; (3) appli mobile chauffeurs avec scan et preuve de livraison (2 000 $–5 000 $) ; (4) alertes WhatsApp automatisées.",
+        "de": "Für Logistik- und Lieferunternehmen: (1) Live-Sendungsverfolgungsportal (800 $–1.800 $); (2) Dispositions-, Flotten- & Lager-Dashboard (1.500 $–4.500 $); (3) Fahrer-Mobile-App mit Barcode-Scan und Zustellnachweis (2.000 $–5.000 $); (4) automatisierte Lieferbenachrichtigungen."
+      }
+    },
+    {
+      "doc_id": "industry_school",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "school_digital_solutions",
+      "service_types": ["website", "dashboard", "mobile_app", "automation", "crm"],
+      "verticals": ["school", "education_platform"],
+      "company_sizes": ["small", "medium", "enterprise"],
+      "price_range": "$1,200–$6,000+",
+      "tags": ["school", "academy", "students", "parents", "attendance", "grades", "tuition", "lms", "مدرسة", "أكاديمية", "طلاب", "أهالي", "حضور", "école", "schule"],
+      "content": {
+        "en": "For schools, nurseries, and training academies, connecting administration, teachers, students, and parents eliminates paperwork. Kaydeva builds: (1) School/Academy Website with Online Admissions & Course Registration ($600–$1,500); (2) School Management Dashboard covering student records, daily attendance, grades, class schedules, and tuition/fee tracking ($1,500–$4,000); (3) Parent & Student Mobile App or Portal for instant homework, attendance, and report-card updates ($1,500–$4,500); and (4) Automated Parent WhatsApp/Email Notifications for absences and fee reminders ($800–$2,000).",
+        "ar": "للمدارس والأكاديميات التدريبية، نبني في Kaydeva: (1) موقع مدرسة مع تسجيل طلاب أونلاين ($600–$1,500)؛ (2) لوحة إدارة مدرسية لسجلات الطلاب والحضور والدرجات والجداول والأقساط ($1,500–$4,000)؛ (3) بوابة أو تطبيق موبايل للأهالي والطلاب ($1,500–$4,500)؛ (4) إشعارات واتساب وإيميل تلقائية للغياب والأقساط.",
+        "ar-LB": "لمدرسة أو أكاديمية، بنعمل: (1) موقع مع تسجيل أونلاين ($600–$1,500)؛ (2) سيستم إدارة طلاب، حضور، علامات، وأقساط ($1,500–$4,000)؛ (3) بوابة أو تطبيق للأهالي والطلاب؛ (4) إشعارات أوتوماتيك عالواتساب والإيميل.",
+        "ar-KH": "للمدارس والأكاديميات، نبني: (1) موقع وتسجيل طلاب إلكتروني ($600–$1,500)؛ (2) لوحة إدارة طلاب وحضور ودرجات ورسوم ($1,500–$4,000)؛ (3) تطبيق للأهالي؛ (4) إشعارات تلقائية.",
+        "fr": "Pour les écoles et académies : (1) site web avec inscriptions en ligne (600 $–1 500 $) ; (2) plateforme de gestion élèves, présences, notes et frais de scolarité (1 500 $–4 000 $) ; (3) appli ou portail parents/élèves ; (4) notifications automatisées WhatsApp/e-mail.",
+        "de": "Für Schulen und Akademien: (1) Website mit Online-Anmeldung (600 $–1.500 $); (2) Schulverwaltungs-Dashboard für Schüler, Anwesenheit, Noten und Gebühren (1.500 $–4.000 $); (3) Eltern-/Schülerportal oder App; (4) automatisierte Benachrichtigungen."
+      }
+    },
+    {
+      "doc_id": "industry_university",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "university_digital_solutions",
+      "service_types": ["dashboard", "erp", "ai_agent", "website", "mobile_app", "graduation"],
+      "verticals": ["university", "school", "education_platform"],
+      "company_sizes": ["medium", "enterprise"],
+      "price_range": "$1,500–$15,000+",
+      "tags": ["university", "higher education", "faculty", "admissions", "campus", "student portal", "lms", "جامعة", "كليات", "تسجيل جامعي", "université", "universität"],
+      "content": {
+        "en": "For universities, institutes, and higher-education faculties, Kaydeva builds: (1) Student & Faculty Portal / LMS for course registration, assignments, exam schedules, transcripts, and digital library integration ($2,500–$8,000+); (2) Admissions & Inquiry AI Agent answering prospective student questions 24/7 in multiple languages and qualifying applicants into an Admissions CRM ($1,500–$4,000); (3) Academic Analytics & Administration ERP Dashboard ($3,000–$12,000+); and (4) Campus Companion Mobile App ($3,000–$5,000+). For individual university students, Kaydeva also builds custom full-stack Graduation Projects with documentation & PPT ($400–$1,000+).",
+        "ar": "للجامعات والمعاهد العليا، نبني: (1) بوابة طلاب وأساتذة / LMS للتسجيل والمقررات والجداول والدرجات ($2,500–$8,000+)؛ (2) وكيل ذكاء اصطناعي للقبول الجامعي يرد 24/7 بعدة لغات ويسجل المتقدمين في CRM ($1,500–$4,000)؛ (3) لوحة تحليلات وERP إداري ($3,000–$12,000+). ولطلاب الجامعات، ننفذ مشاريع تخرج متكاملة مع التقرير والـ PPT ($400–$1,000+).",
+        "ar-LB": "للجامعات والمعاهد، بنبني: (1) بوابة طلاب وLMS للتسجيل والعلامات ($2,500–$8,000+)؛ (2) شات بوت AI للقبول والأسئلة الشائعة بعدة لغات + CRM؛ (3) داشبورد إداري وتحليلي. ولطلاب الجامعة بنعمل مشاريع تخرج كاملة ($400–$1,000+).",
+        "ar-KH": "للجامعات والمعاهد، نبني: (1) بوابة طلاب ونظام LMS ($2,500–$8,000+)؛ (2) شات بوت قبول ذكي متعدد اللغات + CRM؛ (3) لوحة تحكم وERP إداري.",
+        "fr": "Pour les universités : (1) portail étudiants/enseignants et LMS (2 500 $–8 000 $+) ; (2) agent IA d'admissions multilingue connecté au CRM (1 500 $–4 000 $) ; (3) tableau de bord analytique/ERP académique. Pour les étudiants, nous réalisons aussi des projets de fin d'études complets (400 $–1 000 $+).",
+        "de": "Für Universitäten: (1) Studierenden-/Dozentenportal & LMS (2.500 $–8.000 $+); (2) mehrsprachiger KI-Zulassungsassistent mit CRM (1.500 $–4.000 $); (3) akademisches Analyse-Dashboard/ERP. Für Studierende erstellen wir zudem komplette Abschlussprojekte (400 $–1.000 $+)."
+      }
+    },
+    {
+      "doc_id": "industry_gym",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "gym_digital_solutions",
+      "service_types": ["crm", "mobile_app", "booking_system", "dashboard", "automation"],
+      "verticals": ["gym"],
+      "company_sizes": ["solo", "small", "medium"],
+      "price_range": "$800–$4,500+",
+      "tags": ["gym", "fitness", "membership", "subscriptions", "personal trainer", "classes", "check-in", "جيم", "نادي رياضي", "اشتراكات", "لياقة", "salle de sport", "fitnessstudio"],
+      "content": {
+        "en": "For gyms, fitness studios, and personal-training centers, preventing silent membership churn is key. Kaydeva builds: (1) Membership & Subscription Management Dashboard tracking active/expiring plans, QR check-ins, trainer schedules, and monthly recurring revenue ($1,200–$2,800); (2) Automated Renewal & Inactive-Member WhatsApp/Email Reminders boosting renewals automatically ($800–$1,800); (3) Member Mobile App for class booking, workout/nutrition plans, and online renewal payments ($1,800–$4,500); and (4) High-Converting Gym Website with free-trial lead capture ($400–$1,200).",
+        "ar": "للنوادي الرياضية والجيم، الحفاظ على تجديد الاشتراكات هو الأساس. نبني: (1) لوحة إدارة اشتراكات وحضور QR وجداول مدربين وإيرادات شهرية ($1,200–$2,800)؛ (2) تذكيرات تلقائية لتجديد الاشتراك عبر واتساب والإيميل ($800–$1,800)؛ (3) تطبيق موبايل للأعضاء لحجز الحصص وبرامج التمرين ($1,800–$4,500)؛ (4) موقع احترافي لجذب مشتركين جدد.",
+        "ar-LB": "لجيم أو نادي رياضي، بنعمل: (1) سيستم اشتراكات ودخول QR وإدارة مدربين ومالية ($1,200–$2,800)؛ (2) تذكيرات تجديد أوتوماتيك عالواتساب ($800–$1,800)؛ (3) تطبيق موبايل للأعضاء لحجز الكلاسات والتمارين ($1,800–$4,500).",
+        "ar-KH": "للنوادي الرياضية، نبني: (1) لوحة إدارة اشتراكات وحضور QR وإيرادات ($1,200–$2,800)؛ (2) تذكيرات تجديد عبر الواتساب ($800–$1,800)؛ (3) تطبيق للأعضاء لحجز الحصص ($1,800–$4,500).",
+        "fr": "Pour les salles de sport : (1) tableau de bord abonnements, accès QR, plannings coachs et revenus (1 200 $–2 800 $) ; (2) rappels automatisés de renouvellement WhatsApp/e-mail (800 $–1 800 $) ; (3) appli mobile membres pour réserver les cours (1 800 $–4 500 $).",
+        "de": "Für Fitnessstudios: (1) Mitglieder-, QR-Check-in- & Trainer-Dashboard (1.200 $–2.800 $); (2) automatische Vertragsverlängerungs-Erinnerungen per WhatsApp/E-Mail (800 $–1.800 $); (3) Mitglieder-App für Kursbuchungen und Trainingspläne (1.800 $–4.500 $)."
+      }
+    },
+    {
+      "doc_id": "industry_beauty_salon",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "beauty_salon_digital_solutions",
+      "service_types": ["booking_system", "website", "crm", "automation", "pos_system"],
+      "verticals": ["beauty", "beauty_salon"],
+      "company_sizes": ["solo", "small", "medium"],
+      "price_range": "$600–$3,000+",
+      "tags": ["beauty salon", "spa", "hair salon", "nails", "barber", "appointments", "stylist", "صالون تجميل", "سبا", "حلاقة", "مواعيد صالون", "salon de beauté", "friseur"],
+      "content": {
+        "en": "For beauty salons, spas, aesthetic centers, and barbershops, Kaydeva builds: (1) Luxury Branded Website with 24/7 Online Appointment Booking by service & stylist/specialist + optional deposit ($600–$1,500); (2) Automated WhatsApp Booking Confirmations, 24h Reminders, and Re-booking Prompts to eliminate no-shows ($800–$1,800); (3) Salon Client CRM & Staff Commission Dashboard tracking client preferences, package balances, product retail sales, and stylist commissions ($1,200–$2,800).",
+        "ar": "لصالونات التجميل والسبا، نبني في Kaydeva: (1) موقع فاخر مع حجز مواعيد أونلاين 24/7 حسب الخدمة والأخصائية ($600–$1,500)؛ (2) أتمتة تأكيدات وتذكيرات المواعيد عبر واتساب لتقليل الإلغاء ($800–$1,800)؛ (3) نظام CRM للعميلات ولوحة عمولات الموظفات والباقات ($1,200–$2,800).",
+        "ar-LB": "لصالون تجميل أو سبا، بنعمل: (1) موقع فخم مع حجز مواعيد أونلاين حسب الخدمة والأخصائية ($600–$1,500)؛ (2) تذكيرات واتساب أوتوماتيك لتفادي الإلغاءات ($800–$1,800)؛ (3) سيستم CRM للزباين وداشبورد عمولات ومبيعات ($1,200–$2,800).",
+        "ar-KH": "لصالونات التجميل والسبا، نبني: (1) موقع فخم مع حجز مواعيد إلكتروني ($600–$1,500)؛ (2) تذكيرات مواعيد عبر الواتساب ($800–$1,800)؛ (3) نظام CRM وعمولات موظفات ($1,200–$2,800).",
+        "fr": "Pour les salons de beauté et spas : (1) site élégant avec réservation en ligne par prestation et praticienne (600 $–1 500 $) ; (2) rappels WhatsApp automatisés anti-absences (800 $–1 800 $) ; (3) CRM clientes et tableau de bord commissions/forfaits (1 200 $–2 800 $).",
+        "de": "Für Beauty-Salons und Spas: (1) stilvolle Website mit Online-Terminbuchung nach Leistung & Stylist (600 $–1.500 $); (2) automatisierte WhatsApp-Terminerinnerungen (800 $–1.800 $); (3) Kunden-CRM & Mitarbeiter-Provisions-Dashboard (1.200 $–2.800 $)."
+      }
+    },
+    {
+      "doc_id": "industry_ecommerce",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "ecommerce_digital_solutions",
+      "service_types": ["ecommerce", "dashboard", "automation", "ai_agent", "payment_gateway"],
+      "verticals": ["ecommerce", "ecommerce_store", "ecommerce_general"],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$600–$5,000+",
+      "tags": ["ecommerce", "online store", "checkout", "cart", "inventory", "shipping", "متجر إلكتروني", "تجارة إلكترونية", "شحن", "boutique en ligne", "online-shop"],
+      "content": {
+        "en": "For e-commerce businesses, conversion rate and automated fulfillment determine profitability. Kaydeva builds: (1) High-Speed Luxury E-Commerce Store with custom UI/UX, multi-currency checkout, Stripe/PayPal/Tap/COD integration, and promo codes ($600–$1,500 starter; $1,500–$4,000+ custom); (2) Order, Inventory & Profit Analytics Dashboard tracking SKU margins, returns, and shipping status ($1,000–$2,500); (3) WhatsApp & Email Order/Abandoned-Cart Automation ($800–$2,500); and (4) 24/7 AI Shopping & Support Assistant answering sizing, shipping, and tracking questions ($1,500–$3,500).",
+        "ar": "لمتاجر التجارة الإلكترونية، نبني في Kaydeva: (1) متجر إلكتروني فخم وسريع مع بوابات دفع Stripe/PayPal/Tap أو الدفع عند الاستلام ($600–$1,500 للأساسي و$1,500+ للمخصص)؛ (2) لوحة تحكم للطلبات والمخزون والأرباح ($1,000–$2,500)؛ (3) أتمتة واتساب وإيميل لتأكيد الطلبات والسلات المتروكة ($800–$2,500)؛ (4) شات بوت ذكي لدعم المبيعات والرد الفوري.",
+        "ar-LB": "لمتجر إلكتروني، بنعمل: (1) متجر أونلاين فخم مع دفع إلكتروني أو كاش عالتسليم ($600–$1,500 أساسي / $1,500+ مخصص)؛ (2) داشبورد طلبات ومخزون وأرباح؛ (3) أتمتة واتساب لتأكيد الطلبات؛ (4) شات بوت AI بساعد الزباين يختاروا ويشتروا.",
+        "ar-KH": "لمتاجر التجارة الإلكترونية، نبني: (1) متجر إلكتروني فخم مع بوابات دفع مثل Tap وStripe ($600–$1,500 أساسي / $1,500+ مخصص)؛ (2) لوحة طلبات ومخزون وأرباح؛ (3) أتمتة واتساب وإيميل؛ (4) مساعد تسوق ذكي.",
+        "fr": "Pour le e-commerce : (1) boutique en ligne rapide avec paiement Stripe/PayPal/COD (600 $–1 500 $ départ ; 1 500 $+ sur mesure) ; (2) tableau de bord commandes, stocks et marges ; (3) automatisation WhatsApp/e-mail paniers abandonnés ; (4) assistant IA shopping 24/7.",
+        "de": "Für E-Commerce-Unternehmen: (1) schneller, maßgeschneiderter Online-Shop mit Zahlungs-Gateways (600 $–1.500 $ Starter; ab 1.500 $ individuell); (2) Bestell-, Bestands- & Gewinn-Dashboard; (3) WhatsApp-/E-Mail-Automatisierung; (4) 24/7 KI-Shopping-Assistent."
+      }
+    },
+    {
+      "doc_id": "industry_startup",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "startup_mvp_digital_solutions",
+      "service_types": ["website", "mobile_app", "dashboard", "ui_ux", "ai_agent"],
+      "verticals": ["startup"],
+      "company_sizes": ["solo", "small"],
+      "price_range": "$400–$5,000+",
+      "tags": ["startup", "mvp", "founder", "launch", "investor", "prototype", "validation", "ستارت أب", "شركة ناشئة", "فكرة مشروع", "mvp", "startup", "gründung"],
+      "content": {
+        "en": "For startups and founders validating a new product, Kaydeva uses a smart phased MVP approach so you don't overspend before product-market fit: Phase 1 — High-Impact Validation Landing Page + Waitlist + Interactive UI/UX Figma Prototype for investor pitches ($400–$1,200); Phase 2 — Lean Working MVP Web App or Mobile App with core auth, database, payments, and admin dashboard ($1,500–$3,500); Phase 3 — Scaling features, AI automation, and analytics after user traction ($3,500+). We also help shape unclear ideas into concrete feature specs before writing code.",
+        "ar": "للشركات الناشئة (Startups)، نعتمد في Kaydeva منهجية MVP المرحلية لتقليل المخاطرة: المرحلة 1 — صفحة هبوط احترافية وقائمة انتظار ونموذج Figma تفاعلي للمستثمرين ($400–$1,200)؛ المرحلة 2 — تطبيق ويب أو موبايل MVP عملي مع لوحة إدارة ($1,500–$3,500)؛ المرحلة 3 — التوسع وإضافة الذكاء الاصطناعي والتحليلات بعد النمو.",
+        "ar-LB": "للستارت أب والأفكار الجديدة، بنمشي خطوة بخطوة بـ MVP ذكي: (1) صفحة هبوط + Prototype للمستثمرين ($400–$1,200)؛ (2) MVP شغّال (ويب أو موبايل) مع داشبورد ($1,500–$3,500)؛ (3) توسع وميزات متقدمة بس يكبر المشروع.",
+        "ar-KH": "للشركات الناشئة، نبدأ بـ MVP ذكي: (1) صفحة هبوط ونموذج Figma للمستثمرين ($400–$1,200)؛ (2) تطبيق MVP عملي مع لوحة تحكم ($1,500–$3,500)؛ (3) التوسع المرحلي حسب النمو.",
+        "fr": "Pour les startups : approche MVP par étapes — Phase 1 : landing page de validation + prototype Figma investisseurs (400 $–1 200 $) ; Phase 2 : MVP fonctionnel web/mobile + admin (1 500 $–3 500 $) ; Phase 3 : montée en charge et IA après traction.",
+        "de": "Für Startups: smarter MVP-Stufenplan — Phase 1: Validierungs-Landingpage + klickbarer Figma-Prototyp für Investoren (400 $–1.200 $); Phase 2: lauffähiges Web-/Mobile-MVP inkl. Admin-Dashboard (1.500 $–3.500 $); Phase 3: Skalierung & KI-Features."
+      }
+    },
+    {
+      "doc_id": "industry_saas",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "saas_digital_solutions",
+      "service_types": ["dashboard", "website", "payment_gateway", "ai_agent", "automation"],
+      "verticals": ["saas", "startup"],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$1,500–$8,000+",
+      "tags": ["saas", "multi-tenant", "subscription", "billing", "stripe", "api", "web platform", "منصة سحابية", "اشتراك شهري", "saas", "software as a service"],
+      "content": {
+        "en": "For SaaS businesses, Kaydeva engineers scalable multi-tenant web platforms: (1) Core SaaS Web Application & Customer Dashboard with role-based access control, team workspaces, and clean REST APIs ($2,000–$6,000+); (2) Recurring Subscription Billing via Stripe/PayPal/Tap with plan tiers, trials, and automated invoicing ($800–$1,800); (3) Marketing Landing Page & Interactive Product Showcase ($350–$1,000); and (4) Built-in AI Copilot / RAG Support Assistant + Onboarding Email Automation ($1,500–$3,500).",
+        "ar": "لمنصات SaaS، نبني في Kaydeva: (1) منصة ويب متعددة المستأجرين (Multi-tenant) مع صلاحيات أدوار ولوحات تحكم وAPIs ($2,000–$6,000+)؛ (2) نظام اشتراكات دورية عبر Stripe/PayPal/Tap وفواتير تلقائية ($800–$1,800)؛ (3) صفحة تسويقية فخمة ($350–$1,000)؛ (4) مساعد ذكاء اصطناعي داخلي وأتمتة ترحيب المستخدمين.",
+        "ar-LB": "لمنصة SaaS، بنبني: (1) تطبيق ويب Multi-tenant مع داشبورد وصلاحيات ($2,000–$6,000+)؛ (2) نظام اشتراكات شهرية مع Stripe وفواتير أوتوماتيك؛ (3) موقع تسويقي فخم؛ (4) شات بوت AI وأتمتة إيميلات.",
+        "ar-KH": "لمنصات SaaS، نبني: (1) منصة سحابية متكاملة بصلاحيات ولوحات تحكم ($2,000–$6,000+)؛ (2) نظام اشتراكات ودفع دوري؛ (3) صفحة تسويقية؛ (4) مساعد ذكاء اصطناعي.",
+        "fr": "Pour les entreprises SaaS : (1) plateforme web multi-tenant avec rôles, API et tableaux de bord (2 000 $–6 000 $+) ; (2) facturation par abonnement Stripe/PayPal (800 $–1 800 $) ; (3) site marketing ; (4) assistant IA intégré et séquences d'onboarding.",
+        "de": "Für SaaS-Unternehmen: (1) skalierbare Multi-Tenant-Webplattform mit Rollen, APIs & Dashboards (2.000 $–6.000 $+); (2) Abo-Abrechnung via Stripe/PayPal (800 $–1.800 $); (3) Marketing-Website; (4) integrierter KI-Support-Assistent & Onboarding-Automatisierung."
+      }
+    },
+    {
+      "doc_id": "industry_retail_store",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "retail_store_digital_solutions",
+      "service_types": ["pos_system", "ecommerce", "dashboard", "crm", "automation"],
+      "verticals": ["retail_store", "clothing_store"],
+      "company_sizes": ["solo", "small", "medium", "enterprise"],
+      "price_range": "$800–$5,000+",
+      "tags": ["retail", "shop", "store", "boutique", "inventory", "pos", "branches", "متجر", "محل", "تجزئة", "بضاعة", "مخزون", "magasin", "einzelhandel"],
+      "content": {
+        "en": "For physical retail stores and multi-branch boutiques, bridging in-store sales with online inventory prevents overselling and saves hours of manual counting. Kaydeva builds: (1) Retail POS & Barcode Inventory System with multi-branch stock sync and cashier closing reports ($1,500–$3,000); (2) Omnichannel E-Commerce Store synced live with shop inventory ($800–$2,000); (3) Sales, Best-Seller & Margin Dashboard ($800–$1,500+); and (4) Customer Loyalty CRM + WhatsApp New-Arrival Alerts ($800–$1,800).",
+        "ar": "لمتاجر التجزئة والمحلات (فرع واحد أو عدة فروع)، نبني: (1) نظام POS وباركود ومخزون يربط الفروع وتقارير الصندوق ($1,500–$3,000)؛ (2) متجر إلكتروني متزامن لحظياً مع مخزون المحل ($800–$2,000)؛ (3) لوحة تحكم للمبيعات والأصناف الأكثر ربحاً ($800–$1,500+)؛ (4) نظام ولاء وCRM مع تنبيهات واتساب.",
+        "ar-LB": "لمحل تجاري أو بوتيك (فرع أو عدة فروع)، بنعمل: (1) سيستم POS وباركود ومخزون متزامن ($1,500–$3,000)؛ (2) متجر أونلاين مربوط دغري بالبضاعة ($800–$2,000)؛ (3) داشبورد مبيعات وأرباح؛ (4) CRM للزباين وعروض واتساب.",
+        "ar-KH": "لمحلات التجزئة، نبني: (1) نظام نقاط بيع POS ومخزون متزامن للفروع ($1,500–$3,000)؛ (2) متجر إلكتروني مرتبط بالمخزون ($800–$2,000)؛ (3) لوحة تحكم مبيعات؛ (4) نظام ولاء CRM.",
+        "fr": "Pour les magasins de détail : (1) POS avec codes-barres et synchronisation multi-boutiques (1 500 $–3 000 $) ; (2) boutique en ligne synchronisée au stock réel (800 $–2 000 $) ; (3) tableau de bord ventes et marges ; (4) CRM fidélité WhatsApp.",
+        "de": "Für Einzelhandelsgeschäfte: (1) POS- & Barcode-Bestandssystem mit Filial-Sync (1.500 $–3.000 $); (2) Online-Shop mit Echtzeit-Bestandsabgleich (800 $–2.000 $); (3) Umsatz- & Margen-Dashboard; (4) Kundenbindungs-CRM."
+      }
+    },
+    {
+      "doc_id": "industry_accounting_firm",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "accounting_firm_digital_solutions",
+      "service_types": ["dashboard", "crm", "automation", "website"],
+      "verticals": ["accounting_firm", "financial_services"],
+      "company_sizes": ["solo", "small", "medium"],
+      "price_range": "$1,200–$4,500+",
+      "tags": ["accounting", "accountant", "tax", "audit", "bookkeeping", "invoices", "clients", "محاسبة", "مكتب محاسبة", "تدقيق", "ضرائب", "comptabilité", "steuerberatung"],
+      "content": {
+        "en": "For accounting, audit, and tax advisory firms, chasing client documents and tracking filing deadlines eats up billable hours. Kaydeva builds: (1) Client Document Portal & Tax-Deadline CRM where business clients upload receipts/statements securely and receive automated deadline reminders ($1,500–$3,500); (2) Automated Financial Report Generation & Email Dispatch turning raw spreadsheets into branded monthly PDFs/dashboards ($1,500–$2,500); (3) Firm Workload, Billing & Retainer Dashboard ($800–$1,800); and (4) Authoritative Accounting Firm Website with lead-capture calculator ($400–$1,200).",
+        "ar": "لمكاتب المحاسبة والتدقيق والضرائب، نبني: (1) بوابة عملاء آمنة ونظام CRM لرفع المستندات وتنبيهات المواعيد الضريبية ($1,500–$3,500)؛ (2) أتمتة التقارير المالية الشهرية وإرسالها تلقائياً ($1,500–$2,500)؛ (3) لوحة متابعة العقود والفواتير وأعباء الفريق ($800–$1,800)؛ (4) موقع احترافي للمكتب.",
+        "ar-LB": "لمكتب محاسبة وتدقيق، بنعمل: (1) بوابة عملاء وCRM لجمع الفواتير وتنبيهات المواعيد الضريبية ($1,500–$3,500)؛ (2) أتمتة تقارير مالية شهرية وإرسالها أوتوماتيك ($1,500–$2,500)؛ (3) داشبورد متابعة عقود وفريق العمل.",
+        "ar-KH": "لمكاتب المحاسبة والتدقيق، نبني: (1) بوابة عملاء ونظام CRM للمستندات والمواعيد الضريبية ($1,500–$3,500)؛ (2) أتمتة التقارير المالية ($1,500–$2,500)؛ (3) لوحة تحكم فواتير وعقود.",
+        "fr": "Pour les cabinets comptables : (1) portail client sécurisé et CRM échéances fiscales (1 500 $–3 500 $) ; (2) génération et envoi automatisés de rapports financiers mensuels (1 500 $–2 500 $) ; (3) tableau de bord honoraires et charge d'équipe.",
+        "de": "Für Steuerberatungs- und Buchhaltungskanzleien: (1) sicheres Mandantenportal & Fristen-CRM für Beleg-Uploads (1.500 $–3.500 $); (2) automatisierte monatliche Finanzberichte (1.500 $–2.500 $); (3) Mandats- & Abrechnungs-Dashboard."
+      }
+    },
+    {
+      "doc_id": "industry_financial_services",
+      "source": "expanded_industries",
+      "category": "industry_scenario",
+      "topic": "financial_services_digital_solutions",
+      "service_types": ["dashboard", "ai_agent", "automation", "crm", "payment_gateway"],
+      "verticals": ["financial_services", "fintech"],
+      "company_sizes": ["small", "medium", "enterprise"],
+      "price_range": "$1,500–$10,000+",
+      "tags": ["financial services", "fintech", "trading", "wealth management", "brokerage", "portfolio", "analytics", "خدمات مالية", "تداول", "استثمار", "فينتك", "finance", "finanzdienstleistungen"],
+      "content": {
+        "en": "For financial services, investment advisors, fintech startups, and trading firms, real-time accuracy and executive UX build client trust. Kaydeva builds: (1) Real-Time Financial & Trading Dashboards with live WebSocket feeds, TradingView charts, portfolio P&L, and multi-currency analytics ($1,500–$4,500+); (2) Algorithmic AI Trading Bots & Alert Engines integrated with Binance, Coinbase, Alpaca, and Telegram alerts ($1,500–$5,000+); (3) High-Net-Worth Client CRM & Automated Portfolio Reporting ($1,500–$4,000); and (4) Secure Payment Gateway & Onboarding Portals ($1,500–$5,000+).",
+        "ar": "للخدمات المالية وشركات الاستثمار والفينتك والتداول، نبني: (1) لوحات تحكم مالية وتداول لحظية عبر WebSockets وTradingView وتحليل الأرباح والخسائر ($1,500–$4,500+)؛ (2) بوتات تداول وتنبيهات بالذكاء الاصطناعي مرتبطة بـ Binance وTelegram ($1,500–$5,000+)؛ (3) نظام CRM للعملاء وتقارير محافظ تلقائية ($1,500–$4,000).",
+        "ar-LB": "للخدمات المالية وشركات التداول والفينتك، بنعمل: (1) داشبوردات مالية وتداول حيّة مع WebSockets وTradingView ($1,500–$4,500+)؛ (2) AI Trading Bots وتنبيهات Telegram ($1,500–$5,000+)؛ (3) CRM للمستثمرين وتقارير أوتوماتيك.",
+        "ar-KH": "للخدمات المالية والتداول والفينتك، نبني: (1) لوحات تداول وتحليل مالي مباشر ($1,500–$4,500+)؛ (2) بوتات تداول ذكية وتنبيهات تيليجرام ($1,500–$5,000+)؛ (3) نظام CRM وتقارير محافظ تلقائية.",
+        "fr": "Pour les services financiers et fintech : (1) tableaux de bord financiers/trading temps réel WebSocket & TradingView (1 500 $–4 500 $+) ; (2) bots de trading IA et alertes Telegram (1 500 $–5 000 $+) ; (3) CRM clients et reporting automatisé de portefeuille.",
+        "de": "Für Finanzdienstleister und Fintechs: (1) Echtzeit-Finanz- & Trading-Dashboards mit WebSocket/TradingView (1.500 $–4.500 $+); (2) KI-Trading-Bots & Telegram-Alerts (1.500 $–5.000 $+); (3) Mandanten-CRM & automatisiertes Portfolio-Reporting."
+      }
+    }
+  ]
+}

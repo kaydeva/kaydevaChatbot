@@ -1,0 +1,80 @@
+{
+  "documents": [
+    {
+      "doc_id": "cross_sell_website_to_crm_whatsapp",
+      "source": "expanded_cross_sell",
+      "category": "cross_sell",
+      "topic": "bundle_website_crm_automation",
+      "service_types": ["website", "crm", "automation"],
+      "verticals": ["real_estate", "clinic", "law_firm", "beauty_salon", "consulting"],
+      "company_sizes": ["solo", "small", "medium"],
+      "price_range": "$1,200–$3,000",
+      "tags": ["cross-sell", "bundle", "website and crm", "lead conversion", "whatsapp follow up", "complementary"],
+      "content": {
+        "en": "High-Conversion Growth Bundle (Website + CRM + WhatsApp Automation): A website brings inquiries, but 60%+ of leads go cold if nobody replies within 15 minutes. Pairing your Website ($250–$1,200) with a Lightweight CRM + Instant WhatsApp Auto-Reply ensures every visitor inquiry is saved automatically, receives an immediate branded confirmation, and reminds your team to follow up—doubling conversion rates.",
+        "ar": "باقة النمو الذكية (موقع + CRM + أتمتة واتساب): الموقع يجذب العملاء، لكن ربطه بنظام CRM ورد تلقائي فوري عبر واتساب يضمن عدم ضياع أي عميل محتمل ومضاعفة معدل التحويل.",
+        "ar-LB": "باقة النمو الذكية (موقع + CRM + واتساب أوتوماتيك): الموقع بجيبلك زباين، بس ربطه بـ CRM ورد فوري عالواتساب بيضمن ما يضيع ولا زبون وبيدوبل المبيعات.",
+        "ar-KH": "باقة النمو (موقع + CRM + أتمتة واتساب): تضمن حفظ كل استفسار فوراً مع متابعة تلقائية ترفع المبيعات.",
+        "fr": "Pack Croissance (Site Web + CRM + Automatisation WhatsApp) : un site attire des prospects, mais le relier à un CRM et des réponses WhatsApp instantanées empêche toute perte de leads et double les conversions.",
+        "de": "Wachstums-Bundle (Website + CRM + WhatsApp-Automatisierung): Eine Website generiert Anfragen, aber erst die Verbindung mit CRM und sofortigen WhatsApp-Antworten verhindert Lead-Verluste."
+      }
+    },
+    {
+      "doc_id": "cross_sell_pos_to_dashboard_ecommerce",
+      "source": "expanded_cross_sell",
+      "category": "cross_sell",
+      "topic": "bundle_pos_dashboard_ecommerce",
+      "service_types": ["pos_system", "dashboard", "ecommerce", "crm"],
+      "verticals": ["pharmacy", "retail_store", "clothing_store", "restaurant", "cafe", "bakery"],
+      "company_sizes": ["small", "medium", "enterprise"],
+      "price_range": "$1,800–$4,500+",
+      "tags": ["pos and dashboard", "omnichannel", "inventory sync", "retail growth", "pharmacy upgrade"],
+      "content": {
+        "en": "Omnichannel Control Upgrade (POS + Live Profit Dashboard + Online Store): If you already sell in-store, combining a POS/Inventory System with a Live Executive Dashboard lets you monitor daily cash, top-margin products, and low-stock alerts from your phone. Adding a synced E-Commerce Store unlocks 24/7 online revenue using the exact same inventory—zero double-entry.",
+        "ar": "ترقية التحكم الشامل (POS + لوحة أرباح لحظية + متجر أونلاين): ربط نظام الكاشير والمخزون بلوحة تحكم فورية ومتجر إلكتروني متزامن يمنحك متابعة كاملة من هاتفك ومبيعات أونلاين 24/7 بدون إدخال مزدوج.",
+        "ar-LB": "ترقية شاملة للمحلات والصيدليات (POS + داشبورد أرباح + متجر أونلاين): بتتابع المبيعات والمخزون من تليفونك لحظة بلحظة وبتبيع أونلاين 24/7 ع نفس البضاعة بدون شغل مكرر.",
+        "ar-KH": "حزمة التحكم الشامل (POS + لوحة تحكم + متجر متزامن): تمنحك متابعة مباشرة للأرباح والمخزون مع بيع إلكتروني 24/7.",
+        "fr": "Pack Omnicanal (POS + Tableau de bord + Boutique en ligne synchronisée) : suivez caisse, marges et stocks en direct sur votre téléphone tout en vendant 24/7 en ligne sur le même inventaire.",
+        "de": "Omnichannel-Upgrade (POS + Live-Dashboard + synchronisierter Online-Shop): Überwachen Sie Kasse, Margen und Lagerbestand live und verkaufen Sie 24/7 online ohne doppelte Pflege."
+      }
+    },
+    {
+      "doc_id": "cross_sell_dashboard_to_report_automation",
+      "source": "expanded_cross_sell",
+      "category": "cross_sell",
+      "topic": "bundle_dashboard_automation_ai",
+      "service_types": ["dashboard", "automation", "ai_agent"],
+      "verticals": ["accounting_firm", "financial_services", "logistics", "saas", "hospital"],
+      "company_sizes": ["small", "medium", "enterprise"],
+      "price_range": "$1,500–$4,000+",
+      "tags": ["dashboard and automation", "scheduled reports", "alerts", "ai analytics", "upsell"],
+      "content": {
+        "en": "Smart Executive Upgrade (Dashboard + Automated Alerts & Scheduled Reports): Busy owners don't always have time to open dashboards every morning. Adding Report Automation sends automated daily/weekly PDF summaries to your email or WhatsApp and triggers instant alerts whenever stock drops, cash mismatches occur, or targets are hit.",
+        "ar": "ترقية الإدارة الذكية (لوحة تحكم + تقارير وتنبيهات تلقائية): بدلاً من فتح اللوحة كل صباح، تصلك تقارير PDF ملخصة تلقائياً عبر الإيميل أو واتساب مع تنبيهات فورية لأي انخفاض في المخزون أو المبيعات.",
+        "ar-LB": "ترقية ذكية للداشبورد (داشبورد + تقارير وتنبيهات أوتوماتيك): بتوصلك خلاصة الأرباح والمبيعات كل يوم أو أسبوع عالإيميل أو الواتساب مع تنبيه فوري إذا نقصت بضاعة أو تغيّرت الأرقام.",
+        "ar-KH": "ترقية لوحة التحكم بأتمتة التقارير: تصلك تقارير دورية وتنبيهات فورية عبر الواتساب والإيميل تلقائياً.",
+        "fr": "Extension Décisionnelle (Tableau de bord + Rapports & Alertes Automatisés) : recevez automatiquement vos synthèses PDF hebdomadaires et des alertes instantanées en cas d'anomalie.",
+        "de": "Smart-Executive-Upgrade (Dashboard + automatische Berichte & Alarme): Erhalten Sie automatische PDF-Zusammenfassungen und sofortige Warnungen bei Bestands- oder Umsatzänderungen."
+      }
+    },
+    {
+      "doc_id": "cross_sell_mvp_to_scale_roadmap",
+      "source": "expanded_cross_sell",
+      "category": "cross_sell",
+      "topic": "phased_mvp_upsell_roadmap",
+      "service_types": ["website", "dashboard", "crm", "erp", "mobile_app"],
+      "verticals": ["startup", "saas", "ecommerce", "retail_store", "pharmacy"],
+      "company_sizes": ["solo", "small", "medium"],
+      "price_range": "$250–$400 Phase 1 -> $1,500+ Phase 2",
+      "tags": ["mvp", "phase 1", "phase 2", "start small", "limited budget", "scale up", "roadmap"],
+      "content": {
+        "en": "Smart Phased Growth Path (Start Lean, Scale Without Rebuilding): When budget is tight or requirements are evolving, Kaydeva architects your Phase 1 MVP on clean, modular code so Phase 2 plugs straight in without throwing away work. Example: Phase 1 Website/Booking ($300–$800) → Phase 2 Admin Dashboard & CRM ($1,000–$2,000) → Phase 3 Mobile App, WhatsApp Automation, or ERP Modules ($1,500+).",
+        "ar": "مسار النمو المرحلي الذكي (ابدأ بمرونة وتوسع بدون إعادة بناء): نصمم المرحلة الأولى (MVP) ببنية نظيفة وقابلة للتوسع بحيث تُضاف لوحة التحكم أو الـ CRM أو التطبيق لاحقاً بسلاسة دون إهدار الميزانية.",
+        "ar-LB": "خطة نمو مرحلية ذكية (بلّش بسيط وكبّر بدون ما تعيد من الصفر): بنبني المرحلة الأولى بكود نظيف وقابل للتوسع لتضيف داشبورد أو CRM أو تطبيق موبايل بعدين بكل سهولة.",
+        "ar-KH": "خطة التوسع المرحلي الذكي: نبدأ بـ MVP عملي ونبني عليه لوحة التحكم أو الـ CRM أو التطبيق لاحقاً بدون إعادة برمجة.",
+        "fr": "Feuille de route évolutive par phases : démarrez avec un MVP propre (300 $–800 $), puis ajoutez tableau de bord/CRM (Phase 2) et appli mobile/automatisation (Phase 3) sans jamais tout reconstruire.",
+        "de": "Phasenweiser Wachstumsplan: Starten Sie schlank mit Phase-1-MVP (300 $–800 $) und erweitern Sie nahtlos um Dashboard/CRM (Phase 2) sowie Mobile App/Automatisierung (Phase 3) ohne Neubau."
+      }
+    }
+  ]
+}

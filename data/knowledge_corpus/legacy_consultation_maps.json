@@ -1,0 +1,522 @@
+{
+  "business_service_map": {
+    "clothing_store": [
+      "website",
+      "ecommerce",
+      "dashboard",
+      "crm",
+      "automation"
+    ],
+    "restaurant": [
+      "website",
+      "mobile_app",
+      "dashboard",
+      "automation",
+      "crm"
+    ],
+    "clinic": [
+      "website",
+      "dashboard",
+      "mobile_app",
+      "automation",
+      "crm"
+    ],
+    "real_estate": [
+      "website",
+      "dashboard",
+      "crm",
+      "automation"
+    ],
+    "school": [
+      "website",
+      "dashboard",
+      "mobile_app",
+      "automation",
+      "crm"
+    ],
+    "gym": [
+      "website",
+      "mobile_app",
+      "dashboard",
+      "crm",
+      "automation"
+    ],
+    "ecommerce_store": [
+      "ecommerce",
+      "dashboard",
+      "crm",
+      "automation",
+      "mobile_app"
+    ],
+    "startup": [
+      "website",
+      "mobile_app",
+      "dashboard",
+      "ai_agent",
+      "automation"
+    ],
+    "freelancer": [
+      "website",
+      "dashboard",
+      "crm",
+      "automation"
+    ],
+    "law_firm": [
+      "website",
+      "dashboard",
+      "crm",
+      "automation"
+    ],
+    "photographer": [
+      "website",
+      "portfolio",
+      "crm",
+      "automation"
+    ],
+    "travel": [
+      "website",
+      "mobile_app",
+      "booking_system",
+      "crm",
+      "automation"
+    ],
+    "beauty": [
+      "website",
+      "booking_system",
+      "crm",
+      "mobile_app",
+      "automation"
+    ],
+    "nonprofit": [
+      "website",
+      "dashboard",
+      "crm",
+      "automation"
+    ],
+    "agriculture": [
+      "dashboard",
+      "website",
+      "automation",
+      "crm"
+    ],
+    "construction": [
+      "dashboard",
+      "website",
+      "crm",
+      "automation"
+    ],
+    "automotive": [
+      "website",
+      "dashboard",
+      "crm",
+      "automation",
+      "mobile_app"
+    ],
+    "content_creator": [
+      "website",
+      "mobile_app",
+      "ai_agent",
+      "automation"
+    ],
+    "consulting": [
+      "website",
+      "dashboard",
+      "crm",
+      "automation"
+    ],
+    "logistics": [
+      "dashboard",
+      "website",
+      "mobile_app",
+      "crm",
+      "automation"
+    ],
+    "ecommerce_general": [
+      "ecommerce",
+      "dashboard",
+      "crm",
+      "automation"
+    ],
+    "education_platform": [
+      "website",
+      "mobile_app",
+      "dashboard",
+      "ai_agent",
+      "automation"
+    ],
+    "event_management": [
+      "website",
+      "booking_system",
+      "crm",
+      "mobile_app",
+      "automation"
+    ],
+    "health_tech": [
+      "mobile_app",
+      "website",
+      "dashboard",
+      "ai_agent",
+      "automation"
+    ],
+    "fintech": [
+      "mobile_app",
+      "dashboard",
+      "payment_gateway",
+      "ai_agent",
+      "automation"
+    ],
+    "subscription_box": [
+      "website",
+      "ecommerce",
+      "dashboard",
+      "crm",
+      "automation"
+    ],
+    "coworking": [
+      "website",
+      "booking_system",
+      "dashboard",
+      "crm",
+      "automation"
+    ],
+    "media_production": [
+      "website",
+      "portfolio",
+      "crm",
+      "ai_agent",
+      "automation"
+    ],
+    "saas": [
+      "website",
+      "mobile_app",
+      "dashboard",
+      "ai_agent",
+      "automation"
+    ],
+    "real_estate_platform": [
+      "website",
+      "mobile_app",
+      "booking_system",
+      "dashboard",
+      "crm"
+    ],
+    "food_delivery": [
+      "mobile_app",
+      "website",
+      "dashboard",
+      "booking_system",
+      "automation"
+    ],
+    "personal_brand": [
+      "website",
+      "portfolio",
+      "ai_agent",
+      "crm",
+      "automation"
+    ],
+    "marketplace": [
+      "ecommerce",
+      "website",
+      "dashboard",
+      "crm",
+      "mobile_app"
+    ],
+    "iot_hardware": [
+      "mobile_app",
+      "dashboard",
+      "website",
+      "ai_agent",
+      "automation"
+    ],
+    "online_community": [
+      "website",
+      "mobile_app",
+      "ai_agent",
+      "crm",
+      "automation"
+    ],
+    "print_on_demand": [
+      "ecommerce",
+      "website",
+      "dashboard",
+      "automation",
+      "crm"
+    ],
+    "nonprofit_platform": [
+      "website",
+      "dashboard",
+      "crm",
+      "ai_agent",
+      "automation"
+    ],
+    "booking_service": [
+      "website",
+      "booking_system",
+      "mobile_app",
+      "crm",
+      "automation"
+    ],
+    "analytics_platform": [
+      "dashboard",
+      "analytics",
+      "website",
+      "ai_agent",
+      "automation"
+    ],
+    "social_platform": [
+      "mobile_app",
+      "website",
+      "ai_agent",
+      "crm",
+      "automation"
+    ]
+  },
+  "problem_service_map": {
+    "manual_processes": [
+      "automation",
+      "dashboard",
+      "crm",
+      "erp"
+    ],
+    "no_online_presence": [
+      "website",
+      "ecommerce",
+      "mobile_app"
+    ],
+    "no_data_insights": [
+      "dashboard",
+      "analytics",
+      "erp"
+    ],
+    "inefficiency": [
+      "automation",
+      "dashboard",
+      "ai_agent"
+    ],
+    "no_mobile": [
+      "mobile_app"
+    ],
+    "losing_customers": [
+      "crm",
+      "automation",
+      "website",
+      "ecommerce"
+    ],
+    "payment_issues": [
+      "payment_gateway",
+      "automation",
+      "dashboard"
+    ],
+    "scaling": [
+      "dashboard",
+      "erp",
+      "automation",
+      "crm"
+    ],
+    "disorganization": [
+      "dashboard",
+      "crm",
+      "erp",
+      "automation"
+    ],
+    "communication": [
+      "crm",
+      "automation",
+      "ai_agent"
+    ],
+    "inventory": [
+      "dashboard",
+      "erp",
+      "crm",
+      "automation"
+    ],
+    "employee_management": [
+      "dashboard",
+      "erp",
+      "crm"
+    ],
+    "customer_tracking": [
+      "crm",
+      "dashboard",
+      "automation"
+    ],
+    "data_migration": [
+      "automation",
+      "dashboard",
+      "erp",
+      "crm"
+    ],
+    "system_integration": [
+      "automation",
+      "ai_agent",
+      "dashboard",
+      "erp"
+    ],
+    "brand_identity": [
+      "website",
+      "mobile_app",
+      "portfolio",
+      "ecommerce"
+    ],
+    "customer_retention": [
+      "crm",
+      "automation",
+      "ai_agent",
+      "dashboard"
+    ],
+    "market_positioning": [
+      "website",
+      "ai_agent",
+      "dashboard",
+      "crm"
+    ],
+    "content_strategy": [
+      "website",
+      "ai_agent",
+      "automation",
+      "mobile_app"
+    ],
+    "team_management": [
+      "dashboard",
+      "automation",
+      "crm",
+      "erp"
+    ],
+    "legal_compliance": [
+      "dashboard",
+      "automation",
+      "crm",
+      "erp"
+    ],
+    "monetization": [
+      "ecommerce",
+      "payment_gateway",
+      "dashboard",
+      "ai_agent"
+    ],
+    "user_experience": [
+      "website",
+      "mobile_app",
+      "ui_ux",
+      "portfolio"
+    ],
+    "analytics_reporting": [
+      "dashboard",
+      "analytics",
+      "erp",
+      "automation"
+    ],
+    "automation_workflows": [
+      "automation",
+      "ai_agent",
+      "dashboard",
+      "crm"
+    ]
+  },
+  "service_display_names": {
+    "website": {
+      "en": "Website",
+      "ar": "موقع إلكتروني",
+      "ar-LB": "موقع",
+      "ar-KH": "موقع",
+      "fr": "Site Web",
+      "de": "Website"
+    },
+    "ecommerce": {
+      "en": "E-Commerce Store",
+      "ar": "متجر إلكتروني",
+      "ar-LB": "متجر إلكتروني",
+      "ar-KH": "متجر إلكتروني",
+      "fr": "Boutique E-Commerce",
+      "de": "E-Commerce-Shop"
+    },
+    "dashboard": {
+      "en": "Dashboard",
+      "ar": "لوحة تحكم",
+      "ar-LB": "داشبورد",
+      "ar-KH": "لوحة تحكم",
+      "fr": "Tableau de Bord",
+      "de": "Dashboard"
+    },
+    "mobile_app": {
+      "en": "Mobile App",
+      "ar": "تطبيق موبايل",
+      "ar-LB": "تطبيق موبايل",
+      "ar-KH": "تطبيق موبايل",
+      "fr": "Application Mobile",
+      "de": "Mobile App"
+    },
+    "automation": {
+      "en": "Automation System",
+      "ar": "نظام أتمتة",
+      "ar-LB": "نظام أتمتة",
+      "ar-KH": "نظام أتمتة",
+      "fr": "Système d'Automatisation",
+      "de": "Automatisierungssystem"
+    },
+    "ai_agent": {
+      "en": "AI Agent",
+      "ar": "شات بوت ذكي",
+      "ar-LB": "شات بوت",
+      "ar-KH": "شات بوت",
+      "fr": "Agent IA",
+      "de": "KI-Assistent"
+    },
+    "crm": {
+      "en": "CRM System",
+      "ar": "نظام إدارة العملاء",
+      "ar-LB": "سيستم CRM",
+      "ar-KH": "نظام إدارة العملاء",
+      "fr": "Système CRM",
+      "de": "CRM-System"
+    },
+    "erp": {
+      "en": "ERP System",
+      "ar": "نظام إدارة المؤسسات",
+      "ar-LB": "سيستم ERP",
+      "ar-KH": "نظام إدارة المؤسسات",
+      "fr": "Système ERP",
+      "de": "ERP-System"
+    },
+    "analytics": {
+      "en": "Analytics Dashboard",
+      "ar": "لوحة تحليلات",
+      "ar-LB": "داشبورد تحليلات",
+      "ar-KH": "لوحة تحليلات",
+      "fr": "Dashboard Analytique",
+      "de": "Analyse-Dashboard"
+    },
+    "booking_system": {
+      "en": "Booking System",
+      "ar": "نظام حجز",
+      "ar-LB": "سيستم حجز",
+      "ar-KH": "نظام حجز",
+      "fr": "Système de Réservation",
+      "de": "Buchungssystem"
+    },
+    "payment_gateway": {
+      "en": "Payment Integration",
+      "ar": "بوابة دفع",
+      "ar-LB": "بوابة دفع",
+      "ar-KH": "بوابة دفع",
+      "fr": "Passerelle de Paiement",
+      "de": "Zahlungsintegration"
+    },
+    "portfolio": {
+      "en": "Portfolio Website",
+      "ar": "موقع بورتفوليو",
+      "ar-LB": "بورتفوليو",
+      "ar-KH": "بورتفوليو",
+      "fr": "Site Portfolio",
+      "de": "Portfolio-Website"
+    },
+    "ui_ux": {
+      "en": "UI/UX Design",
+      "ar": "تصميم واجهة",
+      "ar-LB": "تصميم UI/UX",
+      "ar-KH": "تصميم واجهة",
+      "fr": "Design UI/UX",
+      "de": "UI/UX Design"
+    }
+  }
+}

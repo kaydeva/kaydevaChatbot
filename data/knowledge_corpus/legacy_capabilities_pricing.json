@@ -1,0 +1,957 @@
+{
+  "documents": [
+    {
+      "doc_id": "capability_pos_system",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "pos_system",
+      "service_types": [
+        "pos_system",
+        "dashboard",
+        "ecommerce"
+      ],
+      "verticals": [
+        "retail_store",
+        "pharmacy",
+        "restaurant",
+        "cafe",
+        "bakery",
+        "clothing_store"
+      ],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$1,500+",
+      "tags": [
+        "pos",
+        "point of sale",
+        "barcode",
+        "receipt",
+        "inventory",
+        "cashier",
+        "نقاط بيع",
+        "كاشير"
+      ],
+      "content": {
+        "en": "Yes! I build custom POS (Point of Sale) systems featuring real-time inventory tracking, barcode/receipt integration, sales reporting, payment processing, and multi-branch management.",
+        "ar": "نعم! أبني أنظمة نقاط البيع (POS) المخصصة التي تتبع المخزون في الوقت الحقيقي، طباعة الفواتير، تقارير المبيعات، وإدارة الفروع المتعددة.",
+        "ar-LB": "إيه بنعمل سيستم نقاط بيع POS كامل مع طباعة فواتير وتتبع بضاعة وتقارير مبيعات.",
+        "ar-KH": "نعم نبني أنظمة نقاط بيع POS متكاملة مع طباعة الفواتير وتتبع المخزون وتقارير المبيعات.",
+        "fr": "Oui ! Je crée des systèmes de point de vente (POS) personnalisés avec suivi d'inventaire en temps réel, intégration code-barres/reçu, rapports de ventes et gestion multi-succursales.",
+        "de": "Ja! Ich entwickle individuelle POS-Systeme mit Echtzeit-Inventarverfolgung, Barcode-/Belegintegration, Verkaufsberichten, Zahlungsabwicklung und Filialverwaltung."
+      }
+    },
+    {
+      "doc_id": "capability_erp_system",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "erp_system",
+      "service_types": [
+        "erp",
+        "dashboard"
+      ],
+      "verticals": [
+        "logistics",
+        "construction",
+        "hospital",
+        "retail_store",
+        "accounting_firm"
+      ],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$2,000–$15,000+",
+      "tags": [
+        "erp",
+        "enterprise resource planning",
+        "inventory",
+        "hr",
+        "payroll",
+        "accounting",
+        "تخطيط موارد"
+      ],
+      "content": {
+        "en": "Yes! I build custom ERP systems designed to integrate your company's core operations including inventory, HR, payroll, accounting, sales pipelines, and automated reporting.",
+        "ar": "نعم! أبني أنظمة تخطيط الموارد (ERP) المخصصة لربط جميع عمليات الشركة مثل المخزون، الموارد البشرية، الرواتب، والمبيعات في منصة واحدة.",
+        "ar-LB": "إيه بنعمل سيستم ERP مخصص ليربط الموظفين والمبيعات والمخزون والمحاسبة ببعض.",
+        "ar-KH": "نعم نبني أنظمة ERP مخصصة لربط عمليات الشركة كاملة في منصة واحدة.",
+        "fr": "Oui ! Je crée des systèmes ERP personnalisés pour intégrer les opérations principales de votre entreprise : inventaire, RH, paie, comptabilité, pipelines de vente et rapports automatisés.",
+        "de": "Ja! Ich entwickle individuelle ERP-Systeme zur Integration der Kerngeschäftsprozesse Ihres Unternehmens einschließlich Inventar, HR, Lohnbuchhaltung, Buchhaltung, Vertriebspipelines und automatisierter Berichterstattung."
+      }
+    },
+    {
+      "doc_id": "capability_financial_dashboard",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "financial_dashboard",
+      "service_types": [
+        "dashboard",
+        "analytics"
+      ],
+      "verticals": [
+        "accounting_firm",
+        "financial_services",
+        "ecommerce",
+        "retail_store"
+      ],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$800–$1,500+",
+      "tags": [
+        "financial dashboard",
+        "revenue",
+        "expenses",
+        "profit margin",
+        "invoices",
+        "لوحة مالية",
+        "أرباح"
+      ],
+      "content": {
+        "en": "Yes! I create custom financial dashboards featuring real-time revenue tracking, expense breakdowns, profit margin charts, automated invoice management, and currency conversion.",
+        "ar": "نعم! أصمم لوحات تحكم مالية مخصصة تتبع الإيرادات والمصروفات، الرسوم البيانية للأرباح، وإدارة الفواتير التلقائية.",
+        "ar-LB": "إيه بنعمل داشبوردات مالية بتتابع الأرباح والمصاريف وتقارير الفواتير لحظة بلحظة.",
+        "ar-KH": "نعم نصمم لوحات تحكم مالية لمتابعة الإيرادات والمصروفات والتقارير المباشرة.",
+        "fr": "Oui ! Je crée des tableaux de bord financiers personnalisés avec suivi des revenus en temps réel, décomptes des dépenses, graphiques de marges bénéficiaires et gestion automatisée des factures.",
+        "de": "Ja! Ich erstelle individuelle Finanz-Dashboards mit Echtzeit-Umsatzverfolgung, Ausgabenübersichten, Gewinnspannendiagrammen und automatisierter Rechnungsverwaltung."
+      }
+    },
+    {
+      "doc_id": "capability_trading_dashboard",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "trading_dashboard",
+      "service_types": [
+        "dashboard",
+        "analytics"
+      ],
+      "verticals": [
+        "financial_services",
+        "fintech"
+      ],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$1,500+",
+      "tags": [
+        "trading dashboard",
+        "crypto",
+        "stocks",
+        "websocket",
+        "tradingview",
+        "تداول",
+        "أسهم",
+        "عملات"
+      ],
+      "content": {
+        "en": "Yes! I build custom trading dashboards with live crypto/stock WebSocket feeds, technical indicator charts (TradingView integration), order execution logs, and portfolio tracking.",
+        "ar": "نعم! أبني لوحات تحكم تداول مخصصة مع بث مباشر للأسعار عبر WebSockets، رسم بياني تفاعلي، ومتابعة المحفظة الاستثمارية.",
+        "ar-LB": "إيه بنعمل داشبوردات تداول مع أسعار حيّة للعملات والأسهم وتخطيط تفاعلي للـ Charts.",
+        "ar-KH": "نعم نبني لوحات تداول متكاملة مع عرض أسعار حية ورسوم بيانية تفاعلية.",
+        "fr": "Oui ! Je crée des tableaux de bord de trading personnalisés avec flux WebSocket en direct pour crypto/actions, graphiques d'indicateurs techniques (intégration TradingView) et suivi de portefeuille.",
+        "de": "Ja! Ich entwickle individuelle Handels-Dashboards mit Live-Crypto-/Aktien-WebSocket-Feeds, technischen Indikator-Diagrammen (TradingView-Integration) und Portfolioverfolgung."
+      }
+    },
+    {
+      "doc_id": "capability_ai_trading_bot",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "ai_trading_bot",
+      "service_types": [
+        "ai_agent",
+        "automation"
+      ],
+      "verticals": [
+        "financial_services",
+        "fintech"
+      ],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$1,500–$5,000+",
+      "tags": [
+        "ai trading bot",
+        "binance",
+        "coinbase",
+        "alpaca",
+        "algorithmic trading",
+        "بوت تداول"
+      ],
+      "content": {
+        "en": "Yes! I build custom AI trading bots that connect to exchange APIs (Binance, Coinbase, Alpaca), analyze live indicators, execute algorithmic strategies, and trigger automated risk alerts.",
+        "ar": "نعم! أبني روبوتات تداول بالذكاء الاصطناعي ترتبط بالمنصات العالمية لتنفيذ استراتيجيات التداول الخوارزمية وتنبيهات المخاطر التلقائية.",
+        "ar-LB": "إيه بنعمل AI Trading Bots بترتبط بـ Binance و Coinbase لتعمل تداول أوتوماتيكي واستراتيجيات ذكية.",
+        "ar-KH": "نعم نبني بوتات تداول بالذكاء الاصطناعي ترتبط بأسواق التداول لتنفيذ الاستراتيجيات التلقائية.",
+        "fr": "Oui ! Je crée des robots de trading alimentés par l'IA qui se connectent aux API d'échange (Binance, Coinbase, Alpaca), analysent les indicateurs en direct et exécutent des stratégies algorithmiques.",
+        "de": "Ja! Ich entwickle individuelle KI-Trading-Bots, die sich mit Börsen-APIs (Binance, Coinbase, Alpaca) verbinden, Live-Indikatoren analysieren und algorithmische Strategien ausführen."
+      }
+    },
+    {
+      "doc_id": "capability_whatsapp_integration",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "whatsapp_integration",
+      "service_types": [
+        "automation",
+        "ai_agent",
+        "crm"
+      ],
+      "verticals": [
+        "clinic",
+        "pharmacy",
+        "restaurant",
+        "beauty_salon",
+        "ecommerce",
+        "real_estate"
+      ],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$1,500–$3,500",
+      "tags": [
+        "whatsapp",
+        "whatsapp business api",
+        "order confirmation",
+        "notifications",
+        "واتساب",
+        "إشعارات"
+      ],
+      "content": {
+        "en": "Yes! I build systems that connect directly to the WhatsApp Business API for automated customer messaging, order confirmations, interactive chat flows, and broadcast notifications.",
+        "ar": "نعم! أبني أنظمة ترتبط بالكامل مع واتساب (WhatsApp Business API) لإرسال الإشعارات التلقائية، تأكيد الطلبات، وتفاعلات الشات الأوتوماتيكية.",
+        "ar-LB": "إيه بنربط السيستم تبعك بـ WhatsApp لإرسال رسائل وتأكيد طلبات أوتوماتيك.",
+        "ar-KH": "نعم نربط نظامك بالواتساب لإرسال الإشعارات وتأكيد الطلبات تلقائياً.",
+        "fr": "Oui ! Je crée des systèmes connectés directement à l'API WhatsApp Business pour la messagerie automatisée, les confirmations de commande, les flux de chat interactifs et les notifications.",
+        "de": "Ja! Ich entwickle Systeme, die direkt mit der WhatsApp Business API verbunden sind, für automatisierte Kundenkommunikation, Bestellbestätigungen, interaktive Chat-Flows und Broadcast-Benachrichtigungen."
+      }
+    },
+    {
+      "doc_id": "capability_telegram_integration",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "telegram_integration",
+      "service_types": [
+        "automation",
+        "ai_agent"
+      ],
+      "verticals": [
+        "financial_services",
+        "ecommerce",
+        "saas",
+        "startup"
+      ],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$800–$2,500",
+      "tags": [
+        "telegram",
+        "telegram bot",
+        "broadcasts",
+        "admin alerts",
+        "تيليجرام",
+        "بوت"
+      ],
+      "content": {
+        "en": "Yes! I build systems and bots that connect to Telegram APIs for automated channel broadcasts, custom admin control bots, and instant notifications.",
+        "ar": "نعم! أبني أنظمة وبوتات ترتبط بـ Telegram لإرسال التنبيهات المباشرة وإدارة القنوات والمجموعات أوتوماتيكياً.",
+        "ar-LB": "إيه بنعمل بوتات وسيستم ببيربط ع Telegram للتنبيهات المباشرة والرسائل التلقائية.",
+        "ar-KH": "نعم نبني أنظمة وبوتات ترتبط بالتيليجرام لإرسال التنبيهات التلقائية.",
+        "fr": "Oui ! Je crée des systèmes et des bots connectés aux API Telegram pour la diffusion automatisée sur des canaux, des bots de contrôle d'administration et des notifications instantanées.",
+        "de": "Ja! Ich entwickle Systeme und Bots, die sich mit Telegram-APIs verbinden, für automatisierte Kanalübertragungen, Admin-Bots und sofortige Benachrichtigungen."
+      }
+    },
+    {
+      "doc_id": "capability_payment_gateway_integration",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "payment_gateway_integration",
+      "service_types": [
+        "payment_gateway",
+        "ecommerce",
+        "website",
+        "mobile_app"
+      ],
+      "verticals": [
+        "ecommerce",
+        "saas",
+        "clinic",
+        "school",
+        "restaurant"
+      ],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$400–$1,500+",
+      "tags": [
+        "payment gateway",
+        "stripe",
+        "paypal",
+        "tap",
+        "hyperpay",
+        "checkout",
+        "بوابة دفع",
+        "دفع إلكتروني"
+      ],
+      "content": {
+        "en": "Yes! I integrate secure online payment gateways including Stripe, PayPal, Tap, HyperPay, Checkout.com, and local bank payment processors.",
+        "ar": "نعم! أدمج بوابات الدفع الإلكتروني الآمنة مثل Stripe و PayPal و Tap و HyperPay والدفع البنكي المباشر.",
+        "ar-LB": "إيه بندمج بوابات دفع آمنة مثل Stripe, PayPal, Tap وغيرها بالموقع أو التطبيق.",
+        "ar-KH": "نعم ندمج بوابات الدفع الإلكتروني الآمنة مثل Stripe و Tap و PayPal.",
+        "fr": "Oui ! J'intègre des passerelles de paiement en ligne sécurisées telles que Stripe, PayPal, Tap, HyperPay, Checkout.com et des processeurs bancaires locaux.",
+        "de": "Ja! Ich integriere sichere Online-Zahlungsgateways einschließlich Stripe, PayPal, Tap, HyperPay, Checkout.com und lokale Bankprozessoren."
+      }
+    },
+    {
+      "doc_id": "capability_automated_emails",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "automated_emails",
+      "service_types": [
+        "automation",
+        "crm"
+      ],
+      "verticals": [
+        "ecommerce",
+        "saas",
+        "school",
+        "real_estate",
+        "accounting_firm"
+      ],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$800–$2,000",
+      "tags": [
+        "automated emails",
+        "sendgrid",
+        "mailgun",
+        "ses",
+        "transactional email",
+        "drip",
+        "إيميلات تلقائية"
+      ],
+      "content": {
+        "en": "Yes! I build automated email dispatch systems (SendGrid, Mailgun, AWS SES) for transactional emails, order receipts, user onboarding, and drip marketing.",
+        "ar": "نعم! أبني أنظمة إيميلات تلقائية لإرسال فواتير الطلبات، رسائل الترحيب، والتنبيهات الدورية بكفاءة عالية.",
+        "ar-LB": "إيه بنعمل سيستم إيميلات أوتوماتيك لإرسال الفواتير والإشعارات للزبائن.",
+        "ar-KH": "نعم نبني أنظمة إيميلات تلقائية لإرسال الفواتير وتأكيد الطلبات.",
+        "fr": "Oui ! Je crée des systèmes d'envoi d'e-mails automatisés (SendGrid, Mailgun, AWS SES) pour les e-mails transactionnels, reçus de commande et séquences marketing.",
+        "de": "Ja! Ich entwickle automatisierte E-Mail-Systeme (SendGrid, Mailgun, AWS SES) für transaktionale E-Mails, Bestellbestätigungen und Drip-Marketing."
+      }
+    },
+    {
+      "doc_id": "capability_management_system",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "management_system",
+      "service_types": [
+        "dashboard",
+        "crm",
+        "erp"
+      ],
+      "verticals": [
+        "pharmacy",
+        "clinic",
+        "hospital",
+        "school",
+        "logistics",
+        "law_firm",
+        "gym"
+      ],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$1,500+",
+      "tags": [
+        "management system",
+        "employees",
+        "inventory",
+        "clients",
+        "tasks",
+        "role based access",
+        "نظام إدارة"
+      ],
+      "content": {
+        "en": "Yes! I build custom management systems tailored to your exact operational requirements (Employees, Inventory, Clients, Sales, Tasks, Projects, Finances, or Analytics). All systems feature role-based access, real-time data syncing, and exportable reports.",
+        "ar": "نعم! أبني أنظمة إدارة مخصصة تناسب احتياجات عملك (الموظفين، المخزون، العملاء، المبيعات، المهام، المشاريع، المالية، أو التحليلات) مع صلاحيات المستخدمين والتقارير المباشرة.",
+        "ar-LB": "إيه بنعمل أنظمة إدارة مخصصة لشغلك (موظفين، بضائع، زباين، مبيعات، مشاريع، أو مالية) بدقة عالية.",
+        "ar-KH": "نعم نبني أنظمة إدارة مخصصة بالكامل لشركتك لمتابعة العمليات والموظفين والمبيعات.",
+        "fr": "Oui ! Je crée des systèmes de gestion sur mesure adaptés à vos besoins opérationnels (Employés, Inventaire, Clients, Ventes, Tâches, Projets, Finances ou Analyses).",
+        "de": "Ja! Ich entwickle individuelle Verwaltungssysteme nach Ihren genauen betrieblichen Anforderungen (Mitarbeiter, Inventar, Kunden, Vertrieb, Aufgaben, Finanzen)."
+      }
+    },
+    {
+      "doc_id": "capability_ai_capabilities",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "ai_capabilities",
+      "service_types": [
+        "ai_agent",
+        "analytics",
+        "automation"
+      ],
+      "verticals": [
+        "saas",
+        "startup",
+        "ecommerce",
+        "financial_services",
+        "healthcare"
+      ],
+      "company_sizes": [
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$1,500–$5,000+",
+      "tags": [
+        "ai",
+        "analytics",
+        "predict trends",
+        "sentiment",
+        "document classification",
+        "ذكاء اصطناعي"
+      ],
+      "content": {
+        "en": "Yes! I build custom AI-powered systems that analyze data, generate automated reports, predict trends, detect anomalies, classify documents, summarize text, detect sentiment, generate content, and automate sales & customer support.",
+        "ar": "نعم! أبني أنظمة ذكاء اصطناعي مخصصة تقوم بتحليل البيانات، إنشاء التقارير التلقائية، التنبؤ بالاتجاهات، كشف الأخطاء، تصنيف النصوص، تحليل المشاعر، وأتمتة خدمة العملاء والمبيعات.",
+        "ar-LB": "إيه بنعمل أنظمة AI متطورة بتحلل داتا، بتكتب تقارير أوتوماتيك، بتتوقع Trend، وبتعمل أوتوميشن للمبيعات وخدمة الزباين.",
+        "ar-KH": "نعم نبني أنظمة ذكاء اصطناعي مخصصة لتحليل البيانات وتوليد التقارير التلقائية وأتمتة المبيعات والخدمة.",
+        "fr": "Oui ! Je crée des systèmes alimentés par l'IA qui analysent les données, génèrent des rapports automatisés, prédisent les tendances, résument les textes et automatisent le support client.",
+        "de": "Ja! Ich entwickle KI-gestützte Systeme zur Datenanalyse, automatischen Berichterstellung, Trendvorhersage, Textzusammenfassung und Support-Automatisierung."
+      }
+    },
+    {
+      "doc_id": "pricing_general_pricing",
+      "source": "analyzer.js",
+      "category": "pricing",
+      "topic": "pricing_general_pricing",
+      "service_types": [
+        "website",
+        "dashboard",
+        "automation",
+        "ai_agent",
+        "ecommerce"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$250–$400 landing / $1,500+ full",
+      "tags": [
+        "price",
+        "pricing",
+        "cost",
+        "budget",
+        "سعر",
+        "أسعار",
+        "تكلفة",
+        "prix",
+        "preis",
+        "general pricing"
+      ],
+      "content": {
+        "en": "Simple landing pages start from $250–$400 depending on UI/UX complexity, while full custom solutions (dashboards, web apps, automation tools, AI agents, e-commerce) start from $1500+. All pricing is tailored and flexible based on your exact requirements.\n\nAnd don't worry — these are just rough estimates! The final pricing will depend entirely on your discussion with Kathy. I'm just here to help you gather your ideas before you talk to her!",
+        "ar": "تبدأ أسعار صفحات الهبوط البسيطة من $250–$400 بحسب تعقيد التصميم، بينما تبدأ الأنظمة الكاملة (مثل لوحات التحكم، تطبيقات الويب، أدوات الأتمتة، وكلاء الذكاء الاصطناعي والمتاجر) من $1500+. التسعير مخصص ومريح بناءً على احتياجاتك.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "ar-LB": "صفحات الهبوط البسيطة بتبلش بين 250$ و 400$ حسب الديزاين، والأنظمة الكاملة (داشبورد، أوتوميشن، AI، تطبيقات مخصصة) بتبلش من 1500$+. السعر بيتفصّل ع قياس مشروعك.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "ar-KH": "صفحات الهبوط البسيطة تبدأ من $250–$400 حسب تعقيد التصميم، بينما الأنظمة الكاملة (لوحات التحكم، الأتمتة، تطبيقات الذكاء الاصطناعي) تبدأ من $1500+. التسعير مخصص ومناسب لمشروعك.\n\nولاتخاف! هذي تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "fr": "Les pages d'atterrissage simples coûtent entre 250 $ et 400 $, tandis que les solutions complètes (tableaux de bord, applications web, automatisation, agents IA) commencent à partir de 1 500 $.\n\nEt ne vous inquiétez pas — ce ne sont que des estimations approximatives ! Le prix final dépendra entièrement de votre discussion avec Kathy. Je suis là juste pour vous aider à rassembler vos idées avant de lui parler !",
+        "de": "Einfache Landingpages kosten zwischen 250 $ und 400 $, während maßgeschneiderte Komplettlösungen (Dashboards, Web-Apps, Automatisierung, KI-Agenten) ab 1.500 $ beginnen.\n\nKeine Sorge — das sind nur grobe Schätzungen! Der endgültige Preis hängt von Ihrem Gespräch mit Kathy ab. Ich bin nur hier, um Ihnen bei der Sammlung Ihrer Ideen zu helfen, bevor Sie mit ihr sprechen!"
+      }
+    },
+    {
+      "doc_id": "pricing_landing_page",
+      "source": "analyzer.js",
+      "category": "pricing",
+      "topic": "pricing_landing_page",
+      "service_types": [
+        "website"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$250–$400",
+      "tags": [
+        "price",
+        "pricing",
+        "cost",
+        "budget",
+        "سعر",
+        "أسعار",
+        "تكلفة",
+        "prix",
+        "preis",
+        "landing page"
+      ],
+      "content": {
+        "en": "Simple landing pages and starter websites usually cost between $250 and $400 depending on the UI/UX complexity, animations, and features.\n\nAnd don't worry — these are just rough estimates! The final pricing will depend entirely on your discussion with Kathy. I'm just here to help you gather your ideas before you talk to her!",
+        "ar": "تتراوح تكلفة صفحات الهبوط والمواقع البسيطة عادةً بين $250 و $400 بناءً على تعقيد التصميم والتفاعلات والميزات المطلوبة.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "ar-LB": "صفحات الهبوط والمواقع البسيطة تكلافتها عادةً بين 250$ و 400$ حسب الديزاين والـ Features.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "ar-KH": "تكلفة صفحات الهبوط والمواقع البسيطة تكون عادة بين $250 و $400 حسب تعقيد التصميم.\n\nولاتخاف! هذي تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "fr": "Les pages d'atterrissage simples et sites vitrines coûtent habituellement entre 250 $ et 400 $ selon la complexité UI/UX et les fonctionnalités.\n\nNe vous inquiétez pas — ce sont des estimations approximatives ! Le prix final dépendra de votre discussion avec Kathy.",
+        "de": "Einfache Landingpages und Einsteiger-Websites kosten in der Regel zwischen 250 $ und 400 $ je nach UI/UX-Komplexität und Funktionen.\n\nKeine Sorge — das sind nur grobe Schätzungen! Der endgültige Preis hängt von Ihrem Gespräch mit Kathy ab."
+      }
+    },
+    {
+      "doc_id": "pricing_full_system",
+      "source": "analyzer.js",
+      "category": "pricing",
+      "topic": "pricing_full_system",
+      "service_types": [
+        "dashboard",
+        "website",
+        "erp",
+        "crm"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$1,500+",
+      "tags": [
+        "price",
+        "pricing",
+        "cost",
+        "budget",
+        "سعر",
+        "أسعار",
+        "تكلفة",
+        "prix",
+        "preis",
+        "full system"
+      ],
+      "content": {
+        "en": "Full custom solutions, web applications, and complete digital platforms start from around $1500+, with final pricing tailored to your exact requirements and scope.\n\nAnd don't worry — these are just rough estimates! The final pricing will depend entirely on your discussion with Kathy. I'm just here to help you gather your ideas before you talk to her!",
+        "ar": "تبدأ الأنظمة الرقمية الكاملة وتطبيقات الويب المخصصة من حوالي $1500+، مع تعديل السعر النهائي حسب الميزات النطاق المطلوب.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "ar-LB": "الأنظمة الكاملة والمنصات الرقمية بتبلش من 1500$+. السعر بيتحدد حسب متطلباتك بالضبط.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy.",
+        "ar-KH": "الأنظمة الرقمية المتكاملة تبدأ من $1500+ حسب نطاق المشروع والمتطلبات.\n\nولاتخاف! هذي تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy.",
+        "fr": "Les solutions complètes sur mesure et plateformes numériques commencent à partir de 1 500 $+.\n\nNe vous inquiétez pas — ce sont des estimations ! Le prix final dépendra de votre discussion avec Kathy.",
+        "de": "Vollständige maßgeschneiderte Lösungen und digitale Plattformen beginnen ab ca. 1.500 $+.\n\nKeine Sorge — das sind nur grobe Schätzungen! Der endgültige Preis hängt von Ihrem Gespräch mit Kathy ab."
+      }
+    },
+    {
+      "doc_id": "pricing_automation_tool",
+      "source": "analyzer.js",
+      "category": "pricing",
+      "topic": "pricing_automation_tool",
+      "service_types": [
+        "automation"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$250–$400 simple / $1,500+ advanced",
+      "tags": [
+        "price",
+        "pricing",
+        "cost",
+        "budget",
+        "سعر",
+        "أسعار",
+        "تكلفة",
+        "prix",
+        "preis",
+        "automation tool"
+      ],
+      "content": {
+        "en": "Automation tools depend on what you want to automate. Simple workflows start around $250–$400, while advanced AI-driven enterprise automation systems start from $1500+.\n\nAnd don't worry — these are just rough estimates! The final pricing will depend entirely on your discussion with Kathy. I'm just here to help you gather your ideas before you talk to her!",
+        "ar": "تكلفة أدوات الأتمتة تعتمد على ما تريد أتمتته؛ حيث تبدأ مسارات العمل البسيطة من $250–$400، بينما تبدأ أنظمة الأتمتة المتقدمة بالذكاء الاصطناعي من $1500+.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "ar-LB": "أدوات الأتمتة البسيطة بتبلش من 250$-400$، والأوتوميشن المتقدم من 1500$+.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy.",
+        "ar-KH": "أدوات الأتمتة البسيطة تبدأ من $250–$400، والأتمتة المتقدمة من $1500+.\n\nولاتخاف! هذي تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy.",
+        "fr": "Les outils d'automatisation simples commencent entre 250 $ et 400 $, tandis que les systèmes d'automatisation d'entreprise avancés commencent à 1 500 $+.\n\nNe vous inquiétez pas — ce sont des estimations ! Le prix final dépendra de votre discussion avec Kathy.",
+        "de": "Einfache Automatisierungs-Workflows beginnen bei ca. 250 $–400 $, während fortgeschrittene KI-Automatisierungssysteme ab 1.500 $+ beginnen.\n\nKeine Sorge — das sind nur grobe Schätzungen! Der endgültige Preis hängt von Ihrem Gespräch mit Kathy ab."
+      }
+    },
+    {
+      "doc_id": "pricing_ai_agent",
+      "source": "analyzer.js",
+      "category": "pricing",
+      "topic": "pricing_ai_agent",
+      "service_types": [
+        "ai_agent"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$400–$800 simple / $1,500–$5,000+ advanced",
+      "tags": [
+        "price",
+        "pricing",
+        "cost",
+        "budget",
+        "سعر",
+        "أسعار",
+        "تكلفة",
+        "prix",
+        "preis",
+        "ai agent"
+      ],
+      "content": {
+        "en": "AI agents depend on their intelligence level, reasoning workflows, and API integrations. Task automation bots start around $400–$800, while autonomous AI agents with RAG vector search start from $1500+.\n\nAnd don't worry — these are just rough estimates! The final pricing will depend entirely on your discussion with Kathy. I'm just here to help you gather your ideas before you talk to her!",
+        "ar": "تعتمد تكلفة وكلاء الذكاء الاصطناعي على مستوى الذكاء والمكاملات البرمجية؛ حيث تبدأ البوتات البسيطة من $400–$800، بينما تبدأ أنظمة الذكاء الاصطناعي المستقلة من $1500+.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "ar-LB": "البوتات البسيطة بتبلش من 400$-800$، وشات بوتات AI المتقدمة مع RAG من 1500$+.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy.",
+        "ar-KH": "شات بوتات الذكاء الاصطناعي البسيطة تبدأ من $400–$800، والأنظمة المتقدمة من $1500+.\n\nولاتخاف! هذي تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy.",
+        "fr": "Les bots IA simples coûtent entre 400 $ et 800 $, tandis que les agents IA autonomes avancés avec recherche vectorielle RAG commencent à 1 500 $+.\n\nNe vous inquiétez pas — ce sont des estimations ! Le prix final dépendra de votre discussion avec Kathy.",
+        "de": "Einfache Aufgaben-Bots beginnen bei ca. 400 $–800 $, während autonome KI-Assistenten mit RAG-Vektorsuche ab 1.500 $+ beginnen.\n\nKeine Sorge — das sind nur grobe Schätzungen! Der endgültige Preis hängt von Ihrem Gespräch mit Kathy ab."
+      }
+    },
+    {
+      "doc_id": "pricing_dashboard",
+      "source": "analyzer.js",
+      "category": "pricing",
+      "topic": "pricing_dashboard",
+      "service_types": [
+        "dashboard"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$800–$1,500 starter / $1,500+ enterprise",
+      "tags": [
+        "price",
+        "pricing",
+        "cost",
+        "budget",
+        "سعر",
+        "أسعار",
+        "تكلفة",
+        "prix",
+        "preis",
+        "dashboard"
+      ],
+      "content": {
+        "en": "Dashboard pricing depends on the number of pages, custom charts, real-time analytics widgets, and database integrations. Starter admin panels range $800–$1500, while full multi-role enterprise platforms start from $1500+.\n\nAnd don't worry — these are just rough estimates! The final pricing will depend entirely on your discussion with Kathy. I'm just here to help you gather your ideas before you talk to her!",
+        "ar": "تعتمد أسعار لوحات التحكم على عدد الصفحات والرسوم البيانية والمكاملات؛ حيث تبدأ اللوحات الأساسية من $800–$1500، بينما تبدأ الأنظمة المتكاملة متعددة الأدوار من $1500+.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "ar-LB": "داشبوردات الإدارة البسيطة بين 800$ و 1500$، والمنصات التفاعلية الكاملة من 1500$+.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy.",
+        "ar-KH": "لوحات التحكم الأساسية تتراوح بين $800–$1500، والمنصات المتكاملة تبدأ من $1500+.\n\nولاتخاف! هذي تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy.",
+        "fr": "Les tableaux de bord simples coûtent entre 800 $ et 1 500 $, tandis que les plateformes d'entreprise multi-rôles commencent à 1 500 $+.\n\nNe vous inquiétez pas — ce sont des estimations ! Le prix final dépendra de votre discussion avec Kathy.",
+        "de": "Einsteiger-Adminpanels liegen zwischen 800 $ und 1.500 $, während vollständige Enterprise-Plattformen ab 1.500 $+ beginnen.\n\nKeine Sorge — das sind nur grobe Schätzungen! Der endgültige Preis hängt von Ihrem Gespräch mit Kathy ab."
+      }
+    },
+    {
+      "doc_id": "pricing_mobile_app",
+      "source": "analyzer.js",
+      "category": "pricing",
+      "topic": "pricing_mobile_app",
+      "service_types": [
+        "mobile_app"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$1,500–$3,500 MVP / $3,500–$5,000+ full",
+      "tags": [
+        "price",
+        "pricing",
+        "cost",
+        "budget",
+        "سعر",
+        "أسعار",
+        "تكلفة",
+        "prix",
+        "preis",
+        "mobile app"
+      ],
+      "content": {
+        "en": "Mobile app pricing depends on screen count, native device features, and backend requirements. Streamlined MVP mobile apps start from $1500–$3500, while multi-feature cross-platform iOS & Android apps range from $3500–$5000+.\n\nAnd don't worry — these are just rough estimates! The final pricing will depend entirely on your discussion with Kathy. I'm just here to help you gather your ideas before you talk to her!",
+        "ar": "تعتمد أسعار تطبيقات الموبايل على عدد الشاشات والميزات وتكامل السيرفر؛ حيث تبدأ تطبيقات الـ MVP الميسورة من $1500–$3500، بينما تبدأ الحلول الشاملة لـ iOS و Android من $3500–$5000+.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "ar-LB": "تطبيقات الموبايل MVP بتبلش من 1500$-3500$، والتطبيقات الكاملة لـ iOS و Android من 3500$-5000$+.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy.",
+        "ar-KH": "تطبيقات الجوال البسيطة تبدأ من $1500–$3500، والتطبيقات الشاملة لـ iOS و Android تتراوح بين $3500–$5000+.\n\nولاتخاف! هذي تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy.",
+        "fr": "Les applications mobiles MVP commencent entre 1 500 $ et 3 500 $, tandis que les applications complètes iOS et Android vont de 3 500 $ à 5 000 $+.\n\nNe vous inquiétez pas — ce sont des estimations ! Le prix final dépendra de votre discussion avec Kathy.",
+        "de": "Schlanke MVP-Mobile-Apps beginnen ab 1.500 $–3.500 $, während vollständige plattformübergreifende iOS & Android Apps zwischen 3.500 $ und 5.000 $+ liegen.\n\nKeine Sorge — das sind nur grobe Schätzungen! Der endgültige Preis hängt von Ihrem Gespräch mit Kathy ab."
+      }
+    },
+    {
+      "doc_id": "pricing_ecommerce",
+      "source": "analyzer.js",
+      "category": "pricing",
+      "topic": "pricing_ecommerce",
+      "service_types": [
+        "ecommerce"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$600–$1,500 starter / $1,500+ custom",
+      "tags": [
+        "price",
+        "pricing",
+        "cost",
+        "budget",
+        "سعر",
+        "أسعار",
+        "تكلفة",
+        "prix",
+        "preis",
+        "ecommerce"
+      ],
+      "content": {
+        "en": "E-commerce store pricing depends on product catalog size, custom UI, payment gateway integrations, and inventory control. Starter stores range $600–$1500, while full custom marketplaces start from $1500+.\n\nAnd don't worry — these are just rough estimates! The final pricing will depend entirely on your discussion with Kathy. I'm just here to help you gather your ideas before you talk to her!",
+        "ar": "تعتمد أسعار المتاجر الإلكترونية على كتالوج المنتجات وبوابات الدفع وإدارة المخزون؛ حيث تبدأ المتاجر الأساسية من $600–$1500، بينما تبدأ المنصات المخصصة من $1500+.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "ar-LB": "المتاجر الإلكترونية البسيطة بين 600$ و 1500$، والمنصات المخصصة الكاملة من 1500$+.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy.",
+        "ar-KH": "المتاجر الإلكترونية البسيطة تتراوح بين $600–$1500، والمنصات المخصصة تبدأ من $1500+.\n\nولاتخاف! هذي تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy.",
+        "fr": "Les boutiques e-commerce simples coûtent entre 600 $ et 1 500 $, tandis que les places de marché sur mesure commencent à 1 500 $+.\n\nNe vous inquiétez pas — ce sont des estimations ! Le prix final dépendra de votre discussion avec Kathy.",
+        "de": "Einsteiger-E-Commerce-Shops liegen zwischen 600 $ und 1.500 $, während maßgeschneiderte Marktplätze ab 1.500 $+ beginnen.\n\nKeine Sorge — das sind nur grobe Schätzungen! Der endgültige Preis hängt von Ihrem Gespräch mit Kathy ab."
+      }
+    },
+    {
+      "doc_id": "pricing_crm_system",
+      "source": "analyzer.js",
+      "category": "pricing",
+      "topic": "pricing_crm_system",
+      "service_types": [
+        "crm"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$800–$2,000 starter / $2,000–$5,000+ enterprise",
+      "tags": [
+        "price",
+        "pricing",
+        "cost",
+        "budget",
+        "سعر",
+        "أسعار",
+        "تكلفة",
+        "prix",
+        "preis",
+        "crm system"
+      ],
+      "content": {
+        "en": "CRM system pricing depends on the number of users, custom modules, integrations (email, WhatsApp, payment gateways), and automation workflows. Starter CRM systems range $800–$2,000, while full enterprise CRM platforms with advanced analytics start from $2,000–$5,000+.\n\nAnd don't worry — these are just rough estimates! The final pricing will depend entirely on your discussion with Kathy. I'm just here to help you gather your ideas before you talk to her!",
+        "ar": "تعتمد أسعار أنظمة CRM على عدد المستخدمين والوحدات المخصصة والمكاملات (إيميل، واتساب، بوابات دفع) وأتمتة سير العمل. تبدأ أنظمة CRM الأساسية من $800–$2,000، بينما تبدأ المنصات المتكاملة مع تحليلات متقدمة من $2,000–$5,000+.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "ar-LB": "أسعار سيستم CRM بتتبع على عدد المستخدمين والوحدات والتكاملات (إيميل، واتساب، بوابات دفع). البوابات البسيطة من 800$ لـ 2000$، والمنصات المتكاملة من 2000$ لـ 5000$+.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "ar-KH": "أسعار نظام CRM تعتمد على عدد المستخدمين والوحدات والتكاملات. تبدأ من $800–$2,000 للمبتدئين، ومن $2,000–$5,000+ للمنصات المتكاملة.\n\nولاتخاف! هذي تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "fr": "Le tarif d'un système CRM dépend du nombre d'utilisateurs, des modules personnalisés, des intégrations (e-mail, WhatsApp, passerelles de paiement) et des flux de travail automatisés. Les CRM de démarrage coûtent entre 800 $ et 2 000 $, tandis que les plateformes CRM complètes commencent à 2 000 $–5 000 $+.\n\nEt ne vous inquiétez pas — ce ne sont que des estimations ! Le prix final dépendra de votre discussion avec Kathy.",
+        "de": "CRM-Systempreise hängen von der Anzahl der Benutzer, benutzerdefinierten Modulen, Integrationen (E-Mail, WhatsApp, Zahlungsgateways) und Automatisierungsworkflows ab. Einfache CRM-Systeme kosten zwischen 800 $ und 2.000 $, während vollständige Enterprise-CRM-Plattformen ab 2.000 $–5.000 $+ beginnen.\n\nKeine Sorge — das sind nur grobe Schätzungen! Der endgültige Preis hängt von Ihrem Gespräch mit Kathy ab."
+      }
+    },
+    {
+      "doc_id": "pricing_erp_system",
+      "source": "analyzer.js",
+      "category": "pricing",
+      "topic": "pricing_erp_system",
+      "service_types": [
+        "erp"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "price_range": "$2,000–$5,000 starter / $5,000–$15,000+ enterprise",
+      "tags": [
+        "price",
+        "pricing",
+        "cost",
+        "budget",
+        "سعر",
+        "أسعار",
+        "تكلفة",
+        "prix",
+        "preis",
+        "erp system"
+      ],
+      "content": {
+        "en": "ERP system pricing depends on the modules you need (inventory, HR, accounting, sales, manufacturing), number of users, and integration complexity. Starter ERP systems range $2,000–$5,000, while full-scale enterprise ERP platforms with custom modules start from $5,000–$15,000+.\n\nAnd don't worry — these are just rough estimates! The final pricing will depend entirely on your discussion with Kathy. I'm just here to help you gather your ideas before you talk to her!",
+        "ar": "تعتمد أسعار أنظمة ERP على الوحدات المطلوبة (المخزون، الموارد البشرية، المحاسبة، المبيعات، التصنيع)، عدد المستخدمين، وتعقيد التكامل. تبدأ أنظمة ERP الأساسية من $2,000–$5,000، بينما تبدأ المنصات الكاملة من $5,000–$15,000+.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "ar-LB": "أسعار سيستم ERP بتتبع على الوحدات يلي بدك ياها (بضائع، موظفين، محاسبة، مبيعات)، عدد المستخدمين، وتعقيد التكامل. البوابات البسيطة من 2000$ لـ 5000$، والمنصات الكاملة من 5000$ لـ 15000$+.\n\nولاتخاف! هيدا تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "ar-KH": "أسعار نظام ERP تعتمد على الوحدات المطلوبة وعدد المستخدمين وتعقيد التكامل. تبدأ من $2,000–$5,000 للمبتدئين، ومن $5,000–$15,000+ للمنصات الكاملة.\n\nولاتخاف! هذي تقدير تقريبي بس — السعر النهائي بيعتمد على نقاشك مع Kathy. أنا هون بس لأساعدك تجمع أفكارك قبل ما تحكي معها!",
+        "fr": "Le tarif d'un système ERP dépend des modules souhaités (inventaire, RH, comptabilité, ventes), du nombre d'utilisateurs et de la complexité d'intégration. Les ERP de démarrage coûtent entre 2 000 $ et 5 000 $, tandis que les plateformes complètes commencent à 5 000 $–15 000 $+.\n\nEt ne vous inquiétez pas — ce ne sont que des estimations ! Le prix final dépendra de votre discussion avec Kathy.",
+        "de": "ERP-Systempreise hängen von den benötigten Modulen (Inventar, HR, Buchhaltung, Vertrieb), der Benutzeranzahl und der Integrationskomplexität ab. Einfache ERP-Systeme kosten zwischen 2.000 $ und 5.000 $, während vollständige ERP-Plattformen ab 5.000 $–15.000 $+ beginnen.\n\nKeine Sorge — das sind nur grobe Schätzungen! Der endgültige Preis hängt von Ihrem Gespräch mit Kathy ab."
+      }
+    },
+    {
+      "doc_id": "special_graduation_capability",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "graduation_capability",
+      "service_types": [
+        "graduation"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "tags": [
+        "graduation capability"
+      ],
+      "content": {
+        "en": "Yes — I build full graduation projects with clean code, documentation, reports, and presentation-ready slides. Unique PPT presentations are also available. What subject is your project for?",
+        "ar": "إيه، بننفّذ مشاريع جامعة كاملة مع كود مرتب، تقرير، وباوربوينت جاهز للعرض. وبنحرص يكون المشروع مميز مش مكرر. مشروعك بأي تخصص؟",
+        "ar-LB": "إيه، بننفّذ مشاريع جامعة كاملة مع كود مرتب، تقرير، وباوربوينت جاهز للعرض. وبنحرص يكون المشروع مميز مش مكرر. مشروعك بأي تخصص؟",
+        "ar-KH": "إيه ننفيذ مشاريع جامعة كاملة مع كود مرتب وتقرير وباوربوينت جاهز. ونحرص يكون مميز. مشروعك بأي تخصص؟",
+        "fr": "Oui — je réalise des projets de fin d'études complets avec code propre, documentation, rapports et présentations. De quoi s'agit votre projet ?",
+        "de": "Ja — ich erstelle Abschlussarbeiten mit sauberem Code, Dokumentation, Berichten und Präsentationen. Worum geht es in Ihrem Projekt?"
+      }
+    },
+    {
+      "doc_id": "special_mobile_capability",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "mobile_capability",
+      "service_types": [
+        "mobile"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "tags": [
+        "mobile capability"
+      ],
+      "content": {
+        "en": "Yes! I create iOS and Android applications with smooth UI, clean structure, and real-world functionality. Whether it's a simple MVP or a full-featured app, I tailor it to your needs. What kind of app do you have in mind?",
+        "ar": "أي! بعمل تطبيقات iOS و Android بواجهة سلسة، هيكل نظيف، ووظائف حقيقية. سواء MVP بسيط أو تطبيق كامل، بخصّصه حسب متطلباتك. شو نوع التطبيق يلي بدك ياها؟",
+        "ar-LB": "إيه! بعمل تطبيقات iOS و Android بواجهة سلسة، هيكل نظيف، ووظائف حقيقية. سواء MVP بسيط أو تطبيق كامل، بخصّصه حسب رغبتك. شو بدك بالتطبيق؟",
+        "ar-KH": "إيه! نبني تطبيقات iOS و Android بواجهة سلسة وهيكل نظيف ووظائف حقيقية. نخصصها حسب متطلباتك. شو نوع التطبيق؟",
+        "fr": "Oui ! Je crée des applications iOS et Android avec une interface fluide, une structure propre et des fonctionnalités réelles. Quel type d'application avez-vous en tête ?",
+        "de": "Ja! Ich erstelle iOS- und Android-Anwendungen mit flüssigem UI, sauberer Struktur und realer Funktionalität. Welche Art von App haben Sie sich vorgestellt?"
+      }
+    },
+    {
+      "doc_id": "special_luxury_design",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "luxury_design",
+      "service_types": [
+        "luxury"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "tags": [
+        "luxury design"
+      ],
+      "content": {
+        "en": "Deal 😄 We specialize in rich-looking, luxury UI. We can absolutely make your brand look like it owns the room — clean UI, luxury colors, smooth animations, glassmorphism, and that premium feel. Tell me your project idea and let's make it happen!",
+        "ar": "تمام! 😄 نحن متخصصين في الواجهات الفخمة والفاخرة. نقدر نعمل البراند تبعك يشبه يملك الغرفة — واجهة نظيفة، ألوان فخمة، أنيميشن ناعمة، وشعور بالفخامة. خبرني عن فكرتك ونبدأ!",
+        "ar-LB": "ylla! 😄 نحنا متخصصين بالديزاينات الفخمة والفاخرة. فينا نعمل شغلك يبان أغنى شوي — ألوان فخمة، أنيميشن ناعمة، وستايل premium. خبرني عن فكرتك ونبلّش!",
+        "ar-KH": "تمام! 😄 نحن متخصصين بالواجهات الفخمة. نقدر نعمل البراند تاعك يبان فخم — ألوان فاخرة وأنيميشن ناعمة. أعطنا فكرتك ونبدأ!",
+        "fr": "Deal 😄 Nous sommes spécialisés dans les interfaces luxueuses. Nous pouvons absolument faire paraître votre marque comme si elle possédait la pièce — UI propre, couleurs luxueuses, animations fluides et un côté premium. Partagez votre idée !",
+        "de": "Deal 😄 Wir sind auf luxuriöses UI spezialisiert. Wir können Ihr Branding absolut so gestalten, dass es den Raum beherrscht — sauberes UI, Luxusfarben, sanfte Animationen und ein Premium-Gefühl. Erzählen Sie uns Ihre Idee!"
+      }
+    },
+    {
+      "doc_id": "special_languages_capability",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "languages_capability",
+      "service_types": [
+        "languages"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "tags": [
+        "languages capability"
+      ],
+      "content": {
+        "en": "Yes! I offer full support in Arabic, English, French, and German depending on your preference. I can also work with بالمزج languages (Arabizi) and adapt to your dialect — fos7a, Lebanese, or Khaleeji.",
+        "ar": "إيه! فينا نحكي عربي، إنجليزي، فرنسي، وألماني. كمان بنشتغل بالعربي بالمزج مع الإنجليزي (عربيزي) وبنتكيّف مع لهجتك — فصحى، لبناني، أو خليجي.",
+        "ar-LB": "إيه! فينا نحكي عربي، إنجليزي، فرنسي، وألماني. كمان بنشتغل بلغة مختلطة (عربيزي) وبنتكيّف مع لهجتك — فصحى أو لبناني.",
+        "ar-KH": "إيه! نحكي عربي وإنجليزي وفرنسي وألماني. نشتغل بالعربيزي وبنتكيّف مع لهجتك — فصحى أو خليجي.",
+        "fr": "Oui ! J'offre un support complet en arabe, anglais, français et allemand selon vos préférences. Je peux aussi travailler avec des langues mixtes (Arabizi).",
+        "de": "Ja! Ich unterstütze Arabisch, Englisch, Französisch und Deutsch je nach Ihrer Präferenz. Ich kann auch mit gemischten Sprachen (Arabizi) arbeiten."
+      }
+    },
+    {
+      "doc_id": "special_crm_capability",
+      "source": "analyzer.js",
+      "category": "capabilities",
+      "topic": "crm_capability",
+      "service_types": [
+        "crm"
+      ],
+      "verticals": [],
+      "company_sizes": [
+        "solo",
+        "small",
+        "medium",
+        "enterprise"
+      ],
+      "tags": [
+        "crm capability"
+      ],
+      "content": {
+        "en": "Yes! I build custom CRM (Customer Relationship Management) systems that help you manage leads, track customer interactions, automate follow-ups, manage sales pipelines, and generate reports — all in one place.",
+        "ar": "نعم! أبني أنظمة CRM (إدارة علاقات العملاء) المخصصة التي تساعدك على إدارة العملاء المحتملين، وتتبع التفاعلات، وأتمتة المتابعة، وإدارة أنابيب المبيعات، وتوليد التقارير — كلها في مكان واحد.",
+        "ar-LB": "إيه بنعمل سيستم CRM مخصص يساعدك تتابع الزباين، تدير المبيعات، تعمل متابعة أوتوماتيك، وتطلع تقارير — كلها بمكان واحد.",
+        "ar-KH": "نعم نبني أنظمة CRM مخصصة تساعدك على إدارة العملاء المحتملين وتتبع التفاعلات وأتمتة المتابعة — كلها في مكان واحد.",
+        "fr": "Oui ! Je crée des systèmes CRM personnalisés qui vous aident à gérer les prospects, suivre les interactions clients, automatiser le suivi et gérer le pipeline de ventes — tout au même endroit.",
+        "de": "Ja! Ich erstelle individuelle CRM-Systeme, die Ihnen helfen, Leads zu verwalten, Kundeninteraktionen zu verfolgen, Follow-ups zu automatisieren und Verkaufspipelines zu steuern — alles an einem Ort."
+      }
+    }
+  ]
+}
