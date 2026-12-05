@@ -151,17 +151,6 @@ class KaydevaRepository:
             if r.content
         ]
 
-    async def get_recent_messages(self, conversation_id: str, limit: int = 8) -> list[Message]:
-        stmt = (
-            select(Message)
-            .where(Message.conversation_id == conversation_id)
-            .order_by(desc(Message.id))
-            .limit(limit)
-        )
-        rows = list((await self.session.execute(stmt)).scalars().all())
-        rows.reverse()
-        return rows
-
     # ─── ORDERS ───────────────────────────────────────────────────────
 
     async def create_order(

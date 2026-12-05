@@ -217,8 +217,15 @@ class OptionalLLMProvider:
         history_msgs: list[dict[str, str]] = []
         if recent_messages:
             for m in recent_messages[-7:-1]:  # exclude the just-inserted current user msg to avoid duplication
-                if m.get("content"):
-                    history_msgs.append({"role": m["role"], "content": m["content"]})
+                if isinstance(m, dict):
+                    role = m.get("role") or "user"
+                    content = m.get("content") or ""
+                else:
+                    sender = getattr(m, "sender", "user")
+                    role = "user" if sender == "user" else "assistant"
+                    content = getattr(m, "content", "") or ""
+                if content:
+                    history_msgs.append({"role": role, "content": str(content)[:600]})
         history_msgs.append({"role": "user", "content": context_user_msg})
 
         now = time.monotonic()

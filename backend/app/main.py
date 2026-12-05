@@ -24,8 +24,7 @@ logger = logging.getLogger("kaydeva")
 async def lifespan(app: FastAPI):
     settings = get_settings()
     await init_db()
-    logger.info("Kaydeva Python RAG Backend started (env=%s, port=%s)", settings.app_env, settings.port)
-    logger.info("LLM-Free Local Hybrid RAG Mode (LLM_ENABLED=%s)", settings.llm_enabled)
+    logger.info("Kaydeva Python RAG Backend started (env=%s, port=%s, llm_enabled=%s)", settings.app_env, settings.port, settings.llm_enabled)
     yield
 
 
