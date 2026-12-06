@@ -40,7 +40,6 @@ kaydeva-chatbot/
 │   ├── .env.local.example         # Clean environment variable template (no secrets)
 │   ├── alembic/                   # Async database schema migrations
 │   ├── scripts/
-│   │   ├── extract_legacy_kb.py   # Legacy knowledge extraction utility
 │   │   ├── ingest_qdrant.py       # Hybrid dense + sparse Qdrant corpus ingestion CLI
 │   │   ├── preflight_boot.py      # Production boot check (migrations + Qdrant self-heal)
 │   │   └── test_rag.py            # Local interactive RAG retrieval test CLI
